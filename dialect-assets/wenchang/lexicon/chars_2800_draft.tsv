@@ -1,0 +1,894 @@
+# 海南话2800常用字读音表 · 附录一抽取草稿（口语对照888句）
+# status=draft-strict；仅保留合法带调单音节；远非 2800 全量
+# 来源：同书附录一；复跑：python -m corpus_kit extract-oral --dialect wenchang
+id	char	phonetic	putonghua	raw	source
+c28_0001	万	van¹	wàn	晚 wǎn am⁴ 腕 wàn uan³ 万 wàn van¹	口语对照888句/附录一
+c28_0002	丈	ddo⁵	zhàng	丈 zhàng ddo⁵ ziang⁵ 仗 zhàng ziang⁶	口语对照888句/附录一
+c28_0003	上	diang⁵	shǎng	上 shǎng diang⁵ diang³ 尚 shàng diang⁵	口语对照888句/附录一
+c28_0004	下	e⁵	xià	下 xià e⁵ lo⁵ 吓 xià hhe⁶	口语对照888句/附录一
+c28_0005	不	bu⁶	bù	补 bǔ bou³ 部 bù bu⁵ 不 bù bu⁶ 布 bù bou⁴	口语对照888句/附录一
+c28_0006	丑	sun³	chǒu	丑 chǒu sun³ siu³ 臭 chòu siao⁴	口语对照888句/附录一
+c28_0007	两	liang³	liǎng	两 liǎng liang³ no⁵ lio³ 亮 liàng liang⁴	口语对照888句/附录一
+c28_0008	丧	dang⁴	sàng	丧 sàng dang⁴	口语对照888句/附录一
+c28_0009	丸	yuan²	wán	弯 wān uan¹ 完 wán yuan² 玩 wán nguan⁵ 顽 wán nguan² 丸 wán yuan² 碗 wǎn ua³	口语对照888句/附录一
+c28_0010	为	ui³	wéi	威 wēi ui¹ 委 wēi ui¹ 危 wēi ngui² 微 wēi vui² 薇 wēi vui² 为 wéi ui³ 惟 wéi ui³ 帷 wéi 	口语对照888句/附录一
+c28_0011	主	du³	zhǔ	竹 zhú ddiog 主 zhǔ du³	口语对照888句/附录一
+c28_0012	丽	li²	lí	离 lí li² 丽 lí li² 厘 lí li²	口语对照888句/附录一
+c28_0013	丽	li⁴	lì	李 lY li³ 立 l lib⁸ 粒 lì liab⁸ 丽 lì li⁴	口语对照888句/附录一
+c28_0014	么	mo⁴	me	ME 么 me mo⁴	口语对照888句/附录一
+c28_0015	乜	mi⁶	mie	乜 mie mi⁶ 灭 miè mid⁸	口语对照888句/附录一
+c28_0016	九	gao³	jiǔ	韭 jiǔ gao³ 九 jiǔ gao³ 就 jiù ziu⁵ 救 jiù giu4 舅 jiù gu⁵	口语对照888句/附录一
+c28_0017	习	zib⁸	xí	媳 xí deg 习 xí zib⁸ 喜 xǐ hhi³ 洗 xǐ doi³ 细 xì iu⁴	口语对照888句/附录一
+c28_0018	乡	hhio¹	xiāng	香 xiāng hhiang' hhio¹ 乡 xiāng hhio¹	口语对照888句/附录一
+c28_0019	买	voi³	mǎi	买 mǎi voi³ 麦 mài ve⁵ 卖 mài voi¹ 迈 mài mai⁶	口语对照888句/附录一
+c28_0020	乱	lui¹	luàn	乱 luàn lui¹	口语对照888句/附录一
+c28_0021	争	ze¹	zhēng	症 zhēng zeng 征 zhēng zeng' 争 zhēng ze¹ 挣 zhēng zeng⁵ 睁 zhēng zeng 筝 zhēng zeng	口语对照888句/附录一
+c28_0022	二	yi¹	er	儿 ér lu² yi² 耳 ěr hhi⁵ lu² 二 er yi¹ no⁵ 贰 er yi¹ no⁵	口语对照888句/附录一
+c28_0023	亏	hui¹	kuī	KUI 亏 kuī hui¹	口语对照888句/附录一
+c28_0024	五	ngou⁵	wǔ	武 wǔ vu³ 五 wǔ ngou⁵ 伍 wǔngou⁵u² 午 wǔ ngou⁵ 舞 wǔ mou⁵ 侮 wǔ vu²	口语对照888句/附录一
+c28_0025	些	dhi⁶	xie	XIE 些 xie dhi6	口语对照888句/附录一
+c28_0026	亡	vang²	wáng	汪 wāng uang' 亡 wáng vang²	口语对照888句/附录一
+c28_0027	交	giao¹	jiāo	JIAO 交 jiāo giao¹	口语对照888句/附录一
+c28_0028	产	dan³	chǎn	CHAN 产 chǎn dan³	口语对照888句/附录一
+c28_0029	享	hhiang³	xiǎng	祥 xiáng diang² diang³ 享 xiǎng hhiang³	口语对照888句/附录一
+c28_0030	亮	liang⁴	liàng	两 liǎng liang³ no⁵ lio³ 亮 liàng liang⁴	口语对照888句/附录一
+c28_0031	亮	piao¹	piàoliang	漂亮 piàoliang piao¹	口语对照888句/附录一
+c28_0032	仄	ze⁶	zè	责 zé ze⁶ 帻 zé zeg 则 zé zeg⁷ 泽 zé zeg 择 zé zeg 仄 zè ze⁶	口语对照888句/附录一
+c28_0033	仇	siu²	chóu	仇 chóu siu²	口语对照888句/附录一
+c28_0034	从	song²	cóng	CONG 聪 cōng song 从 cóng song²	口语对照888句/附录一
+c28_0035	仓	so¹	cāng	仓 cāng so¹ 苍 cāng sang' 舱 cāng so¹ 藏 cáng sang²	口语对照888句/附录一
+c28_0036	仔	gia³	zǎi	宰 zǎi hai² dai³ 载 zǎi dai¹ dai⁴ 崽 zǎi zai³ dai⁸ 仔 zǎi gia³	口语对照888句/附录一
+c28_0037	仗	ziang⁶	zhàng	丈 zhàng ddo⁵ ziang⁵ 仗 zhàng ziang⁶	口语对照888句/附录一
+c28_0038	仙	din¹	xiān	XIAN 鲜 xiān si¹ sin¹ 仙 xiān din¹	口语对照888句/附录一
+c28_0039	伙	hhue³	huǒ	火 huǒ hhue³ 伙 huǒ hhue³ 或 huò hhog 惑 huò hhog	口语对照888句/附录一
+c28_0040	会	hhui⁵	huì	会 huì hhui⁵ oi⁵ 绘 huì hhui	口语对照888句/附录一
+c28_0041	伦	lun²	lùn	轮 lún lun² 伦 lùn lun² 论 lùn lun⁵	口语对照888句/附录一
+c28_0042	伪	ngui⁶	wěi	伪 wěi ngui⁶	口语对照888句/附录一
+c28_0043	似	se⁶	shì	似 shì se⁶ 匙 shi di²	口语对照888句/附录一
+c28_0044	但	ddan⁵	dàn	胆 dǎn dda³ 淡 dàn ddam⁵ 旦 dàn ddan⁶ 担 dàn dda¹ 但 dàn ddan⁵ 诞 dàn ddan⁶	口语对照888句/附录一
+c28_0045	佐	do³	zuǒ	佐 zuǒ do³ do⁶ 凿 zuò sag⁸	口语对照888句/附录一
+c28_0046	体	hi³	tǐ	题 tí ddoi² 提 tí hoi² 体 tǐ hi³ 替 tì hoi⁴	口语对照888句/附录一
+c28_0047	何	hho²	hé	河 hé hho² 何 hé hho² 荷 hé ²	口语对照888句/附录一
+c28_0048	作	do⁶	zuò	座 zuò so⁶ do⁴ 作 zuò do⁶	口语对照888句/附录一
+c28_0049	例	loi¹	li	例 li loi¹	口语对照888句/附录一
+c28_0050	供	gong⁵	gòng	供 gōng gong 恭 gōng gong 公 gōng gong 躬 gōng gong¹ 宫 gōng gong' 巩 gǒng gong³ 贡 gòn	口语对照888句/附录一
+c28_0051	侣	li²	lǚ	侣 lǚ li²	口语对照888句/附录一
+c28_0052	侮	vu²	wǔ	武 wǔ vu³ 五 wǔ ngou⁵ 伍 wǔngou⁵u² 午 wǔ ngou⁵ 舞 wǔ mou⁵ 侮 wǔ vu²	口语对照888句/附录一
+c28_0053	便	bin⁵	biàn	编 biān pin¹ 鞭 biān bi¹ 边 biān bi¹ 扁 biǎn bin³ 贬 biǎn bin³ 辩 biàn bin⁵ 辨 biàn bin	口语对照888句/附录一
+c28_0054	倒	ddao³	dǎo	倒 dǎo ddao³ ddo⁶ ddo⁴	口语对照888句/附录一
+c28_0055	候	hhou⁵	hòu	厚 hòu gao⁵ hhou⁶ 候 hòu hhou⁵hhao¹ 后 hòu hhou⁵ ao⁵	口语对照888句/附录一
+c28_0056	偏	pin¹	piān	偏 piān pin¹ 骗 piàn pin 片 piàn pin⁴	口语对照888句/附录一
+c28_0057	做	do⁶	zuò	做 zuò do⁶	口语对照888句/附录一
+c28_0058	偶	ngou³	ǒu	偶 ǒu ngou³ 藕 ǒu ngou³	口语对照888句/附录一
+c28_0059	偿	diang²	cháng	偿 cháng diang² dio² 常 cháng diang²	口语对照888句/附录一
+c28_0060	傩	no²	nuó	傩 nuó no² 挪 nuó no² 糯 nuò no⁶	口语对照888句/附录一
+c28_0061	催	sui¹	cuī	摧 cuī sui' 催 cuī sui¹ 翠 cuì sui⁶ 脆 cuì sui⁶	口语对照888句/附录一
+c28_0062	傻	so²	shǎ	傻 shǎ so²	口语对照888句/附录一
+c28_0063	僻	pia⁶	pì	僻 pì pia⁶ peg⁷ piah⁷	口语对照888句/附录一
+c28_0064	儿	lu²	ér	儿 ér lu² yi² 耳 ěr hhi⁵ lu² 二 er yi¹ no⁵ 贰 er yi¹ no⁵	口语对照888句/附录一
+c28_0065	先	dai¹	xiān	先 xiān dai¹ din 弦 xián hhin²	口语对照888句/附录一
+c28_0066	免	min³	miǎn	免 miǎn min³	口语对照888句/附录一
+c28_0067	兑	ddui⁴	duì	兑 duì ddui⁴ 对 duì ddui⁴ 队 duì ddui⁴	口语对照888句/附录一
+c28_0068	党	ddang³	dǎng	当 dāng ddang 党 dǎng ddang³	口语对照888句/附录一
+c28_0069	入	yib⁸	rù	乳 rǔyi² yui² 入 rù yib⁸	口语对照888句/附录一
+c28_0070	全	suan²	quán	286761936467全 quán suan²	口语对照888句/附录一
+c28_0071	六	lag⁸	liù	六 liù lag⁸ liu⁶ LONG	口语对照888句/附录一
+c28_0072	共	gong⁵	gòng	供 gōng gong 恭 gōng gong 公 gōng gong 躬 gōng gong¹ 宫 gōng gong' 巩 gǒng gong³ 贡 gòn	口语对照888句/附录一
+c28_0073	关	guan¹	guān	关 guān guan¹ 冠 guān guan¹	口语对照888句/附录一
+c28_0074	冒	mao⁵	mào	茂 mào mou⁴ 冒 mào mao⁵ 貌 mào mao⁵ 贸 mào mou⁴	口语对照888句/附录一
+c28_0075	写	dia³	xiě	写 xiě dia³	口语对照888句/附录一
+c28_0076	农	nong²	nóng	农 nóng nong² 脓 nóng nong² 弄 nòng long⁶	口语对照888句/附录一
+c28_0077	冠	guan¹	guān	关 guān guan¹ 冠 guān guan¹	口语对照888句/附录一
+c28_0078	决	gid⁷	jué	决 jué gid⁷ 诀 jué gid	口语对照888句/附录一
+c28_0079	况	huang⁴	kuàng	框 kuāng huang' 狂 kuáng huang² 矿 kuàng huang⁴ 况 kuàng huang⁴	口语对照888句/附录一
+c28_0080	冷	le³	lěng	LENG 冷 lěng le³	口语对照888句/附录一
+c28_0081	准	dun³	zhǔn	准 zhǔn dun³	口语对照888句/附录一
+c28_0082	凉	liang⁶	liang	凉 liang liang⁶ 谅 l iàng liang 辆 l iàng liang⁶ 量 liàng liang⁵	口语对照888句/附录一
+c28_0083	凝	ngeng²	níng	宁 níng neng² 凝 níng ngeng²	口语对照888句/附录一
+c28_0084	凡	pan²	fán	凡 fán pan² ham² 反 fǎn pan³	口语对照888句/附录一
+c28_0085	凯	hai²	kǎi	凯 kǎi hai² 慨 kǎi hai⁴	口语对照888句/附录一
+c28_0086	凰	uang²	huáng	皇 huáng uang²hhuang² 凰 huáng uang²hhuang²	口语对照888句/附录一
+c28_0087	凿	sag⁸	zuò	佐 zuǒ do³ do⁶ 凿 zuò sag⁸	口语对照888句/附录一
+c28_0088	刀	ddo¹	dāo	DAO 刀 dāo ddo¹	口语对照888句/附录一
+c28_0089	刊	had⁷	kān	看 kān mo¹ han¹ 刊 kān had⁷	口语对照888句/附录一
+c28_0090	刘	liu²	liú	LIU 刘 liú liu² lao² 流 liú liu² lao² 留 liú lao²	口语对照888句/附录一
+c28_0091	则	zeg⁷	zé	责 zé ze⁶ 帻 zé zeg 则 zé zeg⁷ 泽 zé zeg 择 zé zeg 仄 zè ze⁶	口语对照888句/附录一
+c28_0092	初	so¹	chū	CHU 初 chū so¹ sou¹	口语对照888句/附录一
+c28_0093	判	puan⁴	pàn	判 pàn puan⁴ 叛 pàn buan⁵ 盼 pàn pan⁶	口语对照888句/附录一
+c28_0094	利	li⁵	li	力 lì lad⁸ leg 历 lì lid⁸ leg³ 利 li li⁵ lai¹	口语对照888句/附录一
+c28_0095	到	gao⁴	dào	岛 dǎo ddao² 导 dǎo ddao² 盗 dào ddao⁶ 道 dào ddao⁵ 到 dào gao⁴ 稻 dào ddiu⁵	口语对照888句/附录一
+c28_0096	券	hin⁶	quàn	泉 quán suan² dua² 券 quàn hin⁶	口语对照888句/附录一
+c28_0097	刻	heg⁷	ke	刻 ke heg⁷ had⁷	口语对照888句/附录一
+c28_0098	剑	giam⁴	jian	剑 jian giam⁴ 件 jiàn	口语对照888句/附录一
+c28_0099	劈	peg⁷	py	劈 pY peg⁷	口语对照888句/附录一
+c28_0100	力	lad⁸	lì	力 lì lad⁸ leg 历 lì lid⁸ leg³ 利 li li⁵ lai¹	口语对照888句/附录一
+c28_0101	劝	hin⁴	quàn	劝 quàn hin⁴	口语对照888句/附录一
+c28_0102	功	gang¹	gōng	功 gōng gang¹ gong'	口语对照888句/附录一
+c28_0103	务	mu⁵	wù	务 wù mu⁵ 雾 wù mu⁴	口语对照888句/附录一
+c28_0104	助	do⁵	zhù	煮 zhǔ du³ 瞩 zhǔ ziag 嘱 zhǔ ziag 祝 zhù dog 著 zhù zi⁴ 助 zhù do⁵ 筑 zhù dog	口语对照888句/附录一
+c28_0105	努	nu³	nǔ	努 nǔ nu³	口语对照888句/附录一
+c28_0106	勉	min³	miǎn	勉 miǎn min³	口语对照888句/附录一
+c28_0107	勾	gao¹	gōu	勾 gōu gao¹ 沟 gōu gao¹ 钩 gōu gao¹	口语对照888句/附录一
+c28_0108	勿	vo⁵	wù	误 wù ngou¹ ghou¹ 勿 wù vo⁵ vud⁸	口语对照888句/附录一
+c28_0109	化	hhue¹	huā	化 huā hhue¹	口语对照888句/附录一
+c28_0110	匙	di²	shi	似 shì se⁶ 匙 shi di²	口语对照888句/附录一
+c28_0111	匙	si²	chí	匙 chí si² di² 迟 chí ddi² si²	口语对照888句/附录一
+c28_0112	午	ngou⁵	wǔ	武 wǔ vu³ 五 wǔ ngou⁵ 伍 wǔngou⁵u² 午 wǔ ngou⁵ 舞 wǔ mou⁵ 侮 wǔ vu²	口语对照888句/附录一
+c28_0113	卉	hhui⁴	huì	卉 huì hhui⁴	口语对照888句/附录一
+c28_0114	华	hhua¹	hua	华 hua hhua¹	口语对照888句/附录一
+c28_0115	协	hhiab⁸	xié	协 xié hhiab⁸ 斜 xie dia²	口语对照888句/附录一
+c28_0116	卖	voi¹	mài	买 mǎi voi³ 麦 mài ve⁵ 卖 mài voi¹ 迈 mài mai⁶	口语对照888句/附录一
+c28_0117	卜	lo²	lubo	萝卜 lubo lo² pog 裸 luǒ lo³	口语对照888句/附录一
+c28_0118	占	ziam¹	zhān	ZHAN 占 zhān ziam¹	口语对照888句/附录一
+c28_0119	占	ziam⁴	zhàn	占 zhàn ziam⁴	口语对照888句/附录一
+c28_0120	卡	ha⁶	kǎ	咖啡 kafei go¹vi⁶ 卡 kǎ ha⁶	口语对照888句/附录一
+c28_0121	卢	lu²	lú	卢 lú lu²	口语对照888句/附录一
+c28_0122	卧	ngo⁶	wò	我 wǒ ghua³ hhua³ 卧 wò ngo⁶	口语对照888句/附录一
+c28_0123	危	ngui²	wēi	威 wēi ui¹ 委 wēi ui¹ 危 wēi ngui² 微 wēi vui² 薇 wēi vui² 为 wéi ui³ 惟 wéi ui³ 帷 wéi 	口语对照888句/附录一
+c28_0124	卵	nui⁵	luǎn	LUAN 卵 luǎn nui⁵	口语对照888句/附录一
+c28_0125	卷	gun³	juǎn	娟 juān gin¹ 卷 juǎn gun³	口语对照888句/附录一
+c28_0126	卸	yi⁶	xie	卸 xie yi⁶ dia 谢 xie dia⁵	口语对照888句/附录一
+c28_0127	厂	siang³	chǎng	肠 cháng ddo² 厂 chǎng siang³ 场 chǎng ddio² 唱 chàng sang 倡 chàng sang	口语对照888句/附录一
+c28_0128	历	lid⁸	lì	力 lì lad⁸ leg 历 lì lid⁸ leg³ 利 li li⁵ lai¹	口语对照888句/附录一
+c28_0129	厉	li⁴	lì	厉 lì li⁴	口语对照888句/附录一
+c28_0130	厘	li²	lí	离 lí li² 丽 lí li² 厘 lí li²	口语对照888句/附录一
+c28_0131	厚	gao⁵	hòu	厚 hòu gao⁵ hhou⁶ 候 hòu hhou⁵hhao¹ 后 hòu hhou⁵ ao⁵	口语对照888句/附录一
+c28_0132	厦	hhia⁶	xià	夏 xià hhe 厦 xià hhia⁶	口语对照888句/附录一
+c28_0133	参	sam¹	cān	参 cān sam¹ 惨 cǎn sam³	口语对照888句/附录一
+c28_0134	反	pan³	fǎn	凡 fán pan² ham² 反 fǎn pan³	口语对照888句/附录一
+c28_0135	变	bin⁴	biàn	编 biān pin¹ 鞭 biān bi¹ 边 biān bi¹ 扁 biǎn bin³ 贬 biǎn bin³ 辩 biàn bin⁵ 辨 biàn bin	口语对照888句/附录一
+c28_0136	叙	si⁵	xù	叙 xù si⁵ 序 xù si⁵ 婿 xù si	口语对照888句/附录一
+c28_0137	叛	buan⁵	pàn	判 pàn puan⁴ 叛 pàn buan⁵ 盼 pàn pan⁶	口语对照888句/附录一
+c28_0138	口	sui⁴	kǒu	KOU 口 kǒu sui⁴ hao³	口语对照888句/附录一
+c28_0139	叫	gio⁴	jiào	叫 jiào gio⁴ 轿 jiào gio¹	口语对照888句/附录一
+c28_0140	召	ziao¹	zhào	招 zhāo ziao¹ 找 zhǎo ziao³ 爪 zhǎo yiao³ 赵 zhào ziao⁵ 召 zhào ziao¹	口语对照888句/附录一
+c28_0141	可	ho³	kě	壳 ké hag 可 kě ho³ 渴 kě hua⁶	口语对照888句/附录一
+c28_0142	号	hao²	háo	豪 háo hhao² 毫 háo hhao² 号 háo hao² 好 hǎo hho³ 耗 hào hhao⁶ 浩 hào hhao⁶ 号 hào hho¹	口语对照888句/附录一
+c28_0143	号	hho¹	hào	豪 háo hhao² 毫 háo hhao² 号 háo hao² 好 hǎo hho³ 耗 hào hhao⁶ 浩 hào hhao⁶ 号 hào hho¹	口语对照888句/附录一
+c28_0144	吁	yi⁵	yù	玉 yù yiog 吁 yù yi⁵	口语对照888句/附录一
+c28_0145	吃	zia⁵	chī	吃 chī zia⁵ 持 chí si²	口语对照888句/附录一
+c28_0146	合	hhab⁸	hé	合 hé hhab⁸ 盒 hé ab³	口语对照888句/附录一
+c28_0147	名	mia²	míng	MING 明 míng meng² 鸣 míng meng³ 名 míng mia²	口语对照888句/附录一
+c28_0148	后	hhou⁵	hòu	厚 hòu gao⁵ hhou⁶ 候 hòu hhou⁵hhao¹ 后 hòu hhou⁵ ao⁵	口语对照888句/附录一
+c28_0149	向	hhio⁴	xiàng	响 xiǎng hhiang³ 项 xiàng hhang⁵ 巷 xiàng hhang⁶ 向 xiàng hhio⁴	口语对照888句/附录一
+c28_0150	吓	hhe⁶	xià	下 xià e⁵ lo⁵ 吓 xià hhe⁶	口语对照888句/附录一
+c28_0151	吕	lu⁵	lǚ	屡 lǚ lou³ 吕 lǚ lu⁵	口语对照888句/附录一
+c28_0152	吗	ma³	mǎ	马 mǎ ve³ 码 mǎ ve³ 吗 mǎ ma³ 骂 mà me¹	口语对照888句/附录一
+c28_0153	吨	ddun⁶	dūn	吨 dūn ddun⁶	口语对照888句/附录一
+c28_0154	含	hham²	hán	汗 hán hhan² 韩 hán hhan² 含 hán hham² 涵 hán hham² 喊 hǎn hham³ 汉 hàn hhan⁴ 汗 hàn gu	口语对照888句/附录一
+c28_0155	吴	ngou²	wú	吴 wú ngou² ghou²	口语对照888句/附录一
+c28_0156	吵	sao²	chǎo	吵 chǎo sao²	口语对照888句/附录一
+c28_0157	吼	hhou⁵	hǒu	吼 hǒu hhou⁵	口语对照888句/附录一
+c28_0158	呕	ou³	ǒu	呕 ǒu ou³	口语对照888句/附录一
+c28_0159	命	mia¹	mìng	命 mìng mia¹	口语对照888句/附录一
+c28_0160	和	hhua²	hé	和 hé hhua² 贺 he hho⁵	口语对照888句/附录一
+c28_0161	咸	giam²	xián	咸 xián giam² hham² 闲 xián ai² hhan²	口语对照888句/附录一
+c28_0162	哈	ha⁶	hā	HA 哈 hā ha⁶	口语对照888句/附录一
+c28_0163	响	hhiang³	xiǎng	响 xiǎng hhiang³ 项 xiàng hhang⁵ 巷 xiàng hhang⁶ 向 xiàng hhio⁴	口语对照888句/附录一
+c28_0164	哨	diao¹	shào	烧 shāo dio¹ 稍 shāo diao¹ 少 shǎo zio³ 少 shào siao⁶ 哨 shào diao¹ 绍 shào ziao¹	口语对照888句/附录一
+c28_0165	哭	hao⁴	kū	枯 kū gu¹ 哭 kū hao⁴ 苦 kǔ hou³ 库 kù hou⁴ 裤 kù hou⁴	口语对照888句/附录一
+c28_0166	啡	go¹	kafei	咖啡 kafei go¹vi⁶ 卡 kǎ ha⁶	口语对照888句/附录一
+c28_0167	啥	sa⁶	shà	啥 shà sa⁶	口语对照888句/附录一
+c28_0168	啼	hi²	tí	啼 tí hi²	口语对照888句/附录一
+c28_0169	喉	ao²	hóu	HOU 喉 hóu ao²	口语对照888句/附录一
+c28_0170	喊	hham³	hǎn	汗 hán hhan² 韩 hán hhan² 含 hán hham² 涵 hán hham² 喊 hǎn hham³ 汉 hàn hhan⁴ 汗 hàn gu	口语对照888句/附录一
+c28_0171	喏	no⁶	nuò	诺 nuò no⁶ mag 喏 nuò no⁶	口语对照888句/附录一
+c28_0172	喜	hhi³	xǐ	媳 xí deg 习 xí zib⁸ 喜 xǐ hhi³ 洗 xǐ doi³ 细 xì iu⁴	口语对照888句/附录一
+c28_0173	喝	ho⁶	hē	喝 hē ho⁶	口语对照888句/附录一
+c28_0174	喱	li²	lí	喱 lí li² ddi²	口语对照888句/附录一
+c28_0175	嗓	sang³	sǎng	桑 sāng sang duang' 嗓 sǎng sang³	口语对照888句/附录一
+c28_0176	嘲	siao²	cháo	朝 cháo siao² 潮 cháo siao² 嘲 cháo siao² 炒 chǎo sa³	口语对照888句/附录一
+c28_0177	嘴	sui⁴	zuǐ	ZUI 嘴 zuǐ sui⁴	口语对照888句/附录一
+c28_0178	嘿	hhe⁶	hēi	黑 hēi hheg⁷ ou¹ 嘿 hēi hhe⁶	口语对照888句/附录一
+c28_0179	噪	sao⁴	zào	早 zǎo da³ 澡 zǎo dao³ 灶 zào dao⁴ 噪 zào sao⁴	口语对照888句/附录一
+c28_0180	回	ddui³	huí	回 huí ddui³ hhui³ 悔 huǐ hhui⁴	口语对照888句/附录一
+c28_0181	因	in¹	yin	音 yīn im² 因 yin in¹ 荫 yīn im¹ 寅 yín in²	口语对照888句/附录一
+c28_0182	困	hun⁴	kùn	困 kùn hun⁴	口语对照888句/附录一
+c28_0183	围	ui²	wéi	维 wéi ui² 违 wéi ui² 围 wéi ui²	口语对照888句/附录一
+c28_0184	在	ddu⁵	zài	在 zài ddu⁵ dai⁵ ZAN	口语对照888句/附录一
+c28_0185	圳	zin⁴	zhèn	针 zhēn ziam 真 zhēn zin¹ 珍 zhēn zin¹ 枕 zhěn zim³ 诊 zhěn zin³ 震 zhen zin³ 振 zhen z	口语对照888句/附录一
+c28_0186	场	ddio²	chǎng	肠 cháng ddo² 厂 chǎng siang³ 场 chǎng ddio² 唱 chàng sang 倡 chàng sang	口语对照888句/附录一
+c28_0187	圾	la⁶	laji	垃圾 laji la⁶hib⁷	口语对照888句/附录一
+c28_0188	坏	hhuai²	huài	HUAI 怀 huái hhuai² 坏 huài hhuai²	口语对照888句/附录一
+c28_0189	坐	ze⁵	zuò	坐 zuò ze⁵	口语对照888句/附录一
+c28_0190	块	huai⁴	kuài	筷 kuài huai⁴ 块 kuài huai⁴	口语对照888句/附录一
+c28_0191	坠	dui⁶	zhuì	坠 zhuì dui⁶	口语对照888句/附录一
+c28_0192	垄	long³	lǒng	垄 lǒng long³ 弄 long long⁶	口语对照888句/附录一
+c28_0193	垦	hin³	kěn	恳 kěn hin³ 垦 kěn hin³	口语对照888句/附录一
+c28_0194	垮	hua¹	kuǎ	垮 kuǎ hua¹ hua⁶	口语对照888句/附录一
+c28_0195	埋	ddai²	mái	埋 mái ddai² mai²	口语对照888句/附录一
+c28_0196	城	dia²	chéng	诚 chéng seng² 城 chéng dia² 盛“ chéng deng 程 chéng seng² 乘 chéng seng 承 chéng deng	口语对照888句/附录一
+c28_0197	堆	ddui¹	duī	堆 duī ddui¹ ddun	口语对照888句/附录一
+c28_0198	堕	ddo⁶	duò	躲 duǒ ddo² 堕 duò ddo⁶	口语对照888句/附录一
+c28_0199	堪	ham¹	kān	KAN 堪 kān ham¹	口语对照888句/附录一
+c28_0200	塞	sai⁶	sài	塞 sài sai⁶sai had	口语对照888句/附录一
+c28_0201	填	hin²	tián	添 tiān hiam¹ 填 tián hin²	口语对照888句/附录一
+c28_0202	壤	yiang³	rǎng	嚷 rāng yiang 壤 rǎng yiang³ 让 ràng yiang⁵	口语对照888句/附录一
+c28_0203	外	ghua¹	wài	外 wài ghua¹ hhua' WAN	口语对照888句/附录一
+c28_0204	多	doi²	duō	多 duō doi²	口语对照888句/附录一
+c28_0205	天	hi¹	tiān	天 tiān hi¹	口语对照888句/附录一
+c28_0206	夸	hua¹	kuā	KUA 夸 kuā hua¹	口语对照888句/附录一
+c28_0207	夺	dduad⁸	duó	夺 duó dduad⁸ 朵 duǒ pa'	口语对照888句/附录一
+c28_0208	奔	pun¹	bēn	BEN 奔 bēn pun¹	口语对照888句/附录一
+c28_0209	奖	ziang³	jiǎng	奖 jiǎng ziang³ ziang 酱 jiàng zio⁴	口语对照888句/附录一
+c28_0210	女	ni³	nǚ	女 nǚ ni³ 衄 nù nog 忑 nù nog⁷	口语对照888句/附录一
+c28_0211	奴	nou²	nú	NU 奴 nú nou²	口语对照888句/附录一
+c28_0212	好	hho³	hǎo	豪 háo hhao² 毫 háo hhao² 号 háo hao² 好 hǎo hho³ 耗 hào hhao⁶ 浩 hào hhao⁶ 号 hào hho¹	口语对照888句/附录一
+c28_0213	妄	mang⁶	wàng	往 wǎng uang³ 网 wǎng mang 忘 wàng vang² 妄 wàng mang⁶ 旺 wàng uang⁵	口语对照888句/附录一
+c28_0214	妈	ma¹	mā	MA 妈 mā ma¹	口语对照888句/附录一
+c28_0215	妞	niu¹	niū	妞 niū niu¹	口语对照888句/附录一
+c28_0216	妥	ho³	tuǒ	脱 tuō hud 拖 tuō hua¹ 托 tuō ho⁶ 妥 tuǒ ho³ 拓 tuò hog	口语对照888句/附录一
+c28_0217	妨	pang²	fáng	方 fāng fang' 坊 fāng pang' 芳 fāng pang' 房 fáng bang² 防 fáng pang² 妨 fáng pang²	口语对照888句/附录一
+c28_0218	妹	mue¹	mei	妹 mei mue¹ 媚 mèi mi⁵	口语对照888句/附录一
+c28_0219	委	ui¹	wēi	威 wēi ui¹ 委 wēi ui¹ 危 wēi ngui² 微 wēi vui² 薇 wēi vui² 为 wéi ui³ 惟 wéi ui³ 帷 wéi 	口语对照888句/附录一
+c28_0220	姿	se¹	zi	姿 zi se¹	口语对照888句/附录一
+c28_0221	威	ui¹	wēi	威 wēi ui¹ 委 wēi ui¹ 危 wēi ngui² 微 wēi vui² 薇 wēi vui² 为 wéi ui³ 惟 wéi ui³ 帷 wéi 	口语对照888句/附录一
+c28_0222	娘	niang²	niáng	娘 niáng niang²nio²	口语对照888句/附录一
+c28_0223	娟	gin¹	juān	娟 juān gin¹ 卷 juǎn gun³	口语对照888句/附录一
+c28_0224	婚	hhun¹	hūn	婚 hūn hhun¹ 浑 hún hhun³	口语对照888句/附录一
+c28_0225	媒	vue²	méi	媒 méi vue²	口语对照888句/附录一
+c28_0226	媚	mi⁵	mèi	妹 mei mue¹ 媚 mèi mi⁵	口语对照888句/附录一
+c28_0227	嫂	do³	sǎo	嫂 sǎo do³	口语对照888句/附录一
+c28_0228	嫖	piao²	piáo	漂 piāo piao¹ 飘 piāo piao¹ 嫖 piáo piao² 票 piào pio⁴	口语对照888句/附录一
+c28_0229	孟	mong⁶	mèng	梦 mèng mang' 孟 mèng mong⁶ MI	口语对照888句/附录一
+c28_0230	孩	hhai²	hái	孩 hái hhai² hai²	口语对照888句/附录一
+c28_0231	宁	neng²	níng	宁 níng neng² 凝 níng ngeng²	口语对照888句/附录一
+c28_0232	宅	zeg⁷	zhái	斋 zhai dai¹ ze¹ 宅 zhái zeg⁷	口语对照888句/附录一
+c28_0233	完	yuan²	wán	弯 wān uan¹ 完 wán yuan² 玩 wán nguan⁵ 顽 wán nguan² 丸 wán yuan² 碗 wǎn ua³	口语对照888句/附录一
+c28_0234	官	gua¹	guān	GUAN 官 guān gua¹	口语对照888句/附录一
+c28_0235	客	he⁶	kè	克 ke heg 课 kè hua⁴ 客 kè he⁶	口语对照888句/附录一
+c28_0236	宣	duan¹	xuān	XUAN 宣 xuān duan¹	口语对照888句/附录一
+c28_0237	宪	hhin⁴	xiàn	县 xiàn guai' 宪 xiàn hhin⁴ 限 xiàn hhan⁵	口语对照888句/附录一
+c28_0238	宰	hai²	zǎi	宰 zǎi hai² dai³ 载 zǎi dai¹ dai⁴ 崽 zǎi zai³ dai⁸ 仔 zǎi gia³	口语对照888句/附录一
+c28_0239	害	hhai⁵	hài	还 hái hhuan² 海 hǎi hhai³ 害 hài hhai⁵	口语对照888句/附录一
+c28_0240	宽	huan¹	kuān	KUAN 宽 kuān huan¹	口语对照888句/附录一
+c28_0241	寅	in²	yín	音 yīn im² 因 yin in¹ 荫 yīn im¹ 寅 yín in²	口语对照888句/附录一
+c28_0242	寒	hhan²	hán	287017644510寒 hán hhan² gua²	口语对照888句/附录一
+c28_0243	寨	sai⁶	zhài	窄 zhǎi oi⁵ zeg⁷ 寨 zhài sai⁶	口语对照888句/附录一
+c28_0244	对	ddui⁴	duì	兑 duì ddui⁴ 对 duì ddui⁴ 队 duì ddui⁴	口语对照888句/附录一
+c28_0245	寻	sim²	xín	辛 xīn din¹ 锌 xīn din¹ 新 xīn din¹ 薪 xīn din¹ 心 xīn dim¹ 欣 xīn hhin¹ 寻 xín sim²	口语对照888句/附录一
+c28_0246	导	ddao²	dǎo	岛 dǎo ddao² 导 dǎo ddao² 盗 dào ddao⁶ 道 dào ddao⁵ 到 dào gao⁴ 稻 dào ddiu⁵	口语对照888句/附录一
+c28_0247	尊	dun¹	zūn	尊 zūn dun¹ 遵 zūn dun¹	口语对照888句/附录一
+c28_0248	小	doi⁴	xiǎo	小 xiǎo doi⁴ diao³ 校 xiào hhiao⁵	口语对照888句/附录一
+c28_0249	少	siao⁶	shào	烧 shāo dio¹ 稍 shāo diao¹ 少 shǎo zio³ 少 shào siao⁶ 哨 shào diao¹ 绍 shào ziao¹	口语对照888句/附录一
+c28_0250	少	zio³	shǎo	烧 shāo dio¹ 稍 shāo diao¹ 少 shǎo zio³ 少 shào siao⁶ 哨 shào diao¹ 绍 shào ziao¹	口语对照888句/附录一
+c28_0251	尘	sin²	chén	沉 chén sim² 臣 chén din² 晨 chén din² 尘 chén sin²	口语对照888句/附录一
+c28_0252	尚	diang⁵	shàng	上 shǎng diang⁵ diang³ 尚 shàng diang⁵	口语对照888句/附录一
+c28_0253	尝	diang²	cháng	尝 cháng diang²	口语对照888句/附录一
+c28_0254	就	ziu⁵	jiù	韭 jiǔ gao³ 九 jiǔ gao³ 就 jiù ziu⁵ 救 jiù giu4 舅 jiù gu⁵	口语对照888句/附录一
+c28_0255	尺	sio⁶	chǐ	齿 chǐ hi³ si² 尺 chǐ sio⁶	口语对照888句/附录一
+c28_0256	尿	yio¹	niào	尿 niào yio¹	口语对照888句/附录一
+c28_0257	屁	pui⁴	pì	屁 pì pui⁴ pi⁶	口语对照888句/附录一
+c28_0258	屋	su⁴	wū	诬 wū mu² 屋 wū su⁴ 无 wú vo²	口语对照888句/附录一
+c28_0259	展	zin³	zhǎn	沾 zhān ziam¹ 粘 zhān ziam 斩 zhǎn dam³ 崭 zhǎn dam³ 展 zhǎn zin³ 湛 zhàn dam⁵	口语对照888句/附录一
+c28_0260	屡	lou³	lǚ	屡 lǚ lou³ 吕 lǚ lu⁵	口语对照888句/附录一
+c28_0261	履	li²	lǚ	履 lǚ li² li³ 率 lǚ lud⁸ 虑 lǜ li⁶	口语对照888句/附录一
+c28_0262	岛	ddao²	dǎo	岛 dǎo ddao² 导 dǎo ddao² 盗 dào ddao⁶ 道 dào ddao⁵ 到 dào gao⁴ 稻 dào ddiu⁵	口语对照888句/附录一
+c28_0263	崭	dam³	zhǎn	沾 zhān ziam¹ 粘 zhān ziam 斩 zhǎn dam³ 崭 zhǎn dam³ 展 zhǎn zin³ 湛 zhàn dam⁵	口语对照888句/附录一
+c28_0264	崽	zai³	zǎi	宰 zǎi hai² dai³ 载 zǎi dai¹ dai⁴ 崽 zǎi zai³ dai⁸ 仔 zǎi gia³	口语对照888句/附录一
+c28_0265	左	do³	zuǒ	左 zuǒ do³	口语对照888句/附录一
+c28_0266	巩	gong³	gǒng	供 gōng gong 恭 gōng gong 公 gōng gong 躬 gōng gong¹ 宫 gōng gong' 巩 gǒng gong³ 贡 gòn	口语对照888句/附录一
+c28_0267	巫	mu²	wū	巫 wū mu² mou³	口语对照888句/附录一
+c28_0268	巷	hhang⁶	xiàng	响 xiǎng hhiang³ 项 xiàng hhang⁵ 巷 xiàng hhang⁶ 向 xiàng hhio⁴	口语对照888句/附录一
+c28_0269	币	bi⁶	bì	碧 bì beg 闭 bì bi⁶ 币 bì bi⁶ 避 bì bi⁵ 壁 bì beg 臂 bì bi⁵ 毕 bì bid⁸	口语对照888句/附录一
+c28_0270	布	bou⁴	bù	补 bǔ bou³ 部 bù bu⁵ 不 bù bu⁶ 布 bù bou⁴	口语对照888句/附录一
+c28_0271	帆	pan²	fān	帆 fān pan² pang² 烦 fán pan²	口语对照888句/附录一
+c28_0272	席	sio⁵	xí	席 xí sio⁵ dia⁵	口语对照888句/附录一
+c28_0273	帷	ui²	wéi	威 wēi ui¹ 委 wēi ui¹ 危 wēi ngui² 微 wēi vui² 薇 wēi vui² 为 wéi ui³ 惟 wéi ui³ 帷 wéi 	口语对照888句/附录一
+c28_0274	常	diang²	cháng	偿 cháng diang² dio² 常 cháng diang²	口语对照888句/附录一
+c28_0275	年	hhi²	nián	NIAN 年 nián hhi²	口语对照888句/附录一
+c28_0276	幻	hhuan⁶	huàn	幻 huàn hhuan⁶	口语对照888句/附录一
+c28_0277	床	so²	chuáng	幢 chuáng duang 床 chuáng so²	口语对照888句/附录一
+c28_0278	序	si⁵	xù	叙 xù si⁵ 序 xù si⁵ 婿 xù si	口语对照888句/附录一
+c28_0279	库	hou⁴	kù	枯 kū gu¹ 哭 kū hao⁴ 苦 kǔ hou³ 库 kù hou⁴ 裤 kù hou⁴	口语对照888句/附录一
+c28_0280	废	pui⁴	fei	肺 fei hhui⁴ pui 废 fei pui⁴	口语对照888句/附录一
+c28_0281	度	ddou¹	dù	度 dù ddou¹ ddu⁶	口语对照888句/附录一
+c28_0282	座	so⁶	zuò	座 zuò so⁶ do⁴ 作 zuò do⁶	口语对照888句/附录一
+c28_0283	廉	liam²	lián	LIAN 廉 lián liam²	口语对照888句/附录一
+c28_0284	开	hui¹	kai	KAI 开 kai hui¹	口语对照888句/附录一
+c28_0285	异	yi⁵	yì	旧 yl ngi 异 yì yi⁵	口语对照888句/附录一
+c28_0286	弄	long⁶	nòng	农 nóng nong² 脓 nóng nong² 弄 nòng long⁶	口语对照888句/附录一
+c28_0287	弊	bi⁵	bì	逼 bī beg⁷ 鼻 bí pi¹ 笔 bǐ bid⁷ 比 bǐ bi² 必 bì bid 弊 bì bi⁵	口语对照888句/附录一
+c28_0288	弦	hhin²	xián	先 xiān dai¹ din 弦 xián hhin²	口语对照888句/附录一
+c28_0289	弯	uan¹	wān	弯 wān uan¹ 完 wán yuan² 玩 wán nguan⁵ 顽 wán nguan² 丸 wán yuan² 碗 wǎn ua³	口语对照888句/附录一
+c28_0290	彩	sai³	cǎi	猜 cai sai 裁 cái sai² 才 cái sai² 材 cái sai² 财 cái sai² 采 cǎo sai³ 彩 cǎi sai³ 菜 cà	口语对照888句/附录一
+c28_0291	彪	biao¹	biāo	镖 biāo biao¹ 彪 biāo biao¹	口语对照888句/附录一
+c28_0292	彻	sid⁷	che	车 chē sia¹ 彻 che sid⁷	口语对照888句/附录一
+c28_0293	往	uang³	wǎng	往 wǎng uang³ 网 wǎng mang 忘 wàng vang² 妄 wàng mang⁶ 旺 wàng uang⁵	口语对照888句/附录一
+c28_0294	很	heng⁶	hěn	很 hěn heng⁶ geg 狠 hěn hin³heng⁶	口语对照888句/附录一
+c28_0295	徐	si²	xú	须 xū si¹ siu¹ 徐 xú si²	口语对照888句/附录一
+c28_0296	微	vui²	wēi	威 wēi ui¹ 委 wēi ui¹ 危 wēi ngui² 微 wēi vui² 薇 wēi vui² 为 wéi ui³ 惟 wéi ui³ 帷 wéi 	口语对照888句/附录一
+c28_0297	徽	hhui²	huī	徽 huī hhui²	口语对照888句/附录一
+c28_0298	心	dim¹	xīn	辛 xīn din¹ 锌 xīn din¹ 新 xīn din¹ 薪 xīn din¹ 心 xīn dim¹ 欣 xīn hhin¹ 寻 xín sim²	口语对照888句/附录一
+c28_0299	忑	nog⁷	nù	女 nǚ ni³ 衄 nù nog 忑 nù nog⁷	口语对照888句/附录一
+c28_0300	忘	vang²	wàng	往 wǎng uang³ 网 wǎng mang 忘 wàng vang² 妄 wàng mang⁶ 旺 wàng uang⁵	口语对照888句/附录一
+c28_0301	忙	mang²	máng	忙 máng mang²	口语对照888句/附录一
+c28_0302	快	hue⁴	kuài	KUAI 快 kuài hue⁴	口语对照888句/附录一
+c28_0303	念	niam⁵	niàn	念 niàn niam⁵ niam¹ NIANG	口语对照888句/附录一
+c28_0304	怀	hhuai²	huái	HUAI 怀 huái hhuai² 坏 huài hhuai²	口语对照888句/附录一
+c28_0305	怎	da⁶	zěn	ZEN 怎 zěn da⁶	口语对照888句/附录一
+c28_0306	怒	nao³	nù	怒 nù nao³ nu⁶ NU	口语对照888句/附录一
+c28_0307	怜	lin²	lián	莲 lián lin² lai² 怜 lián lin²	口语对照888句/附录一
+c28_0308	恋	lin⁶	liàn	恋 liàn lin⁶ 链 liàn lin⁵ 炼 liàn lin⁵ 练 liàn lin⁵	口语对照888句/附录一
+c28_0309	恢	hhui²	huī	灰 huī hhu¹ hhui¹ 恢 huī hhui²	口语对照888句/附录一
+c28_0310	恨	hhun⁵	hèn	恨 hèn hhun⁵	口语对照888句/附录一
+c28_0311	恩	in¹	en	恩 en in¹	口语对照888句/附录一
+c28_0312	恰	hab⁷	qià	恰 qià hab⁷	口语对照888句/附录一
+c28_0313	恳	hin³	kěn	恳 kěn hin³ 垦 kěn hin³	口语对照888句/附录一
+c28_0314	恶	og⁷	è	鹅 é gho² 恶 è og⁷ 鳄 è ngag⁷	口语对照888句/附录一
+c28_0315	悔	hhui⁴	huǐ	回 huí ddui³ hhui³ 悔 huǐ hhui⁴	口语对照888句/附录一
+c28_0316	患	hhuan⁵	huàn	环 huán hhuan² 患 huàn hhuan⁵ 焕 huàn hhuan⁶ 换 huàn ua¹	口语对照888句/附录一
+c28_0317	您	nin²	nín	NIN 您 nín nin²	口语对照888句/附录一
+c28_0318	悬	hhin²	xuán	悬 xuán hhin² hhin¹ 选 xuǎn duan³	口语对照888句/附录一
+c28_0319	惜	se⁶	xī	西 xī dai¹ 夕 xī zeg 昔 xī deg 惜 xī se⁶ 膝 xī sid	口语对照888句/附录一
+c28_0320	惟	ui³	wéi	威 wēi ui¹ 委 wēi ui¹ 危 wēi ngui² 微 wēi vui² 薇 wēi vui² 为 wéi ui³ 惟 wéi ui³ 帷 wéi 	口语对照888句/附录一
+c28_0321	惠	hhui⁶	huì	惠 huì hhui⁶	口语对照888句/附录一
+c28_0322	惨	sam³	cǎn	参 cān sam¹ 惨 cǎn sam³	口语对照888句/附录一
+c28_0323	想	dio⁵	xiǎng	想 xiǎng dio⁵	口语对照888句/附录一
+c28_0324	慈	se³	cí	慈 cí se³ 磁 cí se³ 辞 cí. se³ 词 cí se³	口语对照888句/附录一
+c28_0325	慢	man¹	màn	漫 màn man⁶ 慢 màn man¹	口语对照888句/附录一
+c28_0326	慨	hai⁴	kǎi	凯 kǎi hai² 慨 kǎi hai⁴	口语对照888句/附录一
+c28_0327	憾	hham⁵	hàn	焊 hàn hhan⁵ 憾 hàn hham⁵	口语对照888句/附录一
+c28_0328	懈	hhai⁶	xie	懈 xie hhai⁶ 蟹 xie hhoi⁵	口语对照888句/附录一
+c28_0329	成	zia²	chéng	撑 chēng he¹ seng 称 chēng seng' sin⁴ 成 chéng zia² seng²	口语对照888句/附录一
+c28_0330	我	ghua³	wǒ	我 wǒ ghua³ hhua³ 卧 wò ngo⁶	口语对照888句/附录一
+c28_0331	战	zin⁵	zhàn	站 zhàn hia⁵ dam⁵ 战 zhàn zin⁵	口语对照888句/附录一
+c28_0332	房	bang²	fáng	方 fāng fang' 坊 fāng pang' 芳 fāng pang' 房 fáng bang² 防 fáng pang² 妨 fáng pang²	口语对照888句/附录一
+c28_0333	扁	bin³	biǎn	编 biān pin¹ 鞭 biān bi¹ 边 biān bi¹ 扁 biǎn bin³ 贬 biǎn bin³ 辩 biàn bin⁵ 辨 biàn bin	口语对照888句/附录一
+c28_0334	扇	din⁴	shān	SHAN 扇 shān din⁴	口语对照888句/附录一
+c28_0335	才	sai²	cái	猜 cai sai 裁 cái sai² 才 cái sai² 材 cái sai² 财 cái sai² 采 cǎo sai³ 彩 cǎi sai³ 菜 cà	口语对照888句/附录一
+c28_0336	托	ho⁶	tuō	脱 tuō hud 拖 tuō hua¹ 托 tuō ho⁶ 妥 tuǒ ho³ 拓 tuò hog	口语对照888句/附录一
+c28_0337	扣	hou⁴	kòu	扣 kòu hou⁴	口语对照888句/附录一
+c28_0338	扫	dao⁴	sǎo	SAO 扫 sǎo dao⁴	口语对照888句/附录一
+c28_0339	找	ziao³	zhǎo	招 zhāo ziao¹ 找 zhǎo ziao³ 爪 zhǎo yiao³ 赵 zhào ziao⁵ 召 zhào ziao¹	口语对照888句/附录一
+c28_0340	承	deng²	chéng	诚 chéng seng² 城 chéng dia² 盛“ chéng deng 程 chéng seng² 乘 chéng seng 承 chéng deng	口语对照888句/附录一
+c28_0341	抄	sao¹	chāo	CHAO 抄 chāo sao¹	口语对照888句/附录一
+c28_0342	抓	dua¹	zhuā	抓 zhuā dua¹	口语对照888句/附录一
+c28_0343	抽	siu¹	chōu	CHOU 抽 chōu siu¹ siu⁶ 酬 chóu siu²	口语对照888句/附录一
+c28_0344	担	dda¹	dàn	胆 dǎn dda³ 淡 dàn ddam⁵ 旦 dàn ddan⁶ 担 dàn dda¹ 但 dàn ddan⁵ 诞 dàn ddan⁶	口语对照888句/附录一
+c28_0345	拉	la⁶	la	拉 la la⁶ 蜡 là la⁵ 腊 là la⁵ 辣 là lua⁵	口语对照888句/附录一
+c28_0346	拐	guai³	guǎi	60286624359拐 guǎi guai³ 怪 guài guai	口语对照888句/附录一
+c28_0347	拖	hua¹	tuō	脱 tuō hud 拖 tuō hua¹ 托 tuō ho⁶ 妥 tuǒ ho³ 拓 tuò hog	口语对照888句/附录一
+c28_0348	拙	duad⁷	zhuō	拙 zhuō duad⁷ 浊 zhuó dog	口语对照888句/附录一
+c28_0349	拚	peng⁴	pīn	拚 pīn peng⁴	口语对照888句/附录一
+c28_0350	招	ziao¹	zhāo	招 zhāo ziao¹ 找 zhǎo ziao³ 爪 zhǎo yiao³ 赵 zhào ziao⁵ 召 zhào ziao¹	口语对照888句/附录一
+c28_0351	拣	gan³	jiǎn	拣 jiǎn gan³	口语对照888句/附录一
+c28_0352	拧	neng²	níng	拧 níng neng²	口语对照888句/附录一
+c28_0353	拼	peng⁴	pīn	PIN 拼 pīn peng⁴	口语对照888句/附录一
+c28_0354	持	si²	chí	吃 chī zia⁵ 持 chí si²	口语对照888句/附录一
+c28_0355	挖	uad⁷	wā	WA 挖 wā uad⁷	口语对照888句/附录一
+c28_0356	挣	zeng⁵	zhēng	症 zhēng zeng 征 zhēng zeng' 争 zhēng ze¹ 挣 zhēng zeng⁵ 睁 zhēng zeng 筝 zhēng zeng	口语对照888句/附录一
+c28_0357	挥	hhui¹	huī	HUI 挥 huī hhui¹	口语对照888句/附录一
+c28_0358	挪	no²	nuó	傩 nuó no² 挪 nuó no² 糯 nuò no⁶	口语对照888句/附录一
+c28_0359	振	zin³	zhen	针 zhēn ziam 真 zhēn zin¹ 珍 zhēn zin¹ 枕 zhěn zim³ 诊 zhěn zin³ 震 zhen zin³ 振 zhen z	口语对照888句/附录一
+c28_0360	换	ua¹	huàn	环 huán hhuan² 患 huàn hhuan⁵ 焕 huàn hhuan⁶ 换 huàn ua¹	口语对照888句/附录一
+c28_0361	掌	zio³	zhǎng	掌 zhǎng zio³ ziang³	口语对照888句/附录一
+c28_0362	排	bai²	pǎi	排 pǎi bai² pai² 派 pài pai	口语对照888句/附录一
+c28_0363	提	hoi²	tí	题 tí ddoi² 提 tí hoi² 体 tǐ hi³ 替 tì hoi⁴	口语对照888句/附录一
+c28_0364	携	hhi¹	xie	携 xie hhi¹	口语对照888句/附录一
+c28_0365	摘	ddia⁶	zhai	ZHAI 摘 zhai ddia⁶	口语对照888句/附录一
+c28_0366	摸	mou²	mō	MO 摸 mō mou²	口语对照888句/附录一
+c28_0367	撑	he¹	chēng	撑 chēng he¹ seng 称 chēng seng' sin⁴ 成 chéng zia² seng²	口语对照888句/附录一
+c28_0368	播	bo⁶	bō	播 bō bo⁶	口语对照888句/附录一
+c28_0369	擦	sua⁶	cā	擦 cā sua⁶	口语对照888句/附录一
+c28_0370	收	diu¹	shōu	SHOU 收 shōu diu¹	口语对照888句/附录一
+c28_0371	效	hhiao⁵	xiào	效 xiào hhiao⁵ 笑 xiào sio⁴	口语对照888句/附录一
+c28_0372	敏	min³	mǐn	敏 mǐn min³	口语对照888句/附录一
+c28_0373	救	giu⁴	jiù	韭 jiǔ gao³ 九 jiǔ gao³ 就 jiù ziu⁵ 救 jiù giu4 舅 jiù gu⁵	口语对照888句/附录一
+c28_0374	斋	dai¹	zhai	斋 zhai dai¹ ze¹ 宅 zhái zeg⁷	口语对照888句/附录一
+c28_0375	斗	ddao³	dǒu	斗 dǒu ddao³	口语对照888句/附录一
+c28_0376	斗	ddou⁴	dòu	斗 dòu ddou⁴ ddao 豆 dòu ddao¹ ddou4	口语对照888句/附录一
+c28_0377	斜	dia²	xie	协 xié hhiab⁸ 斜 xie dia²	口语对照888句/附录一
+c28_0378	斩	dam³	zhǎn	沾 zhān ziam¹ 粘 zhān ziam 斩 zhǎn dam³ 崭 zhǎn dam³ 展 zhǎn zin³ 湛 zhàn dam⁵	口语对照888句/附录一
+c28_0379	断	ddui⁵	duàn	断 duàn ddui⁵ 段 duàn dduan⁵ 锻 duàn dduan⁶	口语对照888句/附录一
+c28_0380	新	din¹	xīn	辛 xīn din¹ 锌 xīn din¹ 新 xīn din¹ 薪 xīn din¹ 心 xīn dim¹ 欣 xīn hhin¹ 寻 xín sim²	口语对照888句/附录一
+c28_0381	旁	pang²	páng	旁 páng pang² 胖 pàng pang	口语对照888句/附录一
+c28_0382	旅	li²	lǚ	旅 lǚ li²	口语对照888句/附录一
+c28_0383	无	vo²	wú	诬 wū mu² 屋 wū su⁴ 无 wú vo²	口语对照888句/附录一
+c28_0384	旦	ddan⁶	dàn	胆 dǎn dda³ 淡 dàn ddam⁵ 旦 dàn ddan⁶ 担 dàn dda¹ 但 dàn ddan⁵ 诞 dàn ddan⁶	口语对照888句/附录一
+c28_0385	早	da³	zǎo	早 zǎo da³ 澡 zǎo dao³ 灶 zào dao⁴ 噪 zào sao⁴	口语对照888句/附录一
+c28_0386	早	ua⁵	hàn	汗 hán hhan² 韩 hán hhan² 含 hán hham² 涵 hán hham² 喊 hǎn hham³ 汉 hàn hhan⁴ 汗 hàn gu	口语对照888句/附录一
+c28_0387	旺	uang⁵	wàng	往 wǎng uang³ 网 wǎng mang 忘 wàng vang² 妄 wàng mang⁶ 旺 wàng uang⁵	口语对照888句/附录一
+c28_0388	昆	hun¹	kūn	KUN 昆 kūn hun¹	口语对照888句/附录一
+c28_0389	明	meng²	míng	MING 明 míng meng² 鸣 míng meng³ 名 míng mia²	口语对照888句/附录一
+c28_0390	显	hhin³	xiǎn	痫 xián gan³ hhan² 显 xiǎn hhin³	口语对照888句/附录一
+c28_0391	晃	hhuang³	huǎng	晃 huǎng hhuang³	口语对照888句/附录一
+c28_0392	晓	hhiao³	xiǎo	晓 xiǎo hhiao³	口语对照888句/附录一
+c28_0393	晖	hhui¹	huī	晖 huī hhui¹ 辉 huī hhui¹	口语对照888句/附录一
+c28_0394	晚	am⁴	wǎn	晚 wǎn am⁴ 腕 wàn uan³ 万 wàn van¹	口语对照888句/附录一
+c28_0395	晨	din²	chén	沉 chén sim² 臣 chén din² 晨 chén din² 尘 chén sin²	口语对照888句/附录一
+c28_0396	替	hoi⁴	tì	题 tí ddoi² 提 tí hoi² 体 tǐ hi³ 替 tì hoi⁴	口语对照888句/附录一
+c28_0397	最	dui⁴	zuì	醉 zuì dui⁴ 最 zuì dui⁴	口语对照888句/附录一
+c28_0398	望	vang⁵	wàng	望 wàng vang⁵ WEI	口语对照888句/附录一
+c28_0399	朝	siao²	cháo	朝 cháo siao² 潮 cháo siao² 嘲 cháo siao² 炒 chǎo sa³	口语对照888句/附录一
+c28_0400	本	bun³	běn	本 běn bun³ 笨 bèn bun⁵	口语对照888句/附录一
+c28_0401	杀	dua⁶	shā	沙 shā dua¹ sa¹ 纱 shā sa¹ de¹ 杀 shā dua⁶	口语对照888句/附录一
+c28_0402	杂	da⁵	zá	砸 zá da⁶ 杂 zá da⁵	口语对照888句/附录一
+c28_0403	李	li³	ly	李 lY li³ 立 l lib⁸ 粒 lì liab⁸ 丽 lì li⁴	口语对照888句/附录一
+c28_0404	材	sai²	cái	猜 cai sai 裁 cái sai² 才 cái sai² 材 cái sai² 财 cái sai² 采 cǎo sai³ 彩 cǎi sai³ 菜 cà	口语对照888句/附录一
+c28_0405	杜	ddu⁶	dù	渡 dù ddu⁶ 杜 dù ddu⁶	口语对照888句/附录一
+c28_0406	条	ddiao²	tiáo	TIAO 条 tiáo ddiao²	口语对照888句/附录一
+c28_0407	来	lai²	lái	LAI 来 lái lai²	口语对照888句/附录一
+c28_0408	杭	hhang²	háng	杭 háng hhang²	口语对照888句/附录一
+c28_0409	枉	uang³	wǎng	王 wáng uang² ui² 枉 wǎng uang³	口语对照888句/附录一
+c28_0410	枕	zim³	zhěn	针 zhēn ziam 真 zhēn zin¹ 珍 zhēn zin¹ 枕 zhěn zim³ 诊 zhěn zin³ 震 zhen zin³ 振 zhen z	口语对照888句/附录一
+c28_0411	枚	mo⁵	méi	玫瑰 méigui vue² gui⁴ 枚 méi mo⁵ mui²	口语对照888句/附录一
+c28_0412	枣	dao³	zǎo	枣 zǎo dao³ dao²	口语对照888句/附录一
+c28_0413	枯	gu¹	kū	枯 kū gu¹ 哭 kū hao⁴ 苦 kǔ hou³ 库 kù hou⁴ 裤 kù hou⁴	口语对照888句/附录一
+c28_0414	染	yiam³	rǎn	然 rán yin² 燃 rán yin² 染 rǎn yiam³	口语对照888句/附录一
+c28_0415	查	za⁶	zha	查 zha za⁶ 渣 zhā za⁶	口语对照888句/附录一
+c28_0416	栅	da⁶	zhà	眨 zhǎ dab⁷ 诈 zhà da⁶ 炸 zhà da⁴ 榨 zhà da⁴ 栅 zhà da⁶	口语对照888句/附录一
+c28_0417	校	hhiao⁵	xiào	小 xiǎo doi⁴ diao³ 校 xiào hhiao⁵	口语对照888句/附录一
+c28_0418	根	gin¹	gēn	GEN 根 gēn gin¹	口语对照888句/附录一
+c28_0419	栽	dai¹	zai	ZAI 栽 zai dai¹	口语对照888句/附录一
+c28_0420	桌	ddo⁶	zhuō	卓 zhuō duag 桌 zhuō ddo⁶ 捉 zhuō sog	口语对照888句/附录一
+c28_0421	梅	vue²	méi	霉 méi vue² vui² 梅 méi vue²	口语对照888句/附录一
+c28_0422	梨	li²	lí	梨 lí li²	口语对照888句/附录一
+c28_0423	梯	hui¹	ti	梯 ti hui¹ 踢 tī had 体 ti hi³	口语对照888句/附录一
+c28_0424	棉	mi²	mián	棉 mián mi² min² 绵 mián min²	口语对照888句/附录一
+c28_0425	棍	gun⁴	gùn	滚 gǔn gun³ 棍 gùn gun4	口语对照888句/附录一
+c28_0426	森	dim²	sēn	森 sēn dim² sim¹ SHA	口语对照888句/附录一
+c28_0427	楂	sa²	zhā	楂 zhā sa²	口语对照888句/附录一
+c28_0428	楷	hai³	kǎi	楷 kǎi hai³	口语对照888句/附录一
+c28_0429	楼	lao²	lóu	LOU 楼 lóu lao²	口语对照888句/附录一
+c28_0430	榄	gam³	gǎnlǎn	橄榄 gǎnlǎn gam³lam³	口语对照888句/附录一
+c28_0431	榨	da⁴	zhà	眨 zhǎ dab⁷ 诈 zhà da⁶ 炸 zhà da⁴ 榨 zhà da⁴ 栅 zhà da⁶	口语对照888句/附录一
+c28_0432	榴	lao²	liú	榴 liú lao²	口语对照888句/附录一
+c28_0433	横	hhue²	heng	横 heng hhue²hhong²	口语对照888句/附录一
+c28_0434	橡	diang⁶	xiàng	象 xiàng diang⁵sio⁵ 橡 xiàng diang⁶	口语对照888句/附录一
+c28_0435	檬	neng²	níngméng	柠檬 níngméng neng² mong⁶	口语对照888句/附录一
+c28_0436	次	si⁴	cì	此 cY ze³ se³ 次 cì si⁴	口语对照888句/附录一
+c28_0437	欣	hhin¹	xīn	辛 xīn din¹ 锌 xīn din¹ 新 xīn din¹ 薪 xīn din¹ 心 xīn dim¹ 欣 xīn hhin¹ 寻 xín sim²	口语对照888句/附录一
+c28_0438	欧	ou¹	ōu	欧 ōu ou¹	口语对照888句/附录一
+c28_0439	款	huan³	kuǎn	款 kuǎn huan³	口语对照888句/附录一
+c28_0440	歇	hhe⁶	xie	歇 xie hhe⁶ 鞋 xié oi²	口语对照888句/附录一
+c28_0441	此	ze³	cy	此 cY ze³ se³ 次 cì si⁴	口语对照888句/附录一
+c28_0442	步	bou¹	bù	步 bù bou¹	口语对照888句/附录一
+c28_0443	武	vu³	wǔ	武 wǔ vu³ 五 wǔ ngou⁵ 伍 wǔngou⁵u² 午 wǔ ngou⁵ 舞 wǔ mou⁵ 侮 wǔ vu²	口语对照888句/附录一
+c28_0444	歪	uai¹	wāi	WAI 歪 wāi uai¹	口语对照888句/附录一
+c28_0445	殴	ou¹	ōu	OU 殴 ōu ou¹	口语对照888句/附录一
+c28_0446	段	dduan⁵	duàn	断 duàn ddui⁵ 段 duàn dduan⁵ 锻 duàn dduan⁶	口语对照888句/附录一
+c28_0447	毁	hhui³	huǐ	毁 huǐ hhui³	口语对照888句/附录一
+c28_0448	每	mui³	měi	美 měi mui³ 每 měi mui³	口语对照888句/附录一
+c28_0449	毒	ddag⁸	dú	都 dū ddu¹ 毒 dú ddag⁸ 读 dú pag 独 dú ddog 肚 dǔ ddou³ 赌 dǔ ddu²	口语对照888句/附录一
+c28_0450	比	bi²	bǐ	逼 bī beg⁷ 鼻 bí pi¹ 笔 bǐ bid⁷ 比 bǐ bi² 必 bì bid 弊 bì bi⁵	口语对照888句/附录一
+c28_0451	毕	bid⁸	bì	碧 bì beg 闭 bì bi⁶ 币 bì bi⁶ 避 bì bi⁵ 壁 bì beg 臂 bì bi⁵ 毕 bì bid⁸	口语对照888句/附录一
+c28_0452	毛	mao²	máo	毛 máo mao² mo² 矛 máo mao²	口语对照888句/附录一
+c28_0453	毫	hhao²	háo	豪 háo hhao² 毫 háo hhao² 号 háo hao² 好 hǎo hho³ 耗 hào hhao⁶ 浩 hào hhao⁶ 号 hào hho¹	口语对照888句/附录一
+c28_0454	民	min²	mín	MIN 民 mín min²	口语对照888句/附录一
+c28_0455	汇	hhui⁵	huì	汇 huì hhui⁵	口语对照888句/附录一
+c28_0456	汉	hhan⁴	hàn	汗 hán hhan² 韩 hán hhan² 含 hán hham² 涵 hán hham² 喊 hǎn hham³ 汉 hàn hhan⁴ 汗 hàn gu	口语对照888句/附录一
+c28_0457	汗	gua¹	hàn	汗 hán hhan² 韩 hán hhan² 含 hán hham² 涵 hán hham² 喊 hǎn hham³ 汉 hàn hhan⁴ 汗 hàn gu	口语对照888句/附录一
+c28_0458	汗	hhan²	hán	汗 hán hhan² 韩 hán hhan² 含 hán hham² 涵 hán hham² 喊 hǎn hham³ 汉 hàn hhan⁴ 汗 hàn gu	口语对照888句/附录一
+c28_0459	池	si²	chí	池 chí si²	口语对照888句/附录一
+c28_0460	污	u¹	wū	WU 污 wū u¹	口语对照888句/附录一
+c28_0461	沉	sim²	chén	沉 chén sim² 臣 chén din² 晨 chén din² 尘 chén sin²	口语对照888句/附录一
+c28_0462	沙	dua¹	shà	沙 shà dua¹ sa¹ 厦 shà hhia⁶	口语对照888句/附录一
+c28_0463	沟	gao¹	gōu	勾 gōu gao¹ 沟 gōu gao¹ 钩 gōu gao¹	口语对照888句/附录一
+c28_0464	没	vo²	méi	没 méi vo² muad 眉 méi vai²	口语对照888句/附录一
+c28_0465	河	hho²	hé	河 hé hho² 何 hé hho² 荷 hé ²	口语对照888句/附录一
+c28_0466	沸	bui⁴	fei	沸 fei bui⁴ pui 费 fei pui	口语对照888句/附录一
+c28_0467	沾	ziam¹	zhān	沾 zhān ziam¹ 粘 zhān ziam 斩 zhǎn dam³ 崭 zhǎn dam³ 展 zhǎn zin³ 湛 zhàn dam⁵	口语对照888句/附录一
+c28_0468	泄	sid⁷	xie	泄 xie sid⁷	口语对照888句/附录一
+c28_0469	泉	suan²	quán	泉 quán suan² dua² 券 quàn hin⁶	口语对照888句/附录一
+c28_0470	泛	pan⁶	fan	泛 fan pan⁶ ham⁶ 贩 fan pan⁴ ban³ 饭 fàn mue² pan⁵ 范 fan ham⁵	口语对照888句/附录一
+c28_0471	波	bo¹	bō	波 bō bo¹	口语对照888句/附录一
+c28_0472	泵	bong⁶	bèng	泵 bèng bong⁶	口语对照888句/附录一
+c28_0473	泻	dia⁴	xiè	泻 xiè dia⁴	口语对照888句/附录一
+c28_0474	洗	doi³	xǐ	媳 xí deg 习 xí zib⁸ 喜 xǐ hhi³ 洗 xǐ doi³ 细 xì iu⁴	口语对照888句/附录一
+c28_0475	洪	hhong²	hóng	洪 hóng hhong²ang² 宏 hóng hhorg	口语对照888句/附录一
+c28_0476	活	ua⁵	huó	活 huó ua⁵	口语对照888句/附录一
+c28_0477	洽	dab⁸	qià	QIA 洽 qià dab⁸	口语对照888句/附录一
+c28_0478	流	liu²	liú	LIU 刘 liú liu² lao² 流 liú liu² lao² 留 liú lao²	口语对照888句/附录一
+c28_0479	浑	hhun³	hún	婚 hūn hhun¹ 浑 hún hhun³	口语对照888句/附录一
+c28_0480	浩	hhao⁶	hào	豪 háo hhao² 毫 háo hhao² 号 háo hao² 好 hǎo hho³ 耗 hào hhao⁶ 浩 hào hhao⁶ 号 hào hho¹	口语对照888句/附录一
+c28_0481	海	hhai³	hǎi	还 hái hhuan² 海 hǎi hhai³ 害 hài hhai⁵	口语对照888句/附录一
+c28_0482	润	yun⁵	rùn	RUN 润 rùn yun⁵	口语对照888句/附录一
+c28_0483	涨	ziang⁵	zhǎng	长 zhǎng ziang³ 涨 zhǎng ziang⁵ 障 zhàng ziang⁶	口语对照888句/附录一
+c28_0484	涵	hham²	hán	汗 hán hhan² 韩 hán hhan² 含 hán hham² 涵 hán hham² 喊 hǎn hham³ 汉 hàn hhan⁴ 汗 hàn gu	口语对照888句/附录一
+c28_0485	淡	ddam⁵	dàn	胆 dǎn dda³ 淡 dàn ddam⁵ 旦 dàn ddan⁶ 担 dàn dda¹ 但 dàn ddan⁵ 诞 dàn ddan⁶	口语对照888句/附录一
+c28_0486	混	hhun⁴	hùn	混 hùn hhun⁴	口语对照888句/附录一
+c28_0487	添	hiam¹	tiān	添 tiān hiam¹ 填 tián hin²	口语对照888句/附录一
+c28_0488	渐	am⁵	jian	渐 jian am⁵	口语对照888句/附录一
+c28_0489	渡	ddu⁶	dù	渡 dù ddu⁶ 杜 dù ddu⁶	口语对照888句/附录一
+c28_0490	渣	za⁶	zhā	查 zha za⁶ 渣 zhā za⁶	口语对照888句/附录一
+c28_0491	渴	hua⁶	kě	壳 ké hag 可 kě ho³ 渴 kě hua⁶	口语对照888句/附录一
+c28_0492	湛	dam⁵	zhàn	沾 zhān ziam¹ 粘 zhān ziam 斩 zhǎn dam³ 崭 zhǎn dam³ 展 zhǎn zin³ 湛 zhàn dam⁵	口语对照888句/附录一
+c28_0493	滋	se²	zī	兹 zi se ¹ se³ 滋 zī se² se³	口语对照888句/附录一
+c28_0494	滕	heng²	téng	滕 téng heng²	口语对照888句/附录一
+c28_0495	滚	gun³	gǔn	滚 gǔn gun³ 棍 gùn gun4	口语对照888句/附录一
+c28_0496	满	mua³	mǎn	馒 mán man⁶ 满 mǎn mua³	口语对照888句/附录一
+c28_0497	滤	li⁶	lǜ	滤 lǜ li⁶ 律 lǜ lud 绿 lǜ liag	口语对照888句/附录一
+c28_0498	漂	piao¹	piāo	漂 piāo piao¹ 飘 piāo piao¹ 嫖 piáo piao² 票 piào pio⁴	口语对照888句/附录一
+c28_0499	漏	lao¹	lòu	漏 lòu lao¹	口语对照888句/附录一
+c28_0500	漫	man⁶	màn	漫 màn man⁶ 慢 màn man¹	口语对照888句/附录一
+c28_0501	潘	pua¹	pān	潘 pān pua¹hua¹ 盘 pán bua²	口语对照888句/附录一
+c28_0502	潢	uang²	huáng	潢 huáng uang²hhuang² 璜 huáng uang²hhuang² 谎 huǎng hhuang³	口语对照888句/附录一
+c28_0503	潮	siao²	cháo	朝 cháo siao² 潮 cháo siao² 嘲 cháo siao² 炒 chǎo sa³	口语对照888句/附录一
+c28_0504	澡	dao³	zǎo	早 zǎo da³ 澡 zǎo dao³ 灶 zào dao⁴ 噪 zào sao⁴	口语对照888句/附录一
+c28_0505	火	hhue³	huǒ	火 huǒ hhue³ 伙 huǒ hhue³ 或 huò hhog 惑 huò hhog	口语对照888句/附录一
+c28_0506	灭	mid⁸	miè	乜 mie mi⁶ 灭 miè mid⁸	口语对照888句/附录一
+c28_0507	灰	hhu¹	huī	灰 huī hhu¹ hhui¹ 恢 huī hhui²	口语对照888句/附录一
+c28_0508	灶	dao⁴	zào	早 zǎo da³ 澡 zǎo dao³ 灶 zào dao⁴ 噪 zào sao⁴	口语对照888句/附录一
+c28_0509	灾	dai¹	zai	灾 zai dai¹	口语对照888句/附录一
+c28_0510	炒	sa³	chǎo	朝 cháo siao² 潮 cháo siao² 嘲 cháo siao² 炒 chǎo sa³	口语对照888句/附录一
+c28_0511	炸	da⁴	zhà	眨 zhǎ dab⁷ 诈 zhà da⁶ 炸 zhà da⁴ 榨 zhà da⁴ 栅 zhà da⁶	口语对照888句/附录一
+c28_0512	炼	lin⁵	liàn	恋 liàn lin⁶ 链 liàn lin⁵ 炼 liàn lin⁵ 练 liàn lin⁵	口语对照888句/附录一
+c28_0513	烤	hao³	kǎo	烤 kǎo hao³ 靠 kào hao⁶	口语对照888句/附录一
+c28_0514	烦	pan²	fán	帆 fān pan² pang² 烦 fán pan²	口语对照888句/附录一
+c28_0515	烧	dio¹	shāo	烧 shāo dio¹ 稍 shāo diao¹ 少 shǎo zio³ 少 shào siao⁶ 哨 shào diao¹ 绍 shào ziao¹	口语对照888句/附录一
+c28_0516	热	yid⁸	re	热 re yid⁸	口语对照888句/附录一
+c28_0517	焊	hhan⁵	hàn	焊 hàn hhan⁵ 憾 hàn hham⁵	口语对照888句/附录一
+c28_0518	焕	hhuan⁶	huàn	环 huán hhuan² 患 huàn hhuan⁵ 焕 huàn hhuan⁶ 换 huàn ua¹	口语对照888句/附录一
+c28_0519	然	yin²	rán	然 rán yin² 燃 rán yin² 染 rǎn yiam³	口语对照888句/附录一
+c28_0520	煤	vue²	méi	MEI 煤 méi vue²	口语对照888句/附录一
+c28_0521	照	zio⁴	zhào	照 zhào zio⁴ ziao ZHE	口语对照888句/附录一
+c28_0522	煮	du³	zhǔ	煮 zhǔ du³ 瞩 zhǔ ziag 嘱 zhǔ ziag 祝 zhù dog 著 zhù zi⁴ 助 zhù do⁵ 筑 zhù dog	口语对照888句/附录一
+c28_0523	燃	yin²	rán	然 rán yin² 燃 rán yin² 染 rǎn yiam³	口语对照888句/附录一
+c28_0524	爪	yiao³	zhǎo	招 zhāo ziao¹ 找 zhǎo ziao³ 爪 zhǎo yiao³ 赵 zhào ziao⁵ 召 zhào ziao¹	口语对照888句/附录一
+c28_0525	爬	pa²	pá	爬 pá pa²	口语对照888句/附录一
+c28_0526	片	pin⁴	piàn	偏 piān pin¹ 骗 piàn pin 片 piàn pin⁴	口语对照888句/附录一
+c28_0527	牌	bai²	pái	排 pái bai² pai² 牌 pái bai²	口语对照888句/附录一
+c28_0528	牛	ghu²	niú	牛 niú ghu² gu² NONG	口语对照888句/附录一
+c28_0529	物	vud⁸	wù	物 wù vud⁸	口语对照888句/附录一
+c28_0530	犯	ham⁵	fan	犯 fan ham⁵	口语对照888句/附录一
+c28_0531	狂	huang²	kuáng	框 kuāng huang' 狂 kuáng huang² 矿 kuàng huang⁴ 况 kuàng huang⁴	口语对照888句/附录一
+c28_0532	狠	hin³	hěn	很 hěn heng⁶ geg 狠 hěn hin³heng⁶	口语对照888句/附录一
+c28_0533	猛	mong³	měng	猛 měng mong³ mong⁶	口语对照888句/附录一
+c28_0534	猫	niao¹	māo	猫 māo niao¹	口语对照888句/附录一
+c28_0535	献	hhin⁴	xiàn	险 xiǎn hhiam³ 献 xiàn hhin⁴ 线 xiàn dua⁴	口语对照888句/附录一
+c28_0536	猴	gao²	hóu	猴 hóu gao²	口语对照888句/附录一
+c28_0537	猾	gud⁸	huá	猾 huá gud⁸	口语对照888句/附录一
+c28_0538	玄	hhin²	xuán	喧 xuān hhin 玄 xuán hhin²	口语对照888句/附录一
+c28_0539	率	lud⁸	lǚ	履 lǚ li² li³ 率 lǚ lud⁸ 虑 lǜ li⁶	口语对照888句/附录一
+c28_0540	王	uang²	wáng	王 wáng uang² ui² 枉 wǎng uang³	口语对照888句/附录一
+c28_0541	玩	nguan⁵	wán	弯 wān uan¹ 完 wán yuan² 玩 wán nguan⁵ 顽 wán nguan² 丸 wán yuan² 碗 wǎn ua³	口语对照888句/附录一
+c28_0542	环	hhuan²	huán	环 huán hhuan² 患 huàn hhuan⁵ 焕 huàn hhuan⁶ 换 huàn ua¹	口语对照888句/附录一
+c28_0543	现	hhin⁴	xiàn	现 xiàn hhin⁴ hhin⁵ hhin	口语对照888句/附录一
+c28_0544	珍	zin¹	zhēn	针 zhēn ziam 真 zhēn zin¹ 珍 zhēn zin¹ 枕 zhěn zim³ 诊 zhěn zin³ 震 zhen zin³ 振 zhen z	口语对照888句/附录一
+c28_0545	理	li³	ly	里 lY li³ lai 理 lY li³	口语对照888句/附录一
+c28_0546	琢	dduag⁷	zhuó	着 zhuó ziog8 琢 zhuó dduag⁷ 镯 zhuó do⁵	口语对照888句/附录一
+c28_0547	瑞	dui⁶	ruì	瑞 ruì dui⁶	口语对照888句/附录一
+c28_0548	瑰	vue²	méigui	玫瑰 méigui vue² gui⁴ 枚 méi mo⁵ mui²	口语对照888句/附录一
+c28_0549	璃	bo¹	bōli	玻璃 bōli bo¹li² 博 bó bag	口语对照888句/附录一
+c28_0550	璜	uang²	huáng	潢 huáng uang²hhuang² 璜 huáng uang²hhuang² 谎 huǎng hhuang³	口语对照888句/附录一
+c28_0551	瓦	hhia⁵	wǎ	瓦 wǎ hhia⁵ hhua² 袜 wà vad⁸	口语对照888句/附录一
+c28_0552	瓷	se²	cí	瓷 cí se²	口语对照888句/附录一
+c28_0553	甜	ddiam²	tián	甜 tián ddiam²	口语对照888句/附录一
+c28_0554	画	ue¹	huà	画 huà ue¹ ue⁵ 划 huà ue ue⁵ 话 huà ue	口语对照888句/附录一
+c28_0555	留	lao²	liú	LIU 刘 liú liu² lao² 流 liú liu² lao² 留 liú lao²	口语对照888句/附录一
+c28_0556	番	hhuan¹	fān	番 fān hhuan¹	口语对照888句/附录一
+c28_0557	疗	liao²	liáo	疗 liáo liao² 辽 liáo liao²	口语对照888句/附录一
+c28_0558	疮	so¹	chuāng	窗 chuāng hiang' 疮 chuāng so¹	口语对照888句/附录一
+c28_0559	疼	heng²	téng	疼 téng heng² ddong⁶ TI	口语对照888句/附录一
+c28_0560	痕	hhun²	hén	痕 hén hhun²	口语对照888句/附录一
+c28_0561	痫	gan³	xián	痫 xián gan³ hhan² 显 xiǎn hhin³	口语对照888句/附录一
+c28_0562	痴	si¹	chī	CHI 痴 chī si¹	口语对照888句/附录一
+c28_0563	皂	dao²	zào	皂 zào dao²	口语对照888句/附录一
+c28_0564	皇	uang²	huáng	皇 huáng uang²hhuang² 凰 huáng uang²hhuang²	口语对照888句/附录一
+c28_0565	皮	pue²	pí	脾 pí pi²bi² 皮 pí pue² 匹 pī pid	口语对照888句/附录一
+c28_0566	盒	ab³	hé	合 hé hhab⁸ 盒 hé ab³	口语对照888句/附录一
+c28_0567	盗	ddao⁶	dào	岛 dǎo ddao² 导 dǎo ddao² 盗 dào ddao⁶ 道 dào ddao⁵ 到 dào gao⁴ 稻 dào ddiu⁵	口语对照888句/附录一
+c28_0568	盘	bua²	pán	潘 pān pua¹hua¹ 盘 pán bua²	口语对照888句/附录一
+c28_0569	盟	mong²	méng	盟 méng mong²	口语对照888句/附录一
+c28_0570	盲	mang²	máng	芒 máng miang² 盲 máng mang² MAO	口语对照888句/附录一
+c28_0571	相	dio¹	xiāng	XIANG 相 xiāng dio¹	口语对照888句/附录一
+c28_0572	盼	pan⁶	pàn	判 pàn puan⁴ 叛 pàn buan⁵ 盼 pàn pan⁶	口语对照888句/附录一
+c28_0573	盾	ddun⁶	dùn	盾 dùn ddun⁶	口语对照888句/附录一
+c28_0574	眉	vai²	méi	没 méi vo² muad 眉 méi vai²	口语对照888句/附录一
+c28_0575	看	mo¹	kàn	看 kàn mo¹ han⁴	口语对照888句/附录一
+c28_0576	真	zin¹	zhēn	针 zhēn ziam 真 zhēn zin¹ 珍 zhēn zin¹ 枕 zhěn zim³ 诊 zhěn zin³ 震 zhen zin³ 振 zhen z	口语对照888句/附录一
+c28_0577	眠	min²	mián	眠 mián min²	口语对照888句/附录一
+c28_0578	眨	dab⁷	zhǎ	眨 zhǎ dab⁷ 诈 zhà da⁶ 炸 zhà da⁴ 榨 zhà da⁴ 栅 zhà da⁶	口语对照888句/附录一
+c28_0579	着	ddio⁵	zhe	着 zhe ddio⁵	口语对照888句/附录一
+c28_0580	着	ddo⁵	zhāo	着 zhāo ddo⁵ ziog8	口语对照888句/附录一
+c28_0581	瞒	mua²	mán	瞒 mán mua²	口语对照888句/附录一
+c28_0582	矛	mao²	máo	毛 máo mao² mo² 矛 máo mao²	口语对照888句/附录一
+c28_0583	短	dde³	duǎn	端 duān dduan¹ 短 duǎn dde³	口语对照888句/附录一
+c28_0584	矿	huang⁴	kuàng	框 kuāng huang' 狂 kuáng huang² 矿 kuàng huang⁴ 况 kuàng huang⁴	口语对照888句/附录一
+c28_0585	码	ve³	mǎ	马 mǎ ve³ 码 mǎ ve³ 吗 mǎ ma³ 骂 mà me¹	口语对照888句/附录一
+c28_0586	砍	ham³	kǎn	砍 kǎn ham³	口语对照888句/附录一
+c28_0587	砸	da⁶	zá	砸 zá da⁶ 杂 zá da⁵	口语对照888句/附录一
+c28_0588	碗	ua³	wǎn	弯 wān uan¹ 完 wán yuan² 玩 wán nguan⁵ 顽 wán nguan² 丸 wán yuan² 碗 wǎn ua³	口语对照888句/附录一
+c28_0589	碱	giam³	jiǎn	碱 jiǎn giam³	口语对照888句/附录一
+c28_0590	碾	nin³	niǎn	碾 niǎn nin³	口语对照888句/附录一
+c28_0591	磁	se³	cí	慈 cí se³ 磁 cí se³ 辞 cí. se³ 词 cí se³	口语对照888句/附录一
+c28_0592	礼	li³	ly	黎 lí loi² li² 礼 lY li³	口语对照888句/附录一
+c28_0593	祖	dou³	zǔ	祖 zǔ dou³ 阻 zǔ do³ 组 zǔ du²	口语对照888句/附录一
+c28_0594	祥	diang²	xiáng	祥 xiáng diang² diang³ 享 xiǎng hhiang³	口语对照888句/附录一
+c28_0595	票	pio⁴	piào	漂 piāo piao¹ 飘 piāo piao¹ 嫖 piáo piao² 票 piào pio⁴	口语对照888句/附录一
+c28_0596	祸	hhua⁵	huò	获 huò pog hhog⁷ 祸 huò hhua⁵	口语对照888句/附录一
+c28_0597	禁	gim⁴	jīn	JIN 禁 jīn gim⁴	口语对照888句/附录一
+c28_0598	离	li²	lí	离 lí li² 丽 lí li² 厘 lí li²	口语对照888句/附录一
+c28_0599	秀	diu⁴	xiù	秀 xiù diu⁴ 锈 xiù diu⁴	口语对照888句/附录一
+c28_0600	科	hua¹	kē	科 kē hua¹ ho¹	口语对照888句/附录一
+c28_0601	程	seng²	chéng	诚 chéng seng² 城 chéng dia² 盛“ chéng deng 程 chéng seng² 乘 chéng seng 承 chéng deng	口语对照888句/附录一
+c28_0602	稍	diao¹	shāo	烧 shāo dio¹ 稍 shāo diao¹ 少 shǎo zio³ 少 shào siao⁶ 哨 shào diao¹ 绍 shào ziao¹	口语对照888句/附录一
+c28_0603	稻	ddiu⁵	dào	岛 dǎo ddao² 导 dǎo ddao² 盗 dào ddao⁶ 道 dào ddao⁵ 到 dào gao⁴ 稻 dào ddiu⁵	口语对照888句/附录一
+c28_0604	窄	oi⁵	zhǎi	窄 zhǎi oi⁵ zeg⁷ 寨 zhài sai⁶	口语对照888句/附录一
+c28_0605	窝	o¹	wō	WO 窝 wō o¹	口语对照888句/附录一
+c28_0606	立	lib⁸	l	李 lY li³ 立 l lib⁸ 粒 lì liab⁸ 丽 lì li⁴	口语对照888句/附录一
+c28_0607	站	hia⁵	zhàn	站 zhàn hia⁵ dam⁵ 战 zhàn zin⁵	口语对照888句/附录一
+c28_0608	端	dduan¹	duān	端 duān dduan¹ 短 duǎn dde³	口语对照888句/附录一
+c28_0609	笑	sio⁴	xiào	效 xiào hhiao⁵ 笑 xiào sio⁴	口语对照888句/附录一
+c28_0610	笔	bid⁷	bǐ	逼 bī beg⁷ 鼻 bí pi¹ 笔 bǐ bid⁷ 比 bǐ bi² 必 bì bid 弊 bì bi⁵	口语对照888句/附录一
+c28_0611	笨	bun⁵	bèn	本 běn bun³ 笨 bèn bun⁵	口语对照888句/附录一
+c28_0612	笼	long²	lóng	笼 lóng long² lang² 隆 lóng long²	口语对照888句/附录一
+c28_0613	筷	huai⁴	kuài	筷 kuài huai⁴ 块 kuài huai⁴	口语对照888句/附录一
+c28_0614	筹	siu²	chóu	筹 chóu siu²	口语对照888句/附录一
+c28_0615	管	guan³	guǎn	观 guān guan 管 guǎn guan³ 灌 guàn guan 罐 guàn guan⁴ 贯 guàn guan 惯 guàn guan	口语对照888句/附录一
+c28_0616	箱	dio¹	xiāng	湘 xiāng diang' 箱 xiāng dio¹	口语对照888句/附录一
+c28_0617	类	lui⁵	lèi	类 lèi lui⁵	口语对照888句/附录一
+c28_0618	粒	liab⁸	lì	李 lY li³ 立 l lib⁸ 粒 lì liab⁸ 丽 lì li⁴	口语对照888句/附录一
+c28_0619	粗	sou¹	cū	粗 cū sou¹ 醋 cù sou⁴ 促 cù sog	口语对照888句/附录一
+c28_0620	粮	lio²	liáng	粮 liáng lio² liang² 粱 liáng liang²	口语对照888句/附录一
+c28_0621	粱	liang²	liáng	粮 liáng lio² liang² 粱 liáng liang²	口语对照888句/附录一
+c28_0622	糟	dao¹	zāo	糟 zāo dao¹ 遭 zāo dao³	口语对照888句/附录一
+c28_0623	糯	no⁶	nuò	傩 nuó no² 挪 nuó no² 糯 nuò no⁶	口语对照888句/附录一
+c28_0624	累	lui⁵	lèi	累 lèi lui⁵ lui³	口语对照888句/附录一
+c28_0625	红	ang²	hóng	虹 hóng hhong hiang 红 hóng ang²	口语对照888句/附录一
+c28_0626	纤	siam¹	xiān	纤 xiān siam¹	口语对照888句/附录一
+c28_0627	纱	sa¹	shā	沙 shā dua¹ sa¹ 纱 shā sa¹ de¹ 杀 shā dua⁶	口语对照888句/附录一
+c28_0628	线	dua⁴	xiàn	险 xiǎn hhiam³ 献 xiàn hhin⁴ 线 xiàn dua⁴	口语对照888句/附录一
+c28_0629	练	lin⁵	liàn	恋 liàn lin⁶ 链 liàn lin⁵ 炼 liàn lin⁵ 练 liàn lin⁵	口语对照888句/附录一
+c28_0630	组	du²	zǔ	祖 zǔ dou³ 阻 zǔ do³ 组 zǔ du²	口语对照888句/附录一
+c28_0631	细	iu⁴	xì	媳 xí deg 习 xí zib⁸ 喜 xǐ hhi³ 洗 xǐ doi³ 细 xì iu⁴	口语对照888句/附录一
+c28_0632	绍	ziao¹	shào	烧 shāo dio¹ 稍 shāo diao¹ 少 shǎo zio³ 少 shào siao⁶ 哨 shào diao¹ 绍 shào ziao¹	口语对照888句/附录一
+c28_0633	绕	yiao²	rùo	RAO 绕 rùo yiao²	口语对照888句/附录一
+c28_0634	给	gib⁷	gěi	GEI 给 gěi gib⁷	口语对照888句/附录一
+c28_0635	绪	si⁶	xù	续 xù dua dog 绪 xù si⁶	口语对照888句/附录一
+c28_0636	维	ui²	wéi	维 wéi ui² 违 wéi ui² 围 wéi ui²	口语对照888句/附录一
+c28_0637	绵	min²	mián	棉 mián mi² min² 绵 mián min²	口语对照888句/附录一
+c28_0638	编	pin¹	biān	编 biān pin¹ 鞭 biān bi¹ 边 biān bi¹ 扁 biǎn bin³ 贬 biǎn bin³ 辩 biàn bin⁵ 辨 biàn bin	口语对照888句/附录一
+c28_0639	缺	hue⁶	quē	QUE 缺 quē hue⁶	口语对照888句/附录一
+c28_0640	罐	guan⁴	guàn	观 guān guan 管 guǎn guan³ 灌 guàn guan 罐 guàn guan⁴ 贯 guàn guan 惯 guàn guan	口语对照888句/附录一
+c28_0641	罗	lo²	luó	LUO 罗 luó lo²	口语对照888句/附录一
+c28_0642	罚	hhuad⁸	fá	发 fā hhuad 罚 fá hhuad⁸ 法 fǎ pad	口语对照888句/附录一
+c28_0643	罪	dui⁵	zuì	罪 zuì dui⁵ due⁵ ZUN	口语对照888句/附录一
+c28_0644	美	mui³	měi	美 měi mui³ 每 měi mui³	口语对照888句/附录一
+c28_0645	群	hun²	qún	QUN 群 qún hun²	口语对照888句/附录一
+c28_0646	翠	sui⁶	cuì	摧 cuī sui' 催 cuī sui¹ 翠 cuì sui⁶ 脆 cuì sui⁶	口语对照888句/附录一
+c28_0647	翻	hhuan¹	fān	翻 fān hhuan¹	口语对照888句/附录一
+c28_0648	考	hao³	kǎo	KAO 考 kǎo hao³	口语对照888句/附录一
+c28_0649	者	ze³	zhě	者 zhě ze³ ze² 这 zhè ze³	口语对照888句/附录一
+c28_0650	而	lu³	ér	而 ér lu³	口语对照888句/附录一
+c28_0651	耗	hhao⁶	hào	豪 háo hhao² 毫 háo hhao² 号 háo hao² 好 hǎo hho³ 耗 hào hhao⁶ 浩 hào hhao⁶ 号 hào hho¹	口语对照888句/附录一
+c28_0652	耳	hhi⁵	ěr	儿 ér lu² yi² 耳 ěr hhi⁵ lu² 二 er yi¹ no⁵ 贰 er yi¹ no⁵	口语对照888句/附录一
+c28_0653	聊	liao²	liáo	LIAO 聊 liáo liao²	口语对照888句/附录一
+c28_0654	聋	lang²	lóng	龙 lóng liang² long² 聋 lóng lang²	口语对照888句/附录一
+c28_0655	联	lin²	lián	联 lián lin² luan² 连 lián lin²	口语对照888句/附录一
+c28_0656	肚	ddou³	dǔ	都 dū ddu¹ 毒 dú ddag⁸ 读 dú pag 独 dú ddog 肚 dǔ ddou³ 赌 dǔ ddu²	口语对照888句/附录一
+c28_0657	肠	ddo²	cháng	肠 cháng ddo² 厂 chǎng siang³ 场 chǎng ddio² 唱 chàng sang 倡 chàng sang	口语对照888句/附录一
+c28_0658	肥	bui²	féi	非 fēi pui¹ 飞 fēi bue¹ 肥 féi bui²	口语对照888句/附录一
+c28_0659	肯	hin³	kěn	KEN 肯 kěn hin³	口语对照888句/附录一
+c28_0660	肺	hhui⁴	fei	肺 fei hhui⁴ pui 废 fei pui⁴	口语对照888句/附录一
+c28_0661	胀	ziang⁵	zhàng	胀 zhàng ziang⁵ ziang⁶ 涨 zhàng ziang	口语对照888句/附录一
+c28_0662	胁	hhiab⁸	xié	胁 xié hhiab⁸ 谐 xie hhai²	口语对照888句/附录一
+c28_0663	胆	dda³	dǎn	胆 dǎn dda³ 淡 dàn ddam⁵ 旦 dàn ddan⁶ 担 dàn dda¹ 但 dàn ddan⁵ 诞 dàn ddan⁶	口语对照888句/附录一
+c28_0664	脆	sui⁶	cuì	摧 cuī sui' 催 cuī sui¹ 翠 cuì sui⁶ 脆 cuì sui⁶	口语对照888句/附录一
+c28_0665	脓	nong²	nóng	农 nóng nong² 脓 nóng nong² 弄 nòng long⁶	口语对照888句/附录一
+c28_0666	脸	min¹	liǎn	脸 liǎn min¹ liam³	口语对照888句/附录一
+c28_0667	脾	pi²	pí	脾 pí pi²bi² 皮 pí pue² 匹 pī pid	口语对照888句/附录一
+c28_0668	腊	la⁵	là	拉 la la⁶ 蜡 là la⁵ 腊 là la⁵ 辣 là lua⁵	口语对照888句/附录一
+c28_0669	腕	uan³	wàn	晚 wǎn am⁴ 腕 wàn uan³ 万 wàn van¹	口语对照888句/附录一
+c28_0670	腾	heng²	téng	TENG 腾 téng heng²	口语对照888句/附录一
+c28_0671	臂	bi⁵	bì	碧 bì beg 闭 bì bi⁶ 币 bì bi⁶ 避 bì bi⁵ 壁 bì beg 臂 bì bi⁵ 毕 bì bid⁸	口语对照888句/附录一
+c28_0672	臣	din²	chén	沉 chén sim² 臣 chén din² 晨 chén din² 尘 chén sin²	口语对照888句/附录一
+c28_0673	臭	siao⁴	chòu	丑 chǒu sun³ siu³ 臭 chòu siao⁴	口语对照888句/附录一
+c28_0674	舅	gu⁵	jiù	韭 jiǔ gao³ 九 jiǔ gao³ 就 jiù ziu⁵ 救 jiù giu4 舅 jiù gu⁵	口语对照888句/附录一
+c28_0675	舌	zi⁵	shé	舌 shé zi⁵	口语对照888句/附录一
+c28_0676	舞	mou⁵	wǔ	武 wǔ vu³ 五 wǔ ngou⁵ 伍 wǔngou⁵u² 午 wǔ ngou⁵ 舞 wǔ mou⁵ 侮 wǔ vu²	口语对照888句/附录一
+c28_0677	航	hhang²	háng	航 háng hhang²	口语对照888句/附录一
+c28_0678	舰	lam⁶	jian	鉴 jiàn gam⁴ 舰 jian lam⁶ 见 jian	口语对照888句/附录一
+c28_0679	舱	so¹	cāng	仓 cāng so¹ 苍 cāng sang' 舱 cāng so¹ 藏 cáng sang²	口语对照888句/附录一
+c28_0680	良	liang²	liáng	良 liáng liang²	口语对照888句/附录一
+c28_0681	芒	mang²	wáng	芒 wáng mang²	口语对照888句/附录一
+c28_0682	芒	miang²	máng	芒 máng miang² 盲 máng mang² MAO	口语对照888句/附录一
+c28_0683	芯	dim¹	xìn	芯 xìn dim¹ din4 信 xìn din	口语对照888句/附录一
+c28_0684	苛	o¹	kē	苛 kē o¹ 颗 kē ho³	口语对照888句/附录一
+c28_0685	苦	hou³	kǔ	枯 kū gu¹ 哭 kū hao⁴ 苦 kǔ hou³ 库 kù hou⁴ 裤 kù hou⁴	口语对照888句/附录一
+c28_0686	茂	mou⁴	mào	茂 mào mou⁴ 冒 mào mao⁵ 貌 mào mao⁵ 贸 mào mou⁴	口语对照888句/附录一
+c28_0687	范	ham⁵	fan	泛 fan pan⁶ ham⁶ 贩 fan pan⁴ ban³ 饭 fàn mue² pan⁵ 范 fan ham⁵	口语对照888句/附录一
+c28_0688	荫	im¹	yīn	音 yīn im² 因 yin in¹ 荫 yīn im¹ 寅 yín in²	口语对照888句/附录一
+c28_0689	莲	lin²	lián	莲 lián lin² lai² 怜 lián lin²	口语对照888句/附录一
+c28_0690	菜	sai⁴	cài	猜 cai sai 裁 cái sai² 才 cái sai² 材 cái sai² 财 cái sai² 采 cǎo sai³ 彩 cǎi sai³ 菜 cà	口语对照888句/附录一
+c28_0691	著	zi⁴	zhù	煮 zhǔ du³ 瞩 zhǔ ziag 嘱 zhǔ ziag 祝 zhù dog 著 zhù zi⁴ 助 zhù do⁵ 筑 zhù dog	口语对照888句/附录一
+c28_0692	蒙	mong²	méng	MENG 蒙 méng mong²	口语对照888句/附录一
+c28_0693	蔡	sua⁴	cài	猜 cai sai 裁 cái sai² 才 cái sai² 材 cái sai² 财 cái sai² 采 cǎo sai³ 彩 cǎi sai³ 菜 cà	口语对照888句/附录一
+c28_0694	薇	vui²	wēi	威 wēi ui¹ 委 wēi ui¹ 危 wēi ngui² 微 wēi vui² 薇 wēi vui² 为 wéi ui³ 惟 wéi ui³ 帷 wéi 	口语对照888句/附录一
+c28_0695	薪	din¹	xīn	辛 xīn din¹ 锌 xīn din¹ 新 xīn din¹ 薪 xīn din¹ 心 xīn dim¹ 欣 xīn hhin¹ 寻 xín sim²	口语对照888句/附录一
+c28_0696	藏	sang²	cáng	仓 cāng so¹ 苍 cāng sang' 舱 cāng so¹ 藏 cáng sang²	口语对照888句/附录一
+c28_0697	藕	ngou³	ǒu	偶 ǒu ngou³ 藕 ǒu ngou³	口语对照888句/附录一
+c28_0698	虑	li⁶	lǜ	履 lǚ li² li³ 率 lǚ lud⁸ 虑 lǜ li⁶	口语对照888句/附录一
+c28_0699	虚	hhi¹	xū	虚 xū hhi¹	口语对照888句/附录一
+c28_0700	虫	hang²	chóng	充 chōng song' 冲 chōng song 虫 chóng hang² 重 chóng song²	口语对照888句/附录一
+c28_0701	蛇	dua²	shé	SHE 蛇 shé dua²	口语对照888句/附录一
+c28_0702	蛋	nui⁵	dàn	蛋 dàn nui⁵ ddan⁴	口语对照888句/附录一
+c28_0703	蛮	man²	mán	MAN 蛮 mán man²	口语对照888句/附录一
+c28_0704	蜡	la⁵	là	拉 la la⁶ 蜡 là la⁵ 腊 là la⁵ 辣 là lua⁵	口语对照888句/附录一
+c28_0705	蟹	hhoi⁵	xie	懈 xie hhai⁶ 蟹 xie hhoi⁵	口语对照888句/附录一
+c28_0706	血	hhue⁶	xiě	血 xiě hhue⁶	口语对照888句/附录一
+c28_0707	行	hhang²	háng	行 háng hhang² o² 巷 hàng hhang⁶	口语对照888句/附录一
+c28_0708	衡	hhong²	héng	横 héng hhue² hhong² 衡 héng hhong²	口语对照888句/附录一
+c28_0709	补	bou³	bǔ	补 bǔ bou³ 部 bù bu⁵ 不 bù bu⁶ 布 bù bou⁴	口语对照888句/附录一
+c28_0710	表	biao³	biǎo	表 biǎo biao³ bio³	口语对照888句/附录一
+c28_0711	袜	vad⁸	wà	瓦 wǎ hhia⁵ hhua² 袜 wà vad⁸	口语对照888句/附录一
+c28_0712	袭	dib⁸	xí	熄 xī deg' 吸 xī gib 袭 xí dib⁸	口语对照888句/附录一
+c28_0713	裁	sai²	cái	猜 cai sai 裁 cái sai² 才 cái sai² 材 cái sai² 财 cái sai² 采 cǎo sai³ 彩 cǎi sai³ 菜 cà	口语对照888句/附录一
+c28_0714	裙	gun²	qún	裙 qún gun²	口语对照888句/附录一
+c28_0715	裤	hou⁴	kù	枯 kū gu¹ 哭 kū hao⁴ 苦 kǔ hou³ 库 kù hou⁴ 裤 kù hou⁴	口语对照888句/附录一
+c28_0716	裸	lo³	luǒ	萝卜 lubo lo² pog 裸 luǒ lo³	口语对照888句/附录一
+c28_0717	西	dai¹	xī	西 xī dai¹ 夕 xī zeg 昔 xī deg 惜 xī se⁶ 膝 xī sid	口语对照888句/附录一
+c28_0718	让	yiang⁵	ràng	嚷 rāng yiang 壤 rǎng yiang³ 让 ràng yiang⁵	口语对照888句/附录一
+c28_0719	讲	gong³	jiǎng	僵 jiāng giang 疆 jiāng giang 讲 jiǎng gong³	口语对照888句/附录一
+c28_0720	许	hhu³	xǔ	许 xǔ hhu³ hou³ 蓄 xù sog	口语对照888句/附录一
+c28_0721	论	lun⁵	lùn	轮 lún lun² 伦 lùn lun² 论 lùn lun⁵	口语对照888句/附录一
+c28_0722	诈	da⁶	zhà	眨 zhǎ dab⁷ 诈 zhà da⁶ 炸 zhà da⁴ 榨 zhà da⁴ 栅 zhà da⁶	口语对照888句/附录一
+c28_0723	诊	zin³	zhěn	针 zhēn ziam 真 zhēn zin¹ 珍 zhēn zin¹ 枕 zhěn zim³ 诊 zhěn zin³ 震 zhen zin³ 振 zhen z	口语对照888句/附录一
+c28_0724	词	se³	cí	慈 cí se³ 磁 cí se³ 辞 cí. se³ 词 cí se³	口语对照888句/附录一
+c28_0725	诚	seng²	chéng	诚 chéng seng² 城 chéng dia² 盛“ chéng deng 程 chéng seng² 乘 chéng seng 承 chéng deng	口语对照888句/附录一
+c28_0726	诞	ddan⁶	dàn	胆 dǎn dda³ 淡 dàn ddam⁵ 旦 dàn ddan⁶ 担 dàn dda¹ 但 dàn ddan⁵ 诞 dàn ddan⁶	口语对照888句/附录一
+c28_0727	详	diang²	xiáng	详 xiáng diang²	口语对照888句/附录一
+c28_0728	诬	mu²	wū	诬 wū mu² 屋 wū su⁴ 无 wú vo²	口语对照888句/附录一
+c28_0729	误	ngou¹	wù	误 wù ngou¹ ghou¹ 勿 wù vo⁵ vud⁸	口语对照888句/附录一
+c28_0730	诺	no⁶	nuò	诺 nuò no⁶ mag 喏 nuò no⁶	口语对照888句/附录一
+c28_0731	课	hua⁴	kè	克 ke heg 课 kè hua⁴ 客 kè he⁶	口语对照888句/附录一
+c28_0732	调	hiao²	tiáo	调 tiáo hiao² ddiao⁵	口语对照888句/附录一
+c28_0733	谆	dun²	zhūn	谆 zhūn dun²	口语对照888句/附录一
+c28_0734	谎	hhuang³	huǎng	潢 huáng uang²hhuang² 璜 huáng uang²hhuang² 谎 huǎng hhuang³	口语对照888句/附录一
+c28_0735	谐	hhai²	xie	胁 xié hhiab⁸ 谐 xie hhai²	口语对照888句/附录一
+c28_0736	谢	dia⁵	xie	卸 xie yi⁶ dia 谢 xie dia⁵	口语对照888句/附录一
+c28_0737	豆	ddao¹	dòu	斗 dòu ddou⁴ ddao 豆 dòu ddao¹ ddou4	口语对照888句/附录一
+c28_0738	象	diang⁵	xiàng	象 xiàng diang⁵sio⁵ 橡 xiàng diang⁶	口语对照888句/附录一
+c28_0739	豪	hhao²	háo	豪 háo hhao² 毫 háo hhao² 号 háo hao² 好 hǎo hho³ 耗 hào hhao⁶ 浩 hào hhao⁶ 号 hào hho¹	口语对照888句/附录一
+c28_0740	貌	mao⁵	mào	茂 mào mou⁴ 冒 mào mao⁵ 貌 mào mao⁵ 贸 mào mou⁴	口语对照888句/附录一
+c28_0741	财	sai²	cái	猜 cai sai 裁 cái sai² 才 cái sai² 材 cái sai² 财 cái sai² 采 cǎo sai³ 彩 cǎi sai³ 菜 cà	口语对照888句/附录一
+c28_0742	责	ze⁶	zé	责 zé ze⁶ 帻 zé zeg 则 zé zeg⁷ 泽 zé zeg 择 zé zeg 仄 zè ze⁶	口语对照888句/附录一
+c28_0743	贤	hhin²	xián	贤 xián hhin²	口语对照888句/附录一
+c28_0744	贩	pan⁴	fan	泛 fan pan⁶ ham⁶ 贩 fan pan⁴ ban³ 饭 fàn mue² pan⁵ 范 fan ham⁵	口语对照888句/附录一
+c28_0745	贬	bin³	biǎn	编 biān pin¹ 鞭 biān bi¹ 边 biān bi¹ 扁 biǎn bin³ 贬 biǎn bin³ 辩 biàn bin⁵ 辨 biàn bin	口语对照888句/附录一
+c28_0746	贰	yi¹	er	儿 ér lu² yi² 耳 ěr hhi⁵ lu² 二 er yi¹ no⁵ 贰 er yi¹ no⁵	口语对照888句/附录一
+c28_0747	贴	hiab⁷	tie	TIE 贴 tie hiab⁷	口语对照888句/附录一
+c28_0748	贵	gui⁴	guì	贵 guì gui⁴	口语对照888句/附录一
+c28_0749	贸	mou⁴	mào	茂 mào mou⁴ 冒 mào mao⁵ 貌 mào mao⁵ 贸 mào mou⁴	口语对照888句/附录一
+c28_0750	贺	hho⁵	he	和 hé hhua² 贺 he hho⁵	口语对照888句/附录一
+c28_0751	贼	sad⁸	zéi	ZEI 贼 zéi sad⁸	口语对照888句/附录一
+c28_0752	贿	hhui⁴	huì	贿 huì hhui⁴	口语对照888句/附录一
+c28_0753	赂	lu⁵	lù	鲁 lǔ lu³ lu² 鹿 lù ddiag⁸ 赂 lù lu⁵	口语对照888句/附录一
+c28_0754	资	se¹	zī	资 zī se¹	口语对照888句/附录一
+c28_0755	赌	ddu²	dǔ	都 dū ddu¹ 毒 dú ddag⁸ 读 dú pag 独 dú ddog 肚 dǔ ddou³ 赌 dǔ ddu²	口语对照888句/附录一
+c28_0756	赖	lai⁶	lài	赖 lài lai⁶	口语对照888句/附录一
+c28_0757	赘	dui⁵	zhuì	追 zhuī dui¹ 赘 zhuì dui⁵	口语对照888句/附录一
+c28_0758	赛	sai⁶	sài	赛 sài sai⁶	口语对照888句/附录一
+c28_0759	赠	zeng⁵	zèng	增 zēng zeng 赠 zèng zeng⁵	口语对照888句/附录一
+c28_0760	赵	ziao⁵	zhào	招 zhāo ziao¹ 找 zhǎo ziao³ 爪 zhǎo yiao³ 赵 zhào ziao⁵ 召 zhào ziao¹	口语对照888句/附录一
+c28_0761	超	siao¹	chāo	钞 chāo sao¹ sa¹ 超 chāo siao¹	口语对照888句/附录一
+c28_0762	跟	gin¹	gēn	跟 gēn gin¹	口语对照888句/附录一
+c28_0763	跪	gui⁵	guì	跪 guì gui⁵	口语对照888句/附录一
+c28_0764	路	lou¹	lù	路 lù lou¹	口语对照888句/附录一
+c28_0765	躁	dao⁴	zào	躁 zào dao⁴ sao⁴ 造 zào dao⁵	口语对照888句/附录一
+c28_0766	躬	gong¹	gōng	供 gōng gong 恭 gōng gong 公 gōng gong 躬 gōng gong¹ 宫 gōng gong' 巩 gǒng gong³ 贡 gòn	口语对照888句/附录一
+c28_0767	躲	ddo²	duǒ	躲 duǒ ddo² 堕 duò ddo⁶	口语对照888句/附录一
+c28_0768	车	sia¹	chē	车 chē sia¹ 彻 che sid⁷	口语对照888句/附录一
+c28_0769	轮	lun²	lún	轮 lún lun² 伦 lùn lun² 论 lùn lun⁵	口语对照888句/附录一
+c28_0770	软	nui³	ruǎn	RUAN 软 ruǎn nui³	口语对照888句/附录一
+c28_0771	载	dai¹	zǎi	宰 zǎi hai² dai³ 载 zǎi dai¹ dai⁴ 崽 zǎi zai³ dai⁸ 仔 zǎi gia³	口语对照888句/附录一
+c28_0772	载	dai⁴	zài	载 zài dai4	口语对照888句/附录一
+c28_0773	轿	gio¹	jiào	叫 jiào gio⁴ 轿 jiào gio¹	口语对照888句/附录一
+c28_0774	辉	hhui¹	huī	晖 huī hhui¹ 辉 huī hhui¹	口语对照888句/附录一
+c28_0775	辛	din¹	xīn	辛 xīn din¹ 锌 xīn din¹ 新 xīn din¹ 薪 xīn din¹ 心 xīn dim¹ 欣 xīn hhin¹ 寻 xín sim²	口语对照888句/附录一
+c28_0776	辣	lua⁵	là	拉 la la⁶ 蜡 là la⁵ 腊 là la⁵ 辣 là lua⁵	口语对照888句/附录一
+c28_0777	辨	bin⁵	biàn	编 biān pin¹ 鞭 biān bi¹ 边 biān bi¹ 扁 biǎn bin³ 贬 biǎn bin³ 辩 biàn bin⁵ 辨 biàn bin	口语对照888句/附录一
+c28_0778	辩	bin⁵	biàn	编 biān pin¹ 鞭 biān bi¹ 边 biān bi¹ 扁 biǎn bin³ 贬 biǎn bin³ 辩 biàn bin⁵ 辨 biàn bin	口语对照888句/附录一
+c28_0779	辫	bi¹	bian	编 biān pin¹ 鞭 biān bi¹ 边 biān bi¹ 扁 biǎn bin³ 贬 biǎn bin³ 辩 biàn bin⁵ 辨 biàn bin	口语对照888句/附录一
+c28_0780	边	bi¹	biān	编 biān pin¹ 鞭 biān bi¹ 边 biān bi¹ 扁 biǎn bin³ 贬 biǎn bin³ 辩 biàn bin⁵ 辨 biàn bin	口语对照888句/附录一
+c28_0781	辽	liao²	liáo	疗 liáo liao² 辽 liáo liao²	口语对照888句/附录一
+c28_0782	过	gue⁴	guō	郭 guō gue⁶ 过 guō gue⁴ 锅 guō go¹ 聒 guō guad 国 guó gog	口语对照888句/附录一
+c28_0783	迈	mai⁶	mài	买 mǎi voi³ 麦 mài ve⁵ 卖 mài voi¹ 迈 mài mai⁶	口语对照888句/附录一
+c28_0784	返	pan³	fǎn	返 fǎn pan³	口语对照888句/附录一
+c28_0785	还	hhuan²	hái	还 hái hhuan² 海 hǎi hhai³ 害 hài hhai⁵	口语对照888句/附录一
+c28_0786	这	ze³	zhè	者 zhě ze³ ze² 这 zhè ze³	口语对照888句/附录一
+c28_0787	违	ui²	wéi	维 wéi ui² 违 wéi ui² 围 wéi ui²	口语对照888句/附录一
+c28_0788	连	lin²	lián	联 lián lin² luan² 连 lián lin²	口语对照888句/附录一
+c28_0789	迟	ddi²	chí	匙 chí si² di² 迟 chí ddi² si²	口语对照888句/附录一
+c28_0790	追	dui¹	zhuī	追 zhuī dui¹ 赘 zhuì dui⁵	口语对照888句/附录一
+c28_0791	选	duan³	xuǎn	悬 xuán hhin² hhin¹ 选 xuǎn duan³	口语对照888句/附录一
+c28_0792	造	dao⁵	zào	躁 zào dao⁴ sao⁴ 造 zào dao⁵	口语对照888句/附录一
+c28_0793	逼	beg⁷	bī	逼 bī beg⁷ 鼻 bí pi¹ 笔 bǐ bid⁷ 比 bǐ bi² 必 bì bid 弊 bì bi⁵	口语对照888句/附录一
+c28_0794	道	ddao⁵	dào	岛 dǎo ddao² 导 dǎo ddao² 盗 dào ddao⁶ 道 dào ddao⁵ 到 dào gao⁴ 稻 dào ddiu⁵	口语对照888句/附录一
+c28_0795	遭	dao³	zāo	糟 zāo dao¹ 遭 zāo dao³	口语对照888句/附录一
+c28_0796	遮	zia¹	zhē	遮 zhē zia¹ 折 zhē zeg	口语对照888句/附录一
+c28_0797	遵	dun¹	zūn	尊 zūn dun¹ 遵 zūn dun¹	口语对照888句/附录一
+c28_0798	避	bi⁵	bì	碧 bì beg 闭 bì bi⁶ 币 bì bi⁶ 避 bì bi⁵ 壁 bì beg 臂 bì bi⁵ 毕 bì bid⁸	口语对照888句/附录一
+c28_0799	部	bu⁵	bù	补 bǔ bou³ 部 bù bu⁵ 不 bù bu⁶ 布 bù bou⁴	口语对照888句/附录一
+c28_0800	郭	gue⁶	guō	郭 guō gue⁶ 过 guō gue⁴ 锅 guō go¹ 聒 guō guad 国 guó gog	口语对照888句/附录一
+c28_0801	都	ddu¹	dū	都 dū ddu¹ 毒 dú ddag⁸ 读 dú pag 独 dú ddog 肚 dǔ ddou³ 赌 dǔ ddu²	口语对照888句/附录一
+c28_0802	酬	siu²	chóu	CHOU 抽 chōu siu¹ siu⁶ 酬 chóu siu²	口语对照888句/附录一
+c28_0803	酱	zio⁴	jiàng	奖 jiǎng ziang³ ziang 酱 jiàng zio⁴	口语对照888句/附录一
+c28_0804	醉	dui⁴	zuì	醉 zuì dui⁴ 最 zuì dui⁴	口语对照888句/附录一
+c28_0805	醋	sou⁴	cù	粗 cū sou¹ 醋 cù sou⁴ 促 cù sog	口语对照888句/附录一
+c28_0806	采	sai³	cǎo	猜 cai sai 裁 cái sai² 才 cái sai² 材 cái sai² 财 cái sai² 采 cǎo sai³ 彩 cǎi sai³ 菜 cà	口语对照888句/附录一
+c28_0807	里	li³	ly	里 lY li³ lai 理 lY li³	口语对照888句/附录一
+c28_0808	重	song²	chóng	充 chōng song' 冲 chōng song 虫 chóng hang² 重 chóng song²	口语对照888句/附录一
+c28_0809	量	liang⁵	liàng	凉 liang liang⁶ 谅 l iàng liang 辆 l iàng liang⁶ 量 liàng liang⁵	口语对照888句/附录一
+c28_0810	量	lio²	liáng	量 liáng lio² liang⁵	口语对照888句/附录一
+c28_0811	鉴	gam⁴	jiàn	鉴 jiàn gam⁴ 舰 jian lam⁶ 见 jian	口语对照888句/附录一
+c28_0812	钞	sao¹	chāo	钞 chāo sao¹ sa¹ 超 chāo siao¹	口语对照888句/附录一
+c28_0813	钩	gao¹	gōu	勾 gōu gao¹ 沟 gōu gao¹ 钩 gōu gao¹	口语对照888句/附录一
+c28_0814	钻	dan⁴	zuàn	钻 zuàn dan⁴	口语对照888句/附录一
+c28_0815	钻	duan⁶	zuān	ZUAN 钻 zuān duan⁶	口语对照888句/附录一
+c28_0816	铝	li²	lǚ	铝 lǚ li²	口语对照888句/附录一
+c28_0817	链	lin⁵	liàn	恋 liàn lin⁶ 链 liàn lin⁵ 炼 liàn lin⁵ 练 liàn lin⁵	口语对照888句/附录一
+c28_0818	销	diao¹	xiāo	XIAO 销 xiāo diao¹	口语对照888句/附录一
+c28_0819	锅	go¹	guō	郭 guō gue⁶ 过 guō gue⁴ 锅 guō go¹ 聒 guō guad 国 guó gog	口语对照888句/附录一
+c28_0820	锈	diu⁴	xiù	秀 xiù diu⁴ 锈 xiù diu⁴	口语对照888句/附录一
+c28_0821	锌	din¹	xīn	辛 xīn din¹ 锌 xīn din¹ 新 xīn din¹ 薪 xīn din¹ 心 xīn dim¹ 欣 xīn hhin¹ 寻 xín sim²	口语对照888句/附录一
+c28_0822	锥	dui⁴	zhuī	288923546091ZHUI 锥 zhuī dui⁴	口语对照888句/附录一
+c28_0823	锻	dduan⁶	duàn	断 duàn ddui⁵ 段 duàn dduan⁵ 锻 duàn dduan⁶	口语对照888句/附录一
+c28_0824	镇	ddin⁴	zhèn	针 zhēn ziam 真 zhēn zin¹ 珍 zhēn zin¹ 枕 zhěn zim³ 诊 zhěn zin³ 震 zhen zin³ 振 zhen z	口语对照888句/附录一
+c28_0825	镖	biao¹	biāo	镖 biāo biao¹ 彪 biāo biao¹	口语对照888句/附录一
+c28_0826	镯	do⁵	zhuó	着 zhuó ziog8 琢 zhuó dduag⁷ 镯 zhuó do⁵	口语对照888句/附录一
+c28_0827	长	ddo²	cháng	长 cháng ddo² siang² 场 cháng ddio²	口语对照888句/附录一
+c28_0828	长	ziang³	zhǎng	长 zhǎng ziang³ 涨 zhǎng ziang⁵ 障 zhàng ziang⁶	口语对照888句/附录一
+c28_0829	门	mui²	mén	闷 men mun¹ 门 mén mui² 闷 mèn mun¹ 们 men mun ²	口语对照888句/附录一
+c28_0830	闭	bi⁶	bì	碧 bì beg 闭 bì bi⁶ 币 bì bi⁶ 避 bì bi⁵ 壁 bì beg 臂 bì bi⁵ 毕 bì bid⁸	口语对照888句/附录一
+c28_0831	闯	suang⁵	chuǎng	闯 chuǎng suang⁵ 创 chuàng sang 闯 chuàng suang⁶	口语对照888句/附录一
+c28_0832	闯	suang⁶	chuàng	闯 chuǎng suang⁵ 创 chuàng sang 闯 chuàng suang⁶	口语对照888句/附录一
+c28_0833	闲	ai²	xián	咸 xián giam² hham² 闲 xián ai² hhan²	口语对照888句/附录一
+c28_0834	闷	mun¹	mèn	闷 men mun¹ 门 mén mui² 闷 mèn mun¹ 们 men mun ²	口语对照888句/附录一
+c28_0835	闸	da⁵	zhá	闸 zhá da⁵ a⁶ 炸 zhá da⁴	口语对照888句/附录一
+c28_0836	阔	hua⁴	kuò	阔 kuò hua⁴ hua⁶ 廓 kuò guag	口语对照888句/附录一
+c28_0837	队	ddui⁴	duì	兑 duì ddui⁴ 对 duì ddui⁴ 队 duì ddui⁴	口语对照888句/附录一
+c28_0838	防	pang²	fáng	方 fāng fang' 坊 fāng pang' 芳 fāng pang' 房 fáng bang² 防 fáng pang² 妨 fáng pang²	口语对照888句/附录一
+c28_0839	阵	zin⁵	zhen	阵 zhen zin⁵ dun'	口语对照888句/附录一
+c28_0840	阻	do³	zǔ	祖 zǔ dou³ 阻 zǔ do³ 组 zǔ du²	口语对照888句/附录一
+c28_0841	陈	sin²	chén	陈 chén sin² ddan²	口语对照888句/附录一
+c28_0842	限	hhan⁵	xiàn	县 xiàn guai' 宪 xiàn hhin⁴ 限 xiàn hhan⁵	口语对照888句/附录一
+c28_0843	险	hhiam³	xiǎn	险 xiǎn hhiam³ 献 xiàn hhin⁴ 线 xiàn dua⁴	口语对照888句/附录一
+c28_0844	隆	long²	lóng	笼 lóng long² lang² 隆 lóng long²	口语对照888句/附录一
+c28_0845	障	ziang⁶	zhàng	长 zhǎng ziang³ 涨 zhǎng ziang⁵ 障 zhàng ziang⁶	口语对照888句/附录一
+c28_0846	雾	mu⁴	wù	务 wù mu⁵ 雾 wù mu⁴	口语对照888句/附录一
+c28_0847	需	si¹	xū	XU 需 xū si¹	口语对照888句/附录一
+c28_0848	震	zin³	zhen	针 zhēn ziam 真 zhēn zin¹ 珍 zhēn zin¹ 枕 zhěn zim³ 诊 zhěn zin³ 震 zhen zin³ 振 zhen z	口语对照888句/附录一
+c28_0849	霉	vue²	méi	霉 méi vue² vui² 梅 méi vue²	口语对照888句/附录一
+c28_0850	露	lou¹	lù	露 lù lou¹ lu⁵ 陆 lù log	口语对照888句/附录一
+c28_0851	露	lu⁵	lòu	露 lòu lu⁵ lou¹ LU	口语对照888句/附录一
+c28_0852	非	pui¹	fēi	非 fēi pui¹ 飞 fēi bue¹ 肥 féi bui²	口语对照888句/附录一
+c28_0853	靠	hao⁶	kào	烤 kǎo hao³ 靠 kào hao⁶	口语对照888句/附录一
+c28_0854	面	min¹	miàn	面 miàn min¹ mi¹ MIAO(miao)	口语对照888句/附录一
+c28_0855	鞋	oi²	xié	歇 xie hhe⁶ 鞋 xié oi²	口语对照888句/附录一
+c28_0856	鞭	bi¹	biān	编 biān pin¹ 鞭 biān bi¹ 边 biān bi¹ 扁 biǎn bin³ 贬 biǎn bin³ 辩 biàn bin⁵ 辨 biàn bin	口语对照888句/附录一
+c28_0857	韩	hhan²	hán	汗 hán hhan² 韩 hán hhan² 含 hán hham² 涵 hán hham² 喊 hǎn hham³ 汉 hàn hhan⁴ 汗 hàn gu	口语对照888句/附录一
+c28_0858	韭	gao³	jiǔ	韭 jiǔ gao³ 九 jiǔ gao³ 就 jiù ziu⁵ 救 jiù giu4 舅 jiù gu⁵	口语对照888句/附录一
+c28_0859	音	im²	yīn	音 yīn im² 因 yin in¹ 荫 yīn im¹ 寅 yín in²	口语对照888句/附录一
+c28_0860	项	hhang⁵	xiàng	响 xiǎng hhiang³ 项 xiàng hhang⁵ 巷 xiàng hhang⁶ 向 xiàng hhio⁴	口语对照888句/附录一
+c28_0861	须	si¹	xū	须 xū si¹ siu¹ 徐 xú si²	口语对照888句/附录一
+c28_0862	顽	nguan²	wán	弯 wān uan¹ 完 wán yuan² 玩 wán nguan⁵ 顽 wán nguan² 丸 wán yuan² 碗 wǎn ua³	口语对照888句/附录一
+c28_0863	频	pin²	pín	频 pín pin²	口语对照888句/附录一
+c28_0864	颗	ho³	kē	苛 kē o¹ 颗 kē ho³	口语对照888句/附录一
+c28_0865	题	ddoi²	tí	题 tí ddoi² 提 tí hoi² 体 tǐ hi³ 替 tì hoi⁴	口语对照888句/附录一
+c28_0866	额	hhia⁵	é	额 é hhia⁵ nge⁵	口语对照888句/附录一
+c28_0867	飘	piao¹	piāo	漂 piāo piao¹ 飘 piāo piao¹ 嫖 piáo piao² 票 piào pio⁴	口语对照888句/附录一
+c28_0868	飞	bue¹	fēi	非 fēi pui¹ 飞 fēi bue¹ 肥 féi bui²	口语对照888句/附录一
+c28_0869	餐	san¹	cān	CAN 餐 cān san¹	口语对照888句/附录一
+c28_0870	饭	mue²	fàn	泛 fan pan⁶ ham⁶ 贩 fan pan⁴ ban³ 饭 fàn mue² pan⁵ 范 fan ham⁵	口语对照888句/附录一
+c28_0871	馒	man⁶	mán	馒 mán man⁶ 满 mǎn mua³	口语对照888句/附录一
+c28_0872	马	ve³	mǎ	马 mǎ ve³ 码 mǎ ve³ 吗 mǎ ma³ 骂 mà me¹	口语对照888句/附录一
+c28_0873	驰	si²	chí	驰 chí si²	口语对照888句/附录一
+c28_0874	骂	me¹	mà	马 mǎ ve³ 码 mǎ ve³ 吗 mǎ ma³ 骂 mà me¹	口语对照888句/附录一
+c28_0875	魂	hhun²	hún	魂 hún hhun² 混 hún hhun⁴	口语对照888句/附录一
+c28_0876	鲁	lu³	lǔ	鲁 lǔ lu³ lu² 鹿 lù ddiag⁸ 赂 lù lu⁵	口语对照888句/附录一
+c28_0877	鲜	si¹	xiān	XIAN 鲜 xiān si¹ sin¹ 仙 xiān din¹	口语对照888句/附录一
+c28_0878	鳄	ngag⁷	è	鹅 é gho² 恶 è og⁷ 鳄 è ngag⁷	口语对照888句/附录一
+c28_0879	鸟	ziao³	niǎo	NIAO 鸟 niǎo ziao³	口语对照888句/附录一
+c28_0880	鸣	meng³	míng	MING 明 míng meng² 鸣 míng meng³ 名 míng mia²	口语对照888句/附录一
+c28_0881	鹅	gho²	é	鹅 é gho² 恶 è og⁷ 鳄 è ngag⁷	口语对照888句/附录一
+c28_0882	麦	ve⁵	mài	买 mǎi voi³ 麦 mài ve⁵ 卖 mài voi¹ 迈 mài mai⁶	口语对照888句/附录一
+c28_0883	麻	ma²	má	麻 má ma² mua²	口语对照888句/附录一
+c28_0884	黄	uang²	huáng	黄 huáng uang² hhuang² ui²	口语对照888句/附录一
+c28_0885	黎	loi²	lí	黎 lí loi² li² 礼 lY li³	口语对照888句/附录一
+c28_0886	黑	hheg⁷	hēi	黑 hēi hheg⁷ ou¹ 嘿 hēi hhe⁶	口语对照888句/附录一
+c28_0887	鼻	pi¹	bí	逼 bī beg⁷ 鼻 bí pi¹ 笔 bǐ bid⁷ 比 bǐ bi² 必 bì bid 弊 bì bi⁵	口语对照888句/附录一
+c28_0888	鼾	hhua²	hān	鼾 hān hhua² ngua²	口语对照888句/附录一
+c28_0889	齿	hi³	chǐ	齿 chǐ hi³ si² 尺 chǐ sio⁶	口语对照888句/附录一
+c28_0890	龙	liang²	lóng	龙 lóng liang² long² 聋 lóng lang²	口语对照888句/附录一

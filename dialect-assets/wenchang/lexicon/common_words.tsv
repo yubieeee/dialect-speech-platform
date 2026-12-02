@@ -1,6 +1,7 @@
 # 文昌口音常用词 · 汉字 ↔ 海南拼音（调号 1–8）
 # 来源：dialect-assets/wenchang/image/常用词拼音/ 小程序截图「文昌口音（完善中）」
-# status=draft；未母语终校；序号可能跨页重复截取已去重
+# status=draft；未母语终校；2026-11-26 对照图截补全至约 205 条
+# 方案外：东方 fang¹、对不起 fo²（小程序 f-）；一 yiag⁸、绿 liag⁸ 为图截原写
 id	text_zh	phonetic	category	source
 cw_001	白斩鸡	be⁵ dan³ goi¹	food	image/常用词拼音
 cw_002	猪脚饭	ddu¹ ha¹ bui¹	food	image/常用词拼音
@@ -112,3 +113,98 @@ cw_107	秀英区	diu⁶ eng¹ hi¹	place	image/常用词拼音
 cw_108	龙华区	liang² hhua² hi¹	place	image/常用词拼音
 cw_109	琼山区	heng² dua¹ hi¹	place	image/常用词拼音
 cw_110	美兰区	moi³ lan² hi¹	place	image/常用词拼音
+cw_111	芭蕉	ba¹ zio¹	fruit	image/常用词拼音
+cw_112	芒果	mang⁴ go⁵	fruit	image/常用词拼音
+cw_113	甘蔗	gan¹ zia⁴	fruit	image/常用词拼音
+cw_114	苹果	peng² goi³	fruit	image/常用词拼音
+cw_115	水果	dui³ goi³	fruit	image/常用词拼音
+cw_116	今天	gin¹ nua⁴	time	image/常用词拼音
+cw_117	上午	zio¹ ngou⁵	time	image/常用词拼音
+cw_118	中午	dong¹ ngou⁵	time	image/常用词拼音
+cw_119	下午	e⁵ ngou⁵	time	image/常用词拼音
+cw_120	晚上	am⁴ zio¹	time	image/常用词拼音
+cw_121	过年	goi⁴ hhi²	festival	image/常用词拼音
+cw_122	清明	seng¹ meng²	festival	image/常用词拼音
+cw_123	端午节	ngou⁵ voi⁵ doi⁶	festival	image/常用词拼音
+cw_124	中秋	dong¹ siu¹	festival	image/常用词拼音
+cw_125	星期	seng¹ hi²	time	image/常用词拼音
+cw_126	鹿	ddiag⁵	animal	image/常用词拼音
+cw_127	蛇	dua²	animal	image/常用词拼音
+cw_128	老鼠	niao⁴ siu³	animal	image/常用词拼音
+cw_129	牛	gu²	animal	image/常用词拼音
+cw_130	老虎	lao⁵ hhou³	animal	image/常用词拼音
+cw_131	兔	hhou⁴	animal	image/常用词拼音
+cw_132	龙	liang²	animal	image/常用词拼音
+cw_133	马	ve³	animal	image/常用词拼音
+cw_134	羊	io²	animal	image/常用词拼音
+cw_135	猴子	gao³ dui¹	animal	image/常用词拼音
+cw_136	鸡	goi¹	animal	image/常用词拼音
+cw_137	狗	gao³	animal	image/常用词拼音
+cw_138	猪	ddu¹	animal	image/常用词拼音
+cw_139	鸭	a⁶	animal	image/常用词拼音
+cw_140	鹅	go²	animal	image/常用词拼音
+cw_141	雷公马	lui² gong¹ ve³	animal	image/常用词拼音
+cw_142	鱼	hhu²	animal	image/常用词拼音
+cw_143	虾	hhe²	animal	image/常用词拼音
+cw_144	蟹	hhoi⁵	animal	image/常用词拼音
+cw_145	太阳	hai⁴ yiang²	nature	image/常用词拼音
+cw_146	月亮	voi⁵ liang⁶	nature	image/常用词拼音
+cw_147	星	se¹	nature	image/常用词拼音
+cw_148	下雨	lo⁵ hhou⁵	nature	image/常用词拼音
+cw_149	台风	hhuang¹ hhai¹	nature	image/常用词拼音
+cw_150	山水	dua¹ dui³	nature	image/常用词拼音
+cw_151	河	hoi¹	nature	image/常用词拼音
+cw_152	海	hhai³	nature	image/常用词拼音
+cw_153	眼	mag⁵	body	image/常用词拼音
+cw_154	鼻	pi¹	body	image/常用词拼音
+cw_155	嘴	sui⁴	body	image/常用词拼音
+cw_156	耳	hhi⁵	body	image/常用词拼音
+cw_157	舌	zi⁵	body	image/常用词拼音
+cw_158	脸	min¹	body	image/常用词拼音
+cw_159	牙	ge²	body	image/常用词拼音
+cw_160	胡子	siu¹	body	image/常用词拼音
+cw_161	脖	ddao² ddi⁶	body	image/常用词拼音
+cw_162	手	siu³	body	image/常用词拼音
+cw_163	脚	ha¹	body	image/常用词拼音
+cw_164	红	ang²	color	image/常用词拼音
+cw_165	橙	seng²	color	image/常用词拼音
+cw_166	黄	ui²	color	image/常用词拼音
+cw_167	绿灯	liag⁸ ddeng¹	color	image/常用词拼音
+cw_168	青	se¹	color	image/常用词拼音
+cw_169	蓝	lam²	color	image/常用词拼音
+cw_170	紫	zi³	color	image/常用词拼音
+cw_171	白	be⁵	color	image/常用词拼音
+cw_172	黑	ou¹	color	image/常用词拼音
+cw_173	咳嗽	ga¹ dao⁴	health	image/常用词拼音
+cw_174	便宜	ban² yi²	life	image/常用词拼音
+cw_175	学校	o⁵ iao⁵	life	image/常用词拼音
+cw_176	市场	si⁵ ddio²	life	image/常用词拼音
+cw_177	漂亮	siang⁴ io¹	life	image/常用词拼音
+cw_178	唱歌	sang⁴ go¹	life	image/常用词拼音
+cw_179	跳舞	hiao⁴ mou⁵	life	image/常用词拼音
+cw_180	恼火	nao³ yua⁵	life	image/常用词拼音
+cw_181	吵架	ga³ la⁵	life	image/常用词拼音
+cw_182	睡觉	hoi⁶ mag⁵	life	image/常用词拼音
+cw_183	闻衣领	pi¹ da¹ lia³	life	image/常用词拼音
+cw_184	三脚猫	da¹ ha¹ va²	life	image/常用词拼音
+cw_185	梅兰菊竹	voi² lan² giag⁷ ddiog⁷	life	image/常用词拼音
+cw_186	学业进步	o⁵ ngiab⁵ zin⁴ bou¹	greeting	image/常用词拼音
+cw_187	金榜提名	gim¹ bang³ hoi² mia²	greeting	image/常用词拼音
+cw_188	步步高升	bou¹ bou¹ gao¹ deng¹	greeting	image/常用词拼音
+cw_189	臭美	zi⁴ za³	life	image/常用词拼音
+cw_190	欢喜	hhuai¹ hhi³	greeting	image/常用词拼音
+cw_191	无聊	vo² vi¹	life	image/常用词拼音
+cw_192	丢人	bai¹ deg⁷ dui³	life	image/常用词拼音
+cw_193	怕到老	gia¹ gao⁴ lao⁵	life	image/常用词拼音
+cw_194	难受	o⁶ nai⁵	life	image/常用词拼音
+cw_195	小学	doi⁴ o⁵	education	image/常用词拼音
+cw_196	初中	so¹ dong¹	education	image/常用词拼音
+cw_197	高中	gao¹ dong¹	education	image/常用词拼音
+cw_198	大学	ddua¹ o⁵	education	image/常用词拼音
+cw_199	足球	ha¹ hiu²	sport	image/常用词拼音
+cw_200	篮球	lam² hiu²	sport	image/常用词拼音
+cw_201	排球	bai² hiu²	sport	image/常用词拼音
+cw_202	跑步	dao³ bou¹	sport	image/常用词拼音
+cw_203	国兴大道	gog⁷ hheng¹ ddua¹ ddao⁵	place	image/常用词拼音
+cw_204	丘海大道	siu¹ hhai³ ddua¹ ddao⁵	place	image/常用词拼音
+cw_205	滨海大道	bin¹ hhai³ ddua¹ ddao⁵	place	image/常用词拼音

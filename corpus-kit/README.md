@@ -3,13 +3,19 @@
 目标产物：**音频 + 文本对齐**的 `manifest.jsonl`。
 
 已具备入库前处理雏形：`init` / `mine` / `ocr-subs` / `crawl` / `ingest` / `qc` / `slim`。  
-本地 Web 台（推荐日常用）：
+书摘 / 字音工具：`extract-dict` / `extract-oral` / `zh-convert`（写回 `dialect-assets/`，脚本只在本库）。  
+本库 `corpus_kit/sources/` 是爬取与本机导入的 **代码包**；方言侧 `dialect-assets/<dialect>/sources/` 只放台账和工作目录。  
+本地 Web 台：
 
 ```bash
 conda activate tts              # 或直接跑 run.sh（已指向该 env）
 cd corpus-kit/web
 ./run.sh
-# http://127.0.0.1:7870
+# 入库台 http://127.0.0.1:7870
+
+cd corpus-kit/library
+./run.sh
+# 只读图书馆 http://127.0.0.1:7871  （浏览 dialect-assets，不写盘）
 ```
 
 ## 运行环境
@@ -116,6 +122,59 @@ dialect-assets/wenchang/inbox/
 PYTHONPATH=corpus-kit python -m corpus_kit mine \
   --dialect wenchang --require-text --license-note "self_record"
 ```
+
+`mine` 把切句拷进 `dialect-assets/<dialect>/raw/`（`manifest.raw`），再 `transcode` 到 `wav16k/`。`inbox/` 读完可清；要长期保留的整段放 `video/`。
+
+带配乐的口播在转码后去人声（Demucs htdemucs）。混音备份在 `wav16k_mix/`，`wav16k/` 只留人声：
+
+```bash
+PYTHONPATH=corpus-kit python -m corpus_kit isolate-vocals --dialect wenchang
+# 刚 transcode 覆盖过 wav16k 时，先刷新备份再分离：
+PYTHONPATH=corpus-kit python -m corpus_kit isolate-vocals --dialect wenchang --refresh
+```
+
+入库台「短音频 ingest」可勾「分离人声」；维护页有「只留人声」。需要 `conda tts` 里的 `demucs`。
+
+合成听感的批量代理（CAM++ 余弦，不判字对不对）：
+
+```bash
+PYTHONPATH=corpus-kit python -m corpus_kit eval-sim --dialect wenchang --synth dialect-assets/wenchang/evals/ep3 \
+  --prompt dialect-assets/wenchang/wav16k/木生的信_男声__clip0015.wav
+```
+
+报告写到 `reports/sim_eval_日期.md`。真人互相比的 top-5 均值是刻度；合成分低于真人 p10，不要当成更像文昌。
+
+## 路径 D：书摘 / 字音（写回 dialect-assets）
+
+整书在 `dialect-assets/<dialect>/book/`（数据目录）；脚本在本库 `corpus_kit/lexicon/`。
+
+```bash
+cd /path/to/dialect-speech-platform
+conda activate tts
+
+# 《海南音字典》→ lexicon/chars_draft.tsv
+PYTHONPATH=corpus-kit python -m corpus_kit extract-dict --dialect wenchang
+
+# 《口语对照888句》→ oral_888 / chars_2800 / sentences draft
+PYTHONPATH=corpus-kit python -m corpus_kit extract-oral --dialect wenchang
+
+# 《海南方言》同音字表扫描页 OCR → reports/woon_ocr/（需 pdftoppm + rapidocr）
+PYTHONPATH=corpus-kit python -m corpus_kit extract-woon --dialect wenchang
+
+# draft 词表抽检清洗（会改 TSV）
+PYTHONPATH=corpus-kit python -m corpus_kit qc-lexicon --dialect wenchang
+
+# 只读全库审查 → reports/assets_review_YYYYMMDD.md
+PYTHONPATH=corpus-kit python -m corpus_kit qc-assets --dialect wenchang
+
+# 单说话人 Cosy LLM SFT 准备（写 train/exp/<name>/，不开训）
+PYTHONPATH=corpus-kit python -m corpus_kit prepare-sft --dialect wenchang --speaker musheng_male
+
+# 繁→简（OpenCC t2s）；可直接传字符串、--file、--dir --in-place、或 --scan
+PYTHONPATH=corpus-kit python -m corpus_kit zh-convert --scan dialect-assets/wenchang/lexicon
+```
+
+依赖：`python-docx` 无需（读 zip XML）；繁转简需 `opencc`（conda `tts` 已装则直接用）。
 
 ## 其它命令
 

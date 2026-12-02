@@ -1,0 +1,356 @@
+# 海南话口语对照888句 · 词条/短句草稿（王肃强、李强 编，南海出版公司 1993）
+# status=draft-strict；每音节须合法带调；未母语终校
+# 顺序来源：普通话 / 海南拼音 / 汉字拟音 / 英语；拟音列可空
+# 来源：wenchang/book/海南话普通话英语常用口语对照888句 -- 王肃强,李强编.docx
+# 复跑：PYTHONPATH=corpus-kit python -m corpus_kit extract-oral --dialect wenchang
+# qc 2026-11-26：invalid 已剔除 0；len_mismatch 仅标记 qc_flag 仍保留
+id	text_zh	phonetic	text_en	category	approx	source	qc_flag
+o8_0001	举报贪污贿赂案件	gi³ bo⁴ ham¹ u¹ hhui⁴ lu⁵ ua⁴ gin⁵	To bring to light a corruption and bribe case	affairs	革衣跛汉木贿赂挖革嗯	口语对照888句/王肃强李强1993	
+o8_0002	出国探亲的条件及程序	gog¹ ham⁴ sin¹ gai² ddiao² gin⁵ gang¹ seng² si⁵	The conditions and processes for visiting relatives abroad	affairs	苏国汉形改条革嗯刚形戏	口语对照888句/王肃强李强1993	
+o8_0003	复员退伍军人安置	pog⁸ yuan² hui⁴ u² gun¹ nang² an¹	Settle-down help for ex-servicemen	affairs	府软退伍滚囊安几	口语对照888句/王肃强李强1993	
+o8_0004	妇女儿童的合法权益应受到保护。	pu⁵ ni³ lu² hong² gai² hhab⁸ hin² gao⁴ bo³ hhu⁵		affairs		口语对照888句/王肃强李强1993	len_mismatch
+o8_0005	海南律师事务所	hhai³ nam² lud⁸ se¹ se⁵ mu⁵ do³	Hannan Lawyer's Office	affairs	霭南里色色母朵	口语对照888句/王肃强李强1993	
+o8_0006	燃放鞭炮有管理规定	yin² bang⁴ bi¹ pao¹ u⁵ guan³ li³ gui¹	The regulatory rules for setting off fireworks.	affairs	人帮鞭跑务管理规里牙	口语对照888句/王肃强李强1993	
+o8_0007	物价监督检查执法机构	vud⁸ gam¹ ddog¹ giam³ sa² zib⁸ gou⁴	Organizations for price supervision,inspection and enforcement	affairs	木革甘落革嗯撒姐法革衣搞	口语对照888句/王肃强李强1993	len_mismatch
+o8_0008	自然保护区与海洋自然保护区	se⁵ yin² bo³ hhu⁵ gang¹ hhai³ io² se⁵ yin² bo³ hhu⁵	Natural protection area and marine natural protection area	affairs	色人波务 喝衣刚霭哟色人波务 喝衣	口语对照888句/王肃强李强1993	
+o8_0009	一般会有，你去看看吧。	bua¹ hhui⁵ u⁵ dhu³ hu⁴ mo¹ e⁵ lo²		dialogue		口语对照888句/王肃强李强1993	
+o8_0010	天涯海角、大东海、牙龙湾确实不错。	hi¹ yai² hhai³ gag⁷ ddua¹ hhai³ ghe² long² uan¹ dde⁴ bu⁶ so⁴		dialogue		口语对照888句/王肃强李强1993	
+o8_0011	小姐，别客气，请坐。	diao³ ze¹ bu⁶ hui⁴ sia³ ze⁵		dialogue		口语对照888句/王肃强李强1993	
+o8_0012	我们公司现在办实体，需要先生。	ghua³ gong¹ se¹ hhin⁵ did³ hi³ iao⁴ din¹		dialogue		口语对照888句/王肃强李强1993	len_mismatch
+o8_0013	我先经洋浦到南端点火台。	ghu³ geng¹ io² pu² gao⁴ nam² dduan¹ ddiam³ hhue³ hai²		dialogue		口语对照888句/王肃强李强1993	
+o8_0014	我到那边去买。	ghua³ hu⁴ o¹ bi¹ voi³ le³		dialogue		口语对照888句/王肃强李强1993	
+o8_0015	我想找工作，这是我的简历。	ghua³ e³ gang¹ do⁶ ze³ ddui¹ di³ ghua³ gai³ gan³		dialogue		口语对照888句/王肃强李强1993	
+o8_0016	我爱人还没调来，小孩已经来了。	ghua³ ai⁴ nang² yeng² vo² ddiao⁵ lai² niao¹ gia³ yi³ geng¹ lai² le³		dialogue		口语对照888句/王肃强李强1993	
+o8_0017	过几天再来听消息吧。	gui³ yi¹ na¹ lai² mo¹ diao¹ deg¹ la¹		dialogue		口语对照888句/王肃强李强1993	
+o8_0018	还想带一些贝壳回来。	iang⁵ dio⁵ ddua⁴ gia³ hhai³ ddui² lai²		dialogue		口语对照888句/王肃强李强1993	
+o8_0019	主要科研单位	du³ iao⁴ hua¹ ngin¹ ddan¹ ui⁵	Chief Scientific research institutions	education	堵要华研单位	口语对照888句/王肃强李强1993	
+o8_0020	图书馆，研究室	hu² du¹ guan³ ngin¹ giu⁴ su⁴	Library,institute	education	胡毒馆，研革义乌喜五	口语对照888句/王肃强李强1993	
+o8_0021	复印，打字，计算机服务介绍	pog⁸ in⁴ pa⁶ du¹ gi¹ gi¹ pog⁸ mu⁵	A guide to copying,typewriting and computer service	education	复印，帕毒，革衣都义革仪服木该叫	口语对照888句/王肃强李强1993	len_mismatch
+o8_0022	幼儿园，托儿所	iu⁴ yi² hhui² ho³ lu² do³	Kindergartens,nurseries	education	义乌吉围，活鲁朵	口语对照888句/王肃强李强1993	
+o8_0023	康乐，健美，按摩院	hang¹ log⁸ gin⁴ mui³ an⁴ mo² yuan⁵	Caroms,body-building,massage centers	education	航拉， 革因母以，按摩软	口语对照888句/王肃强李强1993	
+o8_0024	成人自学考试	zia² nang² se⁵ o⁵ hao³ si⁴	Examination for Self-teaching Adults	education	假囊色喔蒿洗	口语对照888句/王肃强李强1993	
+o8_0025	技术市场	gi⁶ dud⁸ si⁵ ddio²	Technological market	education	革衣杜洗 里哟	口语对照888句/王肃强李强1993	
+o8_0026	搬家，购物服务公司	bua² ge¹ gou⁴ vud⁸ pog⁸ mu⁵ gong¹	Moving and Shopping Service	education	不阿革，告木服母公习	口语对照888句/王肃强李强1993	
+o8_0027	星火计划与火炬计划	se¹ hhue³ gi⁴ ue¹ gang¹ hhue³ gi⁶	“the Spark Plan”and &quot;the Torch Plan”	education	色伍e 革衣伍e 刚 伍e 革义革义伍e	口语对照888句/王肃强李强1993	
+o8_0028	服务业	pog⁸ mu⁵ ngiab⁸	Service Industry	education	服 母 尼 亚	口语对照888句/王肃强李强1993	
+o8_0029	洗染店，家电修理店	doi³ yiam³ ddiam⁴ ge¹ ddin⁶ diu¹ li³ ddiam⁴	Laundry shop,appliances repair shop	education	堆演店，革电丢理店	口语对照888句/王肃强李强1993	
+o8_0030	海南夜大，函大专业设置	hhai³ nam² me² ddua¹ hham² ddua¹ duan¹ ngiab⁸ did¹ zi⁴	Courses offered in Night Universities and Correspendent Universities in Hainan.	education	霭南也鲁阿，阿姆鲁阿端尼亚得几	口语对照888句/王肃强李强1993	
+o8_0031	火葬，傧仪馆介绍	hhue³ dang⁵ bin¹ ngi² guan³ ziao¹	An introduction for crematorium and undertaker's	education	伍e 岛，傧仪馆该叫	口语对照888句/王肃强李强1993	
+o8_0032	照像，冲印中心	gog¹ dio⁴ song¹ in⁴ dong⁴ dim¹	Photo shop,photo finishing center	education	戈底哟，松印冬 丁姆	口语对照888句/王肃强李强1993	
+o8_0033	现代办公用品修理店	hhin⁵ ban⁵ gong¹ yiong¹ pin³ diu¹ li³ ddiam⁴	Moderm office appliances repair shop	education	艳代办公用品丢理店	口语对照888句/王肃强李强1993	
+o8_0034	申请专利	din¹ sia³ duan¹ li⁵	To claim a patent	education	丁下端利	口语对照888句/王肃强李强1993	
+o8_0035	省内中专，中师	deng³ lai⁵ dong⁴ duan¹ dong⁴ se¹	Technical secondary schools and normal schools in Hainan	education	顶耐冬端，冬色	口语对照888句/王肃强李强1993	
+o8_0036	省内技工学校	deng³ lai⁵ gi⁶ gang¹ o⁵ hhiao³	Technical Worker's schools in Hainan	education	顶耐革衣刚哦要	口语对照888句/王肃强李强1993	
+o8_0037	职业中学及专业	ngiab⁸ dong⁴ o⁵ hib⁸ duan¹ ngiab⁸	Vocational schools and the specialized subjects	education	吉尼亚冬喔嘿哟端尼亚	口语对照888句/王肃强李强1993	
+o8_0038	重点小学介绍	ddang¹ ddiam³ doi⁴ o⁵ gai⁶ ziao¹	An introduction to the key elementary schools	education	党点堆喔该叫	口语对照888句/王肃强李强1993	
+o8_0039	办理各种保险的程序	ban⁵ li³ go⁶ ziang³ bo³ hhiam³ gai² seng² si⁵		finance	办理各讲波演改形戏	口语对照888句/王肃强李强1993	
+o8_0040	我想办理减免税手续。	ghua³ ban⁵ li³ giam³ min³ due⁴ siu³ dua⁴		finance		口语对照888句/王肃强李强1993	
+o8_0041	海南爱岛彩票的购买和取彩	nam² ai¹ sai³ gai² gou⁴ voi³ si³ sai³		finance	愉	口语对照888句/王肃强李强1993	len_mismatch
+o8_0042	股票投资须知	gu² pio⁴ hou² se¹ si¹ dai¹	A guide to stock investmint	finance	股匹哟好色西带	口语对照888句/王肃强李强1993	
+o8_0043	出生登记	sud¹ de¹ ddeng¹ gi⁴	Birth registration	home	苏得玲革义	口语对照888句/王肃强李强1993	
+o8_0044	办理临时身份证	ban⁵ li³ lim² di² pun⁵	To apply for a temporary ID card	home	办理临底丁稳井	口语对照888句/王肃强李强1993	
+o8_0045	存放自行车和汽车收费标准	sun² bang⁴ ddan¹ sia¹ gang¹ sia¹ diu¹ biao¹ dun³	Rate of bike or car parking fee	home	孙膀单霞刚灰霞丢匪标吨	口语对照888句/王肃强李强1993	len_mismatch
+o8_0046	菜市场买干货	sai⁴ si⁵ ddio² voi³ gan¹ hhue⁴	To buy dried food in a food market	home	赛喜里哟补伟干伍 e	口语对照888句/王肃强李强1993	
+o8_0047	香烟，小食品市场	hhiang¹ in¹ pin³ dio²		home	低央烟，堆假品洗里哟	口语对照888句/王肃强李强1993	len_mismatch
+o8_0048	不，我们是外资企业。	bu⁶ ghua³ mui² di⁶ hhua¹ se³ hi⁴ ngiab⁸		investment		口语对照888句/王肃强李强1993	
+o8_0049	在海南投资不同的行业有不同的规定。	ddu⁵ hhai³ nam² hou² se¹ bu⁶ gai² ngiab⁸ u⁵ bu⁶ gai² gui¹ ddia¹		investment		口语对照888句/王肃强李强1993	len_mismatch
+o8_0050	三资企业	da¹ se¹ hi⁴ ngiab⁸	Joint ventures,cooperative and foreign-capitalized enterprises	jobs	达色喝以尼亚	口语对照888句/王肃强李强1993	
+o8_0051	专业人才和技术人才	duan¹ ngiab⁸ sai² gang¹ gi⁶ dud⁸ sai²	Specialists and technological persormnel	jobs	端尼亚囊赛刚革义杜囊赛	口语对照888句/王肃强李强1993	
+o8_0052	个体经营许可证	gai² hi³ geng¹ yeng² yun³ ho³	License for self-employment(individual's business operation)	jobs	改体革因营允活井	口语对照888句/王肃强李强1993	
+o8_0053	保管档案	bo³ guan³ ddang⁴ ua⁴	To store the personnel ile for somebody	jobs	波管档瓦	口语对照888句/王肃强李强1993	
+o8_0054	到公司应聘时注意事项	gao⁴ gong¹ se¹ eng⁴ peng⁴ di² du⁴ i⁴ se⁵	Observations in job interview	jobs	搞公司应聘滴杜以色昂	口语对照888句/王肃强李强1993	
+o8_0055	应聘合同怎样公证	hhab⁸ hong² do⁶ gong¹	How to get a notarial certificate for an employment contract	jobs	应聘阿狼带多公井	口语对照888句/王肃强李强1993	len_mismatch
+o8_0056	泥饭碗换成金饭碗	ni² mue² ua³ ua¹ gim¹ mue² ua³		jobs	泥母 e瓦伍 e甲 革因母e瓦	口语对照888句/王肃强李强1993	
+o8_0057	科技人才辞职来琼的规定	hua¹ gi⁶ nang² sai² se³ zeg¹ lai² heng² gai¹ gui¹	The regulations for technical personnel resigned from their priginal units on the Mainland and employed on the Island.	jobs	花革义囊赛嘿杰来喝营改规里牙	口语对照888句/王肃强李强1993	
+o8_0058	行政事业单位工作人员来琼招聘办法	se⁵ ngiab⁸ ddan³ gang¹ do⁶ nang² yuan² lai² ban¹		jobs		口语对照888句/王肃强李强1993	len_mismatch
+o8_0059	三亚市农垦医院	dam¹ a¹ si⁵ nong² hin³ i¹ yuan⁵	The Sanya Hospital of the Reclama- tion Bureau	medical	单阿系农喝因医软	口语对照888句/王肃强李强1993	
+o8_0060	假劣药品	ge³ luad¹ io⁵ pin³	False and faulty medicines	medical	葛劣哟品	口语对照888句/王肃强李强1993	
+o8_0061	地方病及流行病	ddi⁵ be¹ hib⁸ liu² gia² be¹		medical		口语对照888句/王肃强李强1993	
+o8_0062	婚前体检	hhun¹ dai² hi³ giam³	Pre-marital check -up	medical	温歹体革雅姆	口语对照888句/王肃强李强1993	
+o8_0063	新药特药商店	din¹ io⁵ ddeg⁸ io⁵ diang¹ ddiam⁴	New and specific drugstore	medical	丁哟勒哟低央店	口语对照888句/王肃强李强1993	
+o8_0064	海南医学院	hhai³ nam² i¹ o⁵ yuan⁵	Hainan Medical College	medical	霭南医哦软	口语对照888句/王肃强李强1993	
+o8_0065	海口市医院	hhai³ hao³ si⁵ i¹ yuan⁵	Haikou Municipal Hospital	medical	霭好系医软	口语对照888句/王肃强李强1993	
+o8_0066	省第二人民医院	deng³ ddoi¹ yi¹ nang² min² i¹ yuan⁵	The Second People's Hospital of Hainan Province	medical	顶类齐囊民医软	口语对照888句/王肃强李强1993	
+o8_0067	三亚后街	dam¹ a¹ ao⁵ goi¹		phrases	单阿敖戈仪	口语对照888句/王肃强李强1993	
+o8_0068	三亚市	dam¹ a¹ si⁵	Sanya City	phrases	单阿系	口语对照888句/王肃强李强1993	
+o8_0069	上海	zio¹ hhai³	Shanghai	phrases		口语对照888句/王肃强李强1993	
+o8_0070	世界银行贷款办公室	gai⁴ ngin² hhang² huan³ su⁵	The World Bank Credit Office	phrases	低改尼因昂贷缓办公俗	口语对照888句/王肃强李强1993	len_mismatch
+o8_0071	东湖路	ddang¹ hhu² lou¹	Donghu Road	phrases	当熬劳	口语对照888句/王肃强李强1993	
+o8_0072	中国人民银行海南分行	gog¹ nang² min² ngin² hhang² hhai³ nam² bun¹ hhang²	China People’s Bank Hainan Branch	phrases	东国囊民尼因昂霭南姆奔昂	口语对照888句/王肃强李强1993	
+o8_0073	中山路	dong⁴ dan¹ lou¹	Zhongshan Road	phrases	冬单劳	口语对照888句/王肃强李强1993	
+o8_0074	临高	lim² go¹	Lingao	phrases	临戈	口语对照888句/王肃强李强1993	
+o8_0075	义兴街	ngi⁵ hheng¹ goi¹	Yixing Street	phrases	义英戈仪	口语对照888句/王肃强李强1993	
+o8_0076	乐东	log⁸ ddong¹	Ledong	phrases		口语对照888句/王肃强李强1993	
+o8_0077	事业	se⁵ ngiab⁸	Institution	phrases		口语对照888句/王肃强李强1993	
+o8_0078	侨中村	giao² dong⁴ sui¹	Qiaozhong Village	phrases	各咬东 随	口语对照888句/王肃强李强1993	
+o8_0079	保亭	bao¹ ddeng²	Baoting	phrases	包玲	口语对照888句/王肃强李强1993	
+o8_0080	儋县	ddam¹ guai¹	Danxian	phrases	兰乖	口语对照888句/王肃强李强1993	
+o8_0081	公司	gong¹ se¹	Company	phrases		口语对照888句/王肃强李强1993	
+o8_0082	农业综合开发试验区	nong² ngiab⁸ dong¹ hhab⁸ hui¹ hhuad⁷ si⁴ niam⁵	The Experimental Area ofCompre-	phrases	农尼亚姆冬阿亏挖戏尼亚姆喝衣	口语对照888句/王肃强李强1993	
+o8_0083	办事处	ban⁵ se⁵ dde⁴		phrases		口语对照888句/王肃强李强1993	
+o8_0084	口岸管理委员会	hao³ ngam⁵ guan³ li³ hhui³ yuan²		phrases		口语对照888句/王肃强李强1993	
+o8_0085	吉林	gid¹ lim²		phrases	革衣利姆 Jilin	口语对照888句/王肃强李强1993	
+o8_0086	商店	diang¹ ddiam⁴	Shop	phrases		口语对照888句/王肃强李强1993	
+o8_0087	四川	di⁴ suan¹	Sichuan	phrases		口语对照888句/王肃强李强1993	
+o8_0088	国务院	gog¹ mu⁵ yuan⁵	The State Council	phrases	国亩 日万	口语对照888句/王肃强李强1993	
+o8_0089	大兴西路	ddua¹ hheng¹ dai¹ lou¹	Daxing West Road	phrases	鲁阿英带劳	口语对照888句/王肃强李强1993	
+o8_0090	大同路	ddua¹ ddang² lou¹	Datong Road	phrases	鲁阿狼劳	口语对照888句/王肃强李强1993	
+o8_0091	定安	ddeng¹ an¹	Dingan	phrases	定安	口语对照888句/王肃强李强1993	
+o8_0092	宣传部	duan¹ suan² bu⁵	Propaganda Department	phrases		口语对照888句/王肃强李强1993	
+o8_0093	宾馆	bin¹ guan³	Hotel	phrases		口语对照888句/王肃强李强1993	
+o8_0094	富兴街	pu⁴ hheng¹ goi¹	Fuxing Street	phrases	富英戈仪	口语对照888句/王肃强李强1993	
+o8_0095	屯昌	dun² sang¹	Tunchang	phrases	囤桑	口语对照888句/王肃强李强1993	
+o8_0096	工业厅	gang¹ ngiab⁸ hia¹	Department of Industry	phrases	刚尼亚喝呀	口语对照888句/王肃强李强1993	
+o8_0097	振东路	zin³ ddang¹ lou¹	Zhendong Road	phrases	津狼劳	口语对照888句/王肃强李强1993	
+o8_0098	文化广播体育厅	vun² guang³ bo⁶ hi³	Department of Culture,Broadcast- ing and Sports	phrases	本伍 e广播喝以哟喝呀	口语对照888句/王肃强李强1993	len_mismatch
+o8_0099	文昌	vun² sio¹	Wenchang	phrases	补嗯洗哟	口语对照888句/王肃强李强1993	
+o8_0100	文联路	vun² lin² lou¹	Wenlian Road	phrases	补嗯联劳	口语对照888句/王肃强李强1993	
+o8_0101	新加坡	din¹ ge¹ po¹	Singapore	phrases	丁革呀坡	口语对照888句/王肃强李强1993	
+o8_0102	新民路	din¹ min² lou¹	Xinmin Road	phrases	丁民劳	口语对照888句/王肃强李强1993	
+o8_0103	新海乡	din¹ hhai³ hhio¹	Xinhai Town	phrases	地嗯 霭哟	口语对照888句/王肃强李强1993	
+o8_0104	新疆	din¹ giang¹		phrases	丁革央 Xinjiang	口语对照888句/王肃强李强1993	
+o8_0105	新风里	din¹ hhuang¹ li³	Xinfengli Lane	phrases	丁王里	口语对照888句/王肃强李强1993	
+o8_0106	旅馆	li² ddiam⁴	Hotel	phrases		口语对照888句/王肃强李强1993	
+o8_0107	昌江	siang¹ giang¹	Changjiang	phrases		口语对照888句/王肃强李强1993	
+o8_0108	机场东路	gi¹ ddio² ddang¹ lou¹	Jichang East Road	phrases	革衣里哟狼劳	口语对照888句/王肃强李强1993	
+o8_0109	机场西路	gi¹ ddio² dai¹ lou¹	Jichang West Road	phrases	革衣里哟带劳	口语对照888句/王肃强李强1993	
+o8_0110	欧洲	ou¹ ziu¹	Europe	phrases	凹纠	口语对照888句/王肃强李强1993	
+o8_0111	武汉	vu³ hhan⁴		phrases	成都	口语对照888句/王肃强李强1993	
+o8_0112	民族宗教事务委员会	min² dog⁸ ga⁴ se⁵ mu⁵ hhui³ yuan²	Nationalities and Religious Affairs Commission	phrases	民多冬革阿色木伍以日万乌义	口语对照888句/王肃强李强1993	
+o8_0113	油田	iu² san²		phrases		口语对照888句/王肃强李强1993	
+o8_0114	海关	hhai³ guan¹		phrases		口语对照888句/王肃强李强1993	
+o8_0115	海南洋浦经济开发区	hhai³ nam² io² pu² zi⁴ hui¹		phrases		口语对照888句/王肃强李强1993	len_mismatch
+o8_0116	海南省	hhai³ nam² deng³	Hainan Province	phrases	蔼南顶	口语对照888句/王肃强李强1993	
+o8_0117	海口市	hhai³ hao³ si⁵	Haikou City	phrases	霭好系	口语对照888句/王肃强李强1993	
+o8_0118	海洋局	hhai³ io² gog⁸	Bureau of Oceanography	phrases	霭哟活	口语对照888句/王肃强李强1993	
+o8_0119	深圳	sim¹ zin⁴	Shenzhen	phrases		口语对照888句/王肃强李强1993	
+o8_0120	湖南	hhu² nam²		phrases	贵州	口语对照888句/王肃强李强1993	
+o8_0121	滨海大道	bin¹ hhai³ ddua¹ dao⁵	Binhai Avenue	phrases	滨霭鲁阿涝	口语对照888句/王肃强李强1993	
+o8_0122	澳门	ao⁴ mui²	Macao	phrases	澳母衣	口语对照888句/王肃强李强1993	
+o8_0123	珠海	du¹ hhai³	Zhuhai	phrases	堵霭	口语对照888句/王肃强李强1993	
+o8_0124	琼海	heng² hhai³	Qienghai	phrases	喝英霭	口语对照888句/王肃强李强1993	
+o8_0125	监察厅	gam¹ sad¹ hia¹	Supervisory Department	phrases	甘姆撒喝呀	口语对照888句/王肃强李强1993	
+o8_0126	省委纪检会	deng³ hhui³ gi³ giam³ hhui⁵	Commission for Discipline Inspec- tion under the Provincial Party Committee	phrases	顶伍以革衣革姆伍义	口语对照888句/王肃强李强1993	
+o8_0127	秀英村	diu⁴ eng¹ sui¹	Xiuying Village	phrases	丢英随	口语对照888句/王肃强李强1993	
+o8_0128	租房	dou¹ bang²	To rent a room	phrases		口语对照888句/王肃强李强1993	
+o8_0129	组织部	du² zid¹ bu⁵	Organization Department	phrases		口语对照888句/王肃强李强1993	
+o8_0130	经济信息中心	geng¹ zi⁴ din⁴ deg¹ dong⁴ dim¹	Economic Information Center	phrases	革因姆几丁得冬 地姆	口语对照888句/王肃强李强1993	
+o8_0131	经济计划厅	geng¹ zi⁴ gi⁴ ue¹ hia¹	Department of Economic Planning	phrases	革因姆几 革义伍e喝呀	口语对照888句/王肃强李强1993	
+o8_0132	统战部	hong³ zin⁵ bu⁵	United Front Work Department	phrases		口语对照888句/王肃强李强1993	
+o8_0133	统计局	hong³ gi⁴ gog⁸	Statistical Bureau	phrases	哄革衣活	口语对照888句/王肃强李强1993	
+o8_0134	老乡	lao⁵ hhio¹	Country fellow	phrases	老哟	口语对照888句/王肃强李强1993	
+o8_0135	街区名称	goi¹ hi¹ mia² sin⁴		phrases	戈仪喝仪米阿形 Name of a block	口语对照888句/王肃强李强1993	
+o8_0136	街道	goi¹ dao⁵	Street	phrases		口语对照888句/王肃强李强1993	
+o8_0137	解放西路	goi³ bang⁴ dai¹ lou¹	Jiefang West Road	phrases	果以膀带劳	口语对照888句/王肃强李强1993	
+o8_0138	记者站	gi⁴ ze³ dam⁵		phrases	革衣则单姆	口语对照888句/王肃强李强1993	
+o8_0139	贵阳	gui⁴ yiang²		phrases	重庆	口语对照888句/王肃强李强1993	
+o8_0140	辽宁	liao² neng²	Liaoning	phrases		口语对照888句/王肃强李强1993	
+o8_0141	酒店	ziu³ ddiam⁴	Hotel	phrases	鸡五店	口语对照888句/王肃强李强1993	
+o8_0142	金牛新村	gim¹ ghu² din¹ sui¹	Jinniu New Village	phrases	各哟姆古丁随	口语对照888句/王肃强李强1993	
+o8_0143	长堤大道	siang² hoi² ddua¹ dao⁵	Changdi Avenue	phrases	想火以鲁阿劳	口语对照888句/王肃强李强1993	
+o8_0144	门面	mui² min¹	Shop	phrases		口语对照888句/王肃强李强1993	
+o8_0145	陕西	diam³ dai¹		phrases	底亚姆带 Shaanxi	口语对照888句/王肃强李强1993	
+o8_0146	陵水	leng² dui³	Lingshui	phrases	陵堆	口语对照888句/王肃强李强1993	
+o8_0147	面前坡	min¹ dai² po¹	Mianqianpo	phrases		口语对照888句/王肃强李强1993	
+o8_0148	香港	hhiang¹ gang³	Hong Kong	phrases		口语对照888句/王肃强李强1993	
+o8_0149	龙华路	long² hhua¹ lou¹	Longhua Road	phrases		口语对照888句/王肃强李强1993	
+o8_0150	龙岐	long² gi²	Longqi	phrases	龙革仪	口语对照888句/王肃强李强1993	
+o8_0151	龙昆下村	liang² hun¹ e⁵ sui¹	Longkun Xiacun	phrases		口语对照888句/王肃强李强1993	
+o8_0152	龙昆路	liang² hun¹ lou¹	Longkun Road	phrases		口语对照888句/王肃强李强1993	
+o8_0153	龙珠新城	liang² du¹ din¹ dia²	Longzhu New Town	phrases	梁毒丁地阿	口语对照888句/王肃强李强1993	
+o8_0154	龙舌坡	liang² zi⁵ po¹	Longshepo	phrases	梁几婆	口语对照888句/王肃强李强1993	
+o8_0155	免税商场	min³ due⁴ diang¹ ddio²	Duty-free shop	shopping	免兑低央里哟	口语对照888句/王肃强李强1993	
+o8_0156	公、私房租赁应履行的手续	gong¹ se¹ bang² dou¹ yim⁶ eng¹ li³ gia² gai² siu³ dua⁴	Fomalities of public or private houses letting?	shopping	公、色膀倒义姆应里革牙改修堵阿	口语对照888句/王肃强李强1993	
+o8_0157	办理进口办公用机电产品手续	ban⁵ li³ zin⁴ hao³ ban⁵ gong¹ ddin⁶ dan³ pin³ siu³ dua⁴	To handle formalities of imperting mechanical &electrical preducts for of- fice use.	shopping	办理精好办公用革衣电胆品修堵阿	口语对照888句/王肃强李强1993	
+o8_0158	哪些物品禁止出岛	ddi² di⁶ vud⁸ pin³ gim⁴ zi³ ddao²	Which articles cannot be exported from the Island.	shopping	离低木品金几苏老	口语对照888句/王肃强李强1993	
+o8_0159	商品房出售价格表	pin³ bang² sud¹ bio³	Commodity housing selling price table	shopping	低昂 品膀苏底敖革各表	口语对照888句/王肃强李强1993	len_mismatch
+o8_0160	家电维修点	ge¹ ddin⁶ ui² diu¹ ddiam³	Household appliances repair service	shopping	革电维丢点 ```markdown ```	口语对照888句/王肃强李强1993	
+o8_0161	摩托车，自行车市场	mo² ho⁶ sia¹ ddan¹ sia¹ si⁵ ddoi²	Motorcycle and bicycle market	shopping	摩托霞，单霞喜里哟	口语对照888句/王肃强李强1993	
+o8_0162	购买现代办公用品设备	gou⁴ voi³ hhin⁵ ddai⁶ ban⁵ gong¹ pin³ did¹ bi⁵	To purchase modem office supplies	shopping	购补伟艳赖办公用品得币	口语对照888句/王肃强李强1993	
+o8_0163	东、中、西线主要汽车维修站	ddang¹ dong⁴ dua⁴ du³ iao⁴ hui⁴ sia¹ ui² diu¹ dam⁵		transport	当、冬、带堵阿堵要灰霞维丢旦	口语对照888句/王肃强李强1993	
+o8_0164	了解科技信息	liao³ goi³ hua¹ gi⁶ din¹ deg¹		transport	了 果以花革义丁低	口语对照888句/王肃强李强1993	
+o8_0165	南渡江大桥收费办法	nam² ddu⁶ giang¹ ddua¹ gio² diu¹ ban⁵	The charging method of going over Nandujiang Bridge	transport	南漏革扬鲁阿革哟丢费办法	口语对照888句/王肃强李强1993	
+o8_0166	召开新闻发布会	ziao¹ hui¹ din¹ vun² hhuad¹ bou⁴ hhui⁵		transport	交亏丁本挖补卫	口语对照888句/王肃强李强1993	
+o8_0167	情报、信息	zia² bo⁴ din⁴ deg¹		transport	家跛、丁低	口语对照888句/王肃强李强1993	
+o8_0168	海南各市县客货运输里程及运价表	hhai³ nam² go⁶ si⁵ guai¹ he⁶ yun⁵ du¹ li³ seng² yun⁵	The mileage and freight table of all counties and cities in Hainan dua	transport	霭南各系乖嘿伍 e润齐里形喝哟润格表	口语对照888句/王肃强李强1993	len_mismatch
+o8_0169	海南的港澳台渔船停泊点	hhai³ nam² gai² gang³ hai² yi² dun² heng² bog¹ ddiam³	Docks for the fishing boats from Hong Kong,Macao and Taiwan.	transport	霭南改港澳台仪吨喝因泊点	口语对照888句/王肃强李强1993	
+o8_0170	海南省主要新闻机构	hhai³ nam² deng³ du³ iao⁴ din¹ vun² gou⁴	The major news agencies in Hainan Province	transport	霭南顶堵要丁本革衣构	口语对照888句/王肃强李强1993	
+o8_0171	海口、三亚主要停车场	hhai³ hao³ a¹ du³ iao⁴ heng² sia¹ ddio²	The major parking lots in Haikou(Sanya)	transport	霭好、单阿堵要喝营霞里哟	口语对照888句/王肃强李强1993	
+o8_0172	海口、三亚市中巴及票价	hhai³ hao³ si⁵ dam³ a¹ si⁵ dong⁴ ba² hib⁸ pio⁴	Fare of mini-bus in Haikou(Sanya)	transport	霭好、单阿系冬巴喝哟匹哟格	口语对照888句/王肃强李强1993	
+o8_0173	海口市公共汽车线路图	hhai³ hao³ gong¹ sia¹ lou³ hu²	Haikou bus line diagram	transport	蔼好系公共灰霞堵阿 劳胡	口语对照888句/王肃强李强1993	len_mismatch
+o8_0174	海口市内交通图	hhai³ hao³ si⁵ lai⁵ hong¹ hu²	The tourist map of Haikou city	transport	霭好系赖革腰红胡	口语对照888句/王肃强李强1993	
+o8_0175	海口市特快专递，邮政快件办理处分布。	hhai³ hao³ si⁵ duan¹ ddi⁴ yiu³ hue⁴ ban⁵ li³ bun¹ bou⁴		transport		口语对照888句/王肃强李强1993	len_mismatch
+o8_0176	海口市的士的票价	hhai³ hao³ si⁵ ddeg¹ se⁵ gai² pio⁴	Taxi fare in Haikou	transport	霭好系低戏改匹哟格	口语对照888句/王肃强李强1993	
+o8_0177	海口无轨火车站	hhai³ hao³ vo² hui² hhue³ sia¹ dam⁵	Haikou Rail Ticket Office For Mainland Routes Only	transport	霭好补古 e 伍e 霞旦	口语对照888句/王肃强李强1993	
+o8_0178	海口预售湛江火车站始发票售票处	hhai³ hao³ yi⁶ diu⁵ dam⁵ giang¹ hhue³ sia¹ dam⁵ di²		transport		口语对照888句/王肃强李强1993	len_mismatch
+o8_0179	省内火车客货运输票价	deng³ lai⁵ hhue³ sia¹ hhue⁴ yun⁵ du¹ pio⁴ ge⁴	The train ticket prices in Hainan	transport	顶耐伍 e霞嘿伍 e润齐匹哟革	口语对照888句/王肃强李强1993	
+o8_0180	省内火车里程及途径路线	deng³ lai⁵ hhue³ sia¹ li³ seng² hib⁸ hu²	The railway mileage and route in Hainan	transport	顶耐伍 e 霞里形喝哟胡 革因劳堵阿	口语对照888句/王肃强李强1993	len_mismatch
+o8_0181	东郊椰林的玩海与吃鲜	ddang¹ giao¹ hhia² lim² gai² nam⁴ hhai³ gang¹ zia⁵	To enjoy the seaside scenery and seafoods in Dongjiao Coconut Forest	travel	当革腰也林改拿姆霭刚假闲	口语对照888句/王肃强李强1993	
+o8_0182	中、低档饭店和招待所	dong¹ ddoi¹ ddang⁴ mue² ddiam⁴ gang¹ ziao¹ ddai⁵ do³	Medium or economic hotel and guest house	travel	冬、多义档母 e脸刚交来朵	口语对照888句/王肃强李强1993	
+o8_0183	办理出国旅游手续	ban⁵ li³ gog¹ li² yiu² siu³ dua⁴	To go through the fomalities for touring abroad	travel	办理苏国里游修堵阿	口语对照888句/王肃强李强1993	
+o8_0184	办理到新加坡，香港，澳门，泰国，马来西亚探亲旅游手续	ban⁵ li³ gao⁴ din¹ ge¹ po¹ hhiang¹ gang³ ao⁴ mui² hai⁴ ve³ lai² dai¹ ham⁴ sin¹ li² yiu² siu³		travel		口语对照888句/王肃强李强1993	len_mismatch
+o8_0185	地方旅游工艺品	ddi⁵ li² yiu² gang¹ ngi⁶ pin³	The local tourism handicrafts	travel	里方里游刚艺品	口语对照888句/王肃强李强1993	
+o8_0186	大排档与早晚茶	ddua¹ pai² gang¹ da³ am⁴ dde²		travel	鲁阿排档刚打安勒	口语对照888句/王肃强李强1993	
+o8_0187	火山口与东山羊	hhue³ hao³ gang¹ ddang¹ dua¹ io²	The Crater and Dongshan Lamb	travel	伍e 堵阿好刚当堵阿哟	口语对照888句/王肃强李强1993	
+o8_0188	电影院和演艺剧场	ddin⁶ o³ yuan³ gang¹ in² ngi⁶ gi⁶ ddio²		travel	电哦软刚演艺革义里哟	口语对照888句/王肃强李强1993	
+o8_0189	绕岛游的最佳路线与最低消费	hhuan² ddao² yiu² gai² gai¹ lou¹ dua⁴ gang¹ dui¹ iao¹	The most enjoyable route of a round-the-island trip and the lowest rate	travel	玩老游改堆革劳堵阿 刚堆堆底腰费	口语对照888句/王肃强李强1993	len_mismatch
+o8_0190	迪斯科舞厅和酒吧	ddeg¹ se¹ ho¹ hia¹ gang¹ ziu³ ba⁵	Disco and bar	travel	迪洗科卯喝牙刚 几五吧	口语对照888句/王肃强李强1993	
+o8_0191	高级咖啡厅	gao¹ gib⁷ go¹ vi⁶ hia¹		travel	高革义戈壁喝呀	口语对照888句/王肃强李强1993	
+o8_0192	高级桌球娱乐场	ddo⁶ hiu² yi² log⁸ ddio²	Billiards hall	travel	高 革义索起吴齐罗里哟	口语对照888句/王肃强李强1993	
+o8_0193	黎村苗寨三月三	loi² sui¹ miao² sai⁶ da¹ da¹	The observation of the third day of the third moon in villages of Li and Miao minority nationalities	travel	雷随苗赛达 古 e 达	口语对照888句/王肃强李强1993	
+o8_0194	一刻钟	da¹ gai² du¹		words		口语对照888句/王肃强李强1993	
+o8_0195	上午	zio¹ ngou⁵		words	几喔ng凹 morning	口语对照888句/王肃强李强1993	
+o8_0196	上去	zio¹ hu⁴		words		口语对照888句/王肃强李强1993	
+o8_0197	下午	e⁵ ngou⁵		words	白天	口语对照888句/王肃强李强1993	
+o8_0198	中午	dong¹ ngou⁵		words		口语对照888句/王肃强李强1993	
+o8_0199	京剧	geng¹ gi⁶	Beijing Opera	words	革英革义	口语对照888句/王肃强李强1993	
+o8_0200	今年	gin² hhi²		words	明年	口语对照888句/王肃强李强1993	
+o8_0201	他的	ghua³ gai²		words		口语对照888句/王肃强李强1993	
+o8_0202	以前	yi³ dai²	before	words	以带	口语对照888句/王肃强李强1993	
+o8_0203	以后	yi³ ao⁵	later	words	以凹	口语对照888句/王肃强李强1993	
+o8_0204	候车室	ddan³ sia¹ su⁴		words		口语对照888句/王肃强李强1993	
+o8_0205	傍晚晚上半夜	am⁴ zio¹ am⁴ zio¹ bua⁴ me²		words	俺几喔 俺几喔 巴 母 e	口语对照888句/王肃强李强1993	
+o8_0206	儿子	gong¹ dde¹ gia³		words	公勒革雅 SO n	口语对照888句/王肃强李强1993	
+o8_0207	元	yuan²		words	买卖	口语对照888句/王肃强李强1993	
+o8_0208	元旦	yuan² dan⁶	the New Year's Day	words		口语对照888句/王肃强李强1993	
+o8_0209	关窗	guan¹ hiang¹		words		口语对照888句/王肃强李强1993	
+o8_0210	内衣	da¹ gia³		words	达革雅 underwear	口语对照888句/王肃强李强1993	
+o8_0211	内裤	hou⁴ gia³		words	蒿革呀	口语对照888句/王肃强李强1993	
+o8_0212	冰淇淋	beng¹ gi⁴ lim²		words	冰革衣林姆 ice cream	口语对照888句/王肃强李强1993	
+o8_0213	冰砖冰棍	beng¹ dui¹ beng¹ gi⁴		words	冰端 冰革衣	口语对照888句/王肃强李强1993	
+o8_0214	刀子	ddo¹ gia³		words	罗革雅	口语对照888句/王肃强李强1993	
+o8_0215	列车长	lid⁸ sia¹ ziang³		words		口语对照888句/王肃强李强1993	
+o8_0216	剧场	gi⁶ ddio²		words	革衣里哟	口语对照888句/王肃强李强1993	
+o8_0217	勺子	mue² sia⁵		words	母 e下	口语对照888句/王肃强李强1993	
+o8_0218	十五	dab⁸ ngou⁵		words		口语对照888句/王肃强李强1993	
+o8_0219	半天	bua⁴ yid⁸		words		口语对照888句/王肃强李强1993	
+o8_0220	博物馆	bag¹ vud⁸ guan³		words	巴补馆	口语对照888句/王肃强李强1993	
+o8_0221	印刷品	in⁴ duad¹ pin³		words	印 堵阿品	口语对照888句/王肃强李强1993	
+o8_0222	去年	hu⁴ hhi²		words		口语对照888句/王肃强李强1993	
+o8_0223	可口可乐	ho³ hao³ ho³ log⁸		words	火好火洛 Coca- cola	口语对照888句/王肃强李强1993	
+o8_0224	司机	se¹ gi¹		words	星期二	口语对照888句/王肃强李强1993	
+o8_0225	合家欢乐	gab⁷ ge¹ hhuan¹ log⁸	Happiness to your family.	words	革阿革弯落	口语对照888句/王肃强李强1993	
+o8_0226	同事	ddang² se⁵		words		口语对照888句/王肃强李强1993	
+o8_0227	同学	ddang² o⁵		words		口语对照888句/王肃强李强1993	
+o8_0228	吹风	sui¹ hhuang¹		words		口语对照888句/王肃强李强1993	
+o8_0229	咖喱	ga¹ li²		words	戈喱 curry	口语对照888句/王肃强李强1993	
+o8_0230	嘴	sui⁴		words	随	口语对照888句/王肃强李强1993	
+o8_0231	回去	ddui² hu⁴		words		口语对照888句/王肃强李强1993	
+o8_0232	回来过去过来	ddui² lai² gue⁴ hu⁴ gue⁴ lai²		words	鲁以来 古 e 虎 古e 来	口语对照888句/王肃强李强1993	
+o8_0233	国际	gog⁷ zi⁶		words		口语对照888句/王肃强李强1993	
+o8_0234	堂兄	hang² hhia¹		words	堂喝雅	口语对照888句/王肃强李强1993	
+o8_0235	外公	ghua¹ gong¹		words	瓜公	口语对照888句/王肃强李强1993	
+o8_0236	外埠	hhua¹ pou¹		words	瓜埠	口语对照888句/王肃强李强1993	
+o8_0237	外婆	ghua¹ po²		words	瓜婆	口语对照888句/王肃强李强1993	
+o8_0238	外科	ghua¹ hua¹	Surgical department	words	刮滑	口语对照888句/王肃强李强1993	
+o8_0239	大蒜	ddua¹ dun⁴		words	鲁阿盹 garlic	口语对照888句/王肃强李强1993	
+o8_0240	大饼	ddua¹ bia³		words	鲁阿比阿	口语对照888句/王肃强李强1993	
+o8_0241	太阳	hai⁴ yiang²		words		口语对照888句/王肃强李强1993	
+o8_0242	女儿女婿	da¹ bou³ lio² ge¹		words	达不呕革雅 里哟革	口语对照888句/王肃强李强1993	
+o8_0243	奶奶	a¹ po²		words	阿婆	口语对照888句/王肃强李强1993	
+o8_0244	妹妹	a¹ mue¹		words	阿 木义	口语对照888句/王肃强李强1993	
+o8_0245	姐姐	a¹ ze¹		words	阿则	口语对照888句/王肃强李强1993	
+o8_0246	婶婶姑母姑姑	dim³ niam³ gou³ mai³ gou¹ mai³		words	底姆 戈买 戈买	口语对照888句/王肃强李强1993	
+o8_0247	媳妇	deng² pu⁵		words	丁步	口语对照888句/王肃强李强1993	
+o8_0248	安眠药	an¹ min² io⁵		words	安眠哟	口语对照888句/王肃强李强1993	
+o8_0249	导游	dao² yiu²		words		口语对照888句/王肃强李强1993	
+o8_0250	展览会	zin³ lam³ hhui⁵		words	简览 五衣	口语对照888句/王肃强李强1993	
+o8_0251	岳母	ghua¹ ge¹ mai³		words	瓜革买	口语对照888句/王肃强李强1993	
+o8_0252	巧克力	siao³ gu¹ li¹	chocolate	words	小姑力	口语对照888句/王肃强李强1993	
+o8_0253	干燥	gao¹ sao⁴		words		口语对照888句/王肃强李强1993	
+o8_0254	开门	hui¹ mui²		words	枯衣母衣	口语对照888句/王肃强李强1993	
+o8_0255	弟弟	a¹ ddi⁵		words	阿弟	口语对照888句/王肃强李强1993	
+o8_0256	往返票	lai² ddui³ pio⁴		words	来鲁以匹哟	口语对照888句/王肃强李强1993	
+o8_0257	律师	lud⁸ se¹	lawyer	words	裸色	口语对照888句/王肃强李强1993	
+o8_0258	心电图	dim¹ ddin⁶ hu²		words	丁电图	口语对照888句/王肃强李强1993	
+o8_0259	恭喜发财	gong¹ hhi³ hhuad¹ sai²	I wish you a good fortune.	words	恭以挖赛	口语对照888句/王肃强李强1993	
+o8_0260	戒指	gai⁴ zi³	ring	words	该几	口语对照888句/王肃强李强1993	
+o8_0261	房子	bang² gia³		words	膀革呀 house	口语对照888句/王肃强李强1993	
+o8_0262	手	siu³		words	洗五	口语对照888句/王肃强李强1993	
+o8_0263	手纸	siu³ dua³		words	骚 堵阿	口语对照888句/王肃强李强1993	
+o8_0264	打工	pa⁶ gang¹		words		口语对照888句/王肃强李强1993	
+o8_0265	折伞	zeg¹ dua⁴		words	菠萝	口语对照888句/王肃强李强1993	
+o8_0266	抽血	siu¹ hhue⁶		words	秀务 e	口语对照888句/王肃强李强1993	
+o8_0267	推拿	sui¹ na²		words		口语对照888句/王肃强李强1993	
+o8_0268	日程	yid⁸ seng²		words	惹僧	口语对照888句/王肃强李强1993	
+o8_0269	旧	gu¹		words		口语对照888句/王肃强李强1993	
+o8_0270	早茶	da³ dde²		words	打勒	口语对照888句/王肃强李强1993	
+o8_0271	早饭午饭晚饭	da³ mue² ngou⁵ mue² am⁴ mue²		words	打母 e 冬欧母 e 阿 姆 母 e	口语对照888句/王肃强李强1993	
+o8_0272	明天	no¹ ve³		words		口语对照888句/王肃强李强1993	
+o8_0273	春节	sun¹ dad⁷	the Spring Festival	words		口语对照888句/王肃强李强1993	
+o8_0274	昨天	da⁶ bou²		words	达不欧 yesterday	口语对照888句/王肃强李强1993	
+o8_0275	暴雨	bao⁵ hhou⁵		words	宝傲	口语对照888句/王肃强李强1993	
+o8_0276	有点生	u⁵ di¹ gia³ se¹		words	乌低革雅色	口语对照888句/王肃强李强1993	
+o8_0277	本市	bun³ si⁵		words	本西	口语对照888句/王肃强李强1993	
+o8_0278	杂技	da⁵ gi⁶		words	打革衣 acrobatics	口语对照888句/王肃强李强1993	
+o8_0279	松花蛋	song¹ hhue¹ nui⁵		words	松伍 e 奴义	口语对照888句/王肃强李强1993	
+o8_0280	校长	hhiao⁵ ziang³		words		口语对照888句/王肃强李强1993	
+o8_0281	椰子	hhia² zi³	COconut	words	哑几	口语对照888句/王肃强李强1993	
+o8_0282	比赛	bi² sai⁶		words	比赛	口语对照888句/王肃强李强1993	
+o8_0283	汤匙	ho¹ geng¹		words		口语对照888句/王肃强李强1993	
+o8_0284	汽水	hhui⁴ dui³		words	灰堆	口语对照888句/王肃强李强1993	
+o8_0285	沪剧	hhu⁶ gi⁶	Shanghai Opera	words		口语对照888句/王肃强李强1993	
+o8_0286	油条	iu² ddiao²		words		口语对照888句/王肃强李强1993	
+o8_0287	洗澡	doi³ yuad⁸		words	堆日袜	口语对照888句/王肃强李强1993	
+o8_0288	洗脸	doi³ min¹		words		口语对照888句/王肃强李强1993	
+o8_0289	洗衣粉	doi³ da¹ hhun³		words	堆达稳	口语对照888句/王肃强李强1993	
+o8_0290	海南开发报	hhai³ nam² hui¹ hhuad¹ bo⁴	Hainan Development News	words	蔼南姆回挖跛	口语对照888句/王肃强李强1993	
+o8_0291	海南日报	hhai³ nam² yid⁸ bo⁴	Hainan Daily	words	霭南姆齐跛	口语对照888句/王肃强李强1993	
+o8_0292	淡了些	zia³ di¹ gia³		words	假低革雅	口语对照888句/王肃强李强1993	
+o8_0293	清凉油	seng¹ lio² iu²		words	六神丸	口语对照888句/王肃强李强1993	
+o8_0294	清明	seng¹ meng²		words		口语对照888句/王肃强李强1993	
+o8_0295	港币	gang³ bi⁶	HK dollar	words		口语对照888句/王肃强李强1993	
+o8_0296	游览路线	yiu² lam³ dua⁵ lou¹		words	以五览堵阿劳	口语对照888句/王肃强李强1993	
+o8_0297	演员	in² yuan²		words		口语对照888句/王肃强李强1993	
+o8_0298	潮湿	siao² sib⁷		words	小习	口语对照888句/王肃强李强1993	
+o8_0299	火车站	hhue³ sia¹ dam⁵		words		口语对照888句/王肃强李强1993	
+o8_0300	炒粉	sa³ hhun³		words		口语对照888句/王肃强李强1993	
+o8_0301	烤鸭	dio¹ a⁶		words		口语对照888句/王肃强李强1993	
+o8_0302	烫发	ddin⁶ mo²		words	恋磨	口语对照888句/王肃强李强1993	
+o8_0303	爸爸妈妈丈夫妻子	a¹ ba⁶ a¹ ma¹ lao⁵ gong¹ lao⁵ po²		words	阿爸 阿妈 老公 老婆	口语对照888句/王肃强李强1993	
+o8_0304	牛奶	ghu² ne¹		words	古尼	口语对照888句/王肃强李强1993	
+o8_0305	珍珠粉	zin¹ du¹ hhun³		words	金毒稳	口语对照888句/王肃强李强1993	
+o8_0306	琼剧	heng² gi⁶	Hainan Opera	words	喝英革义	口语对照888句/王肃强李强1993	
+o8_0307	生意兴隆	deng¹ i⁴ hheng¹ long²	I wish you a brisk business	words	丁以英隆	口语对照888句/王肃强李强1993	
+o8_0308	电影院	ddin⁶ o³ yuan⁵		words	电哦日万	口语对照888句/王肃强李强1993	
+o8_0309	电扇	ddin⁶ hhuang¹ di⁴		words		口语对照888句/王肃强李强1993	
+o8_0310	电话	ddin⁶ ue¹		words	电话簿	口语对照888句/王肃强李强1993	
+o8_0311	男孩女孩	gong¹ dde¹ gia³ bou³ gia³		words	公勒革雅 达 不呕革雅	口语对照888句/王肃强李强1993	
+o8_0312	男青年	hhou⁵ de¹ gia³		words	袄得革呀(后生仔) young man	口语对照888句/王肃强李强1993	
+o8_0313	画展	ue¹ zin³		words	五 e简	口语对照888句/王肃强李强1993	
+o8_0314	白药	be⁵ io⁵		words		口语对照888句/王肃强李强1993	
+o8_0315	睡觉	hui¹ mag⁸		words	虎衣骂g sleep	口语对照888句/王肃强李强1993	
+o8_0316	矿泉水	huang⁴ dua² dui³		words	框堵阿堆	口语对照888句/王肃强李强1993	
+o8_0317	码头	ve³ hao²		words	不 e毫	口语对照888句/王肃强李强1993	
+o8_0318	私人	se¹ nang²		words	色囊	口语对照888句/王肃强李强1993	
+o8_0319	空调	hang¹ hiao²		words		口语对照888句/王肃强李强1993	
+o8_0320	端午	ngou⁵ ze⁶	the Dragon Boat Festival	words		口语对照888句/王肃强李强1993	
+o8_0321	筷子	mue² ddu¹		words	母 e鲁	口语对照888句/王肃强李强1993	
+o8_0322	纪念品	gi³ niam⁵ pin³		words	革衣尼亚姆 品 souvenir	口语对照888句/王肃强李强1993	
+o8_0323	美术馆	mui³ dud⁸ guan³		words	母衣都馆	口语对照888句/王肃强李强1993	
+o8_0324	老板	lao⁵ ban³		words		口语对照888句/王肃强李强1993	
+o8_0325	胶卷	giao³ gin³		words	革腰革演 film	口语对照888句/王肃强李强1993	
+o8_0326	茅台酒	mao² hai² ziu³	Maotai(spirit)	words	茅台几五	口语对照888句/王肃强李强1993	
+o8_0327	葡萄酒	pu² hao² ziu³		words	葡萄几五 wine	口语对照888句/王肃强李强1993	
+o8_0328	表妹	bio³ mue¹		words	表母义	口语对照888句/王肃强李强1993	
+o8_0329	西餐馆	dai¹ san¹ guan³		words	带三馆	口语对照888句/王肃强李强1993	
+o8_0330	角	gag⁷		words		口语对照888句/王肃强李强1993	
+o8_0331	话剧	ue¹ gi⁶		words		口语对照888句/王肃强李强1993	
+o8_0332	谢谢	dia⁵ dia⁵		words	嗲嗲	口语对照888句/王肃强李强1993	
+o8_0333	越剧	yuad⁸ gi⁶	Shaoxing Opera	words	日挖革义	口语对照888句/王肃强李强1993	
+o8_0334	足球	ha¹ hiu²		words	哈喝衣乌	口语对照888句/王肃强李强1993	
+o8_0335	轮船	lun² dun²		words	轮盹	口语对照888句/王肃强李强1993	
+o8_0336	这个月下个季度	ze³ mo⁶ e⁵ gai² gui⁴ ddou¹		words	甲摸古e this month	口语对照888句/王肃强李强1993	
+o8_0337	透视	hao⁴ di⁴		words	号地	口语对照888句/王肃强李强1993	
+o8_0338	重阳	song² yiang²	the Double Ninth Festival	words		口语对照888句/王肃强李强1993	
+o8_0339	针炙	ziam¹ giu⁶		words	家姆革尤	口语对照888句/王肃强李强1993	
+o8_0340	长短厚薄	ddo² dde³ gao⁵ bo⁵		words	罗 勒 搞 婆	口语对照888句/王肃强李强1993	
+o8_0341	门诊部	mui² zin³ bu⁵		words	母衣井部	口语对照888句/王肃强李强1993	
+o8_0342	问讯处	mui¹ din⁶ dde⁴		words	母姨丁勒	口语对照888句/王肃强李强1993	
+o8_0343	零钱	lan² zi²	change	words	兰吉	口语对照888句/王肃强李强1993	
+o8_0344	风景区	hhuang¹ geng³ hi¹		words	风革影喝衣	口语对照888句/王肃强李强1993	
+o8_0345	饼干	bia³ gan¹		words		口语对照888句/王肃强李强1993	
+o8_0346	香槟酒	hhiang¹ bin¹ ziu³		words	央槟几五	口语对照888句/王肃强李强1993	
+o8_0347	香蕉	ba¹ zio¹	banana	words	巴几喔	口语对照888句/王肃强李强1993	
+o8_0348	鲜桔水	ddiam² gi⁴ dui³		words	甜姆革衣堆	口语对照888句/王肃强李强1993	
+o8_0349	黄油	uang² iu²	butter	words	王以无	口语对照888句/王肃强李强1993	

@@ -30,6 +30,16 @@
 
 完整声母/韵母见 `wenchang_ipa.tsv`。status=`draft`，待母语终校。
 
+## 《海南音字典》附录摘要（梁猷刚 1988）
+
+字典正文以文昌城读为代表音；与多数县不同时选通行音，文昌异读标「文昌读」。
+
+- **声母**：`b p m v d dd n l g ng h hh z s y`；另附注 `gh`（饿/我/吴）、`dh`（你/些）用于文昌少数字，不列入正表。
+- **韵母**：`i u a ia ua o io e ue ai uai oi ui ao iao ou iu`；鼻尾 `am iam im an uan in ur ang iang uang eng ong iong`；塞尾 `ab iab ib ad uad id ud ag iag uag eg og iog`；文昌偶见喉塞尾（如鸭 `ah⁷`）。
+- **声调**：1–8，代表字「诗、时、死、四、是、视、失、实」。
+
+单字抽取见 [`../lexicon/chars_draft.tsv`](../lexicon/chars_draft.tsv)。
+
 ## 与 Cosy 的关系
 
 - 用于词典、注音、听感质检与 W4 前端读法，**不是** Cosy SFT 训练格式。  

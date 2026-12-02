@@ -20,6 +20,16 @@
 
 `wav` 相对 `dialect-assets/wenchang/`。
 
+## Cosy SFT
+
+`tts_train.jsonl` 是多说话人清单，不要整包开训。单说话人准备：
+
+```bash
+PYTHONPATH=corpus-kit python -m corpus_kit prepare-sft --dialect wenchang --speaker musheng_male
+```
+
+写出 `train/exp/wc_musheng_llm/`（gitignore）：Kaldi 清单、parquet、`cosyvoice3.sft.yaml`、`run_train.sh`。文本用 `text_zh`，不含拼音。执行 `run_train.sh` 才会开训。
+
 ## 图截金标（无音频）
 
 见 `../../sentences/short_texts_phonetic.md`（68 句）。用于 G2P / 评测句库 / 后续补录，**不在**上述音文对清单中。

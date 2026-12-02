@@ -1,0 +1,9 @@
+{
+  "dialect": "wenchang",
+  "device": "cpu",
+  "model": "htdemucs",
+  "separated": 72,
+  "missing": [],
+  "mix_dir": "/home/apc/xny/dialect-speech-platform/dialect-assets/wenchang/wav16k_mix",
+  "wav16k": "/home/apc/xny/dialect-speech-platform/dialect-assets/wenchang/wav16k"
+}

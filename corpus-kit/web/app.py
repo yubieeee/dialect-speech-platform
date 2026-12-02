@@ -429,6 +429,7 @@ async def api_ingest(request: web.Request):
             text_from_filename=bool(body.get("text_from_filename", False)),
             skip_copy=bool(body.get("skip_copy", False)),
             recursive=not bool(body.get("no_recursive", False)),
+            vocals=bool(body.get("vocals", False)),
         )
         return {
             k: report[k]
@@ -484,6 +485,24 @@ async def api_transcode(request: web.Request):
         return {"transcoded": len(rows), "wav16k": str(dialect_root(dialect) / "wav16k")}
 
     job_id = _new_job("transcode", body)
+    asyncio.create_task(_run_job(job_id, _do))
+    return _json({"ok": True, "job_id": job_id})
+
+
+async def api_isolate_vocals(request: web.Request):
+    body = await request.json()
+    dialect = str(body.get("dialect", "")).strip()
+    if not dialect:
+        return _json({"ok": False, "error": "缺少 dialect"}, 400)
+    device = str(body.get("device", "cpu")).strip() or "cpu"
+    refresh = bool(body.get("refresh", False))
+
+    def _do():
+        from corpus_kit.vocals import isolate_vocals
+
+        return isolate_vocals(dialect, device=device, refresh=refresh)
+
+    job_id = _new_job("isolate-vocals", body)
     asyncio.create_task(_run_job(job_id, _do))
     return _json({"ok": True, "job_id": job_id})
 
@@ -545,6 +564,7 @@ def create_app() -> web.Application:
     app.router.add_post("/api/qc", api_qc)
     app.router.add_post("/api/slim", api_slim)
     app.router.add_post("/api/transcode", api_transcode)
+    app.router.add_post("/api/isolate-vocals", api_isolate_vocals)
     app.router.add_post("/api/upload", api_upload)
     return app
 

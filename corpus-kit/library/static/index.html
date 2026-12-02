@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>方言资产图书馆</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>方言资产图书馆</h1>
+    <p class="sub">只读浏览 <code>dialect-assets</code> · 不改文件 · 本机研究用</p>
+    <div>
+      <span id="verBadge" class="badge">…</span>
+      <span id="roBadge" class="badge on">只读</span>
+    </div>
+  </header>
+
+  <div class="topbar">
+    <div>
+      <label>方言</label>
+      <select id="dialect"></select>
+    </div>
+    <p class="hint" style="margin:0;align-self:end">入库请用 <a href="http://127.0.0.1:7870/">corpus-kit 入库台 :7870</a></p>
+  </div>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="home">总览</button>
+    <button class="tab" data-tab="catalog">台账与书</button>
+    <button class="tab" data-tab="phonology">音系</button>
+    <button class="tab" data-tab="lexicon">字表</button>
+    <button class="tab" data-tab="sentences">句本</button>
+    <button class="tab" data-tab="images">图截</button>
+  </nav>
+
+  <section id="home" class="panel active">
+    <div class="warn">金标与 <code>draft-strict</code> 分开看待。整书受版权保护，仅本机打开，不对外分发。</div>
+    <div class="stat" id="stats"></div>
+    <div class="grid grid-2">
+      <div>
+        <div class="section-title">字表</div>
+        <div id="homeLex" class="list"></div>
+      </div>
+      <div>
+        <div class="section-title">句本</div>
+        <div id="homeSent" class="list"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog" class="panel">
+    <p class="hint">来源：<code>sources/BIBLIOGRAPHY.md</code>；本机 <code>book/</code> 与 <code>video/</code>。</p>
+    <div id="bibTables"></div>
+    <div class="section-title">本机书档</div>
+    <div id="bookList" class="list"></div>
+    <div class="section-title">口播成片</div>
+    <div id="videoList" class="list"></div>
+  </section>
+
+  <section id="phonology" class="panel">
+    <div class="row">
+      <div>
+        <label>文件</label>
+        <select id="phFile"></select>
+      </div>
+    </div>
+    <div id="phBody"></div>
+  </section>
+
+  <section id="lexicon" class="panel">
+    <div class="row">
+      <div>
+        <label>表</label>
+        <select id="lexFile"></select>
+      </div>
+      <div>
+        <label>检索（汉字 / 拼音）</label>
+        <input type="text" id="lexQ" placeholder="例如 鸡 或 goi" />
+      </div>
+    </div>
+    <p class="hint" id="lexMeta"></p>
+    <div class="table-wrap"><table id="lexTable"></table></div>
+    <div class="pager" id="lexPager"></div>
+  </section>
+
+  <section id="sentences" class="panel">
+    <div class="row">
+      <div>
+        <label>篇目</label>
+        <select id="sentFile"></select>
+      </div>
+      <div>
+        <label>检索</label>
+        <input type="text" id="sentQ" placeholder="汉字或拼音" />
+      </div>
+    </div>
+    <p class="hint" id="sentMeta"></p>
+    <div class="table-wrap"><table id="sentTable"></table></div>
+    <div class="pager" id="sentPager"></div>
+  </section>
+
+  <section id="images" class="panel">
+    <p class="hint">来源 <code>image/</code>。点击放大。</p>
+    <div id="albums"></div>
+    <dialog id="lightbox" class="lightbox">
+      <img id="lightboxImg" alt="" />
+      <form method="dialog"><button type="submit">关闭</button></form>
+    </dialog>
+  </section>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

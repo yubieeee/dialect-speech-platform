@@ -12,6 +12,7 @@
 **/*.docx
 **/private_files/
 **/mine_work/
+**/ocr_work/
 **/crawl_dl/
 **/.hardsub_ocr/
 **/.subs_cache/

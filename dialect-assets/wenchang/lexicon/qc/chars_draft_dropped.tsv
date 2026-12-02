@@ -1,0 +1,182 @@
+# chars_draft 剔除 2026-11-26
+id	char	phonetic	tongyin	wenchang_alt	confidence	raw	source	qc_drop
+hd_00007	两	lud⁸			high	lud⁸	海南音字典/梁猷刚1988	conflict_2800
+hd_00008	两	su¹			high	su¹	海南音字典/梁猷刚1988	conflict_2800
+hd_00023	产	i⁴	医		high	i⁴ 医	海南音字典/梁猷刚1988	conflict_2800
+hd_00048	会	hab⁷			high	hab⁷	海南音字典/梁猷刚1988	conflict_2800
+hd_00049	会	sim²	沉		high	sim² 沉	海南音字典/梁猷刚1988	conflict_2800
+hd_00051	伪	leg⁷	勒		high	leg ⁷ 勒	海南音字典/梁猷刚1988	conflict_2800
+hd_00065	作	gai⁴	界		high	gai⁴界	海南音字典/梁猷刚1988	conflict_2800
+hd_00108	儿	deg⁷			high	deg⁷	海南音字典/梁猷刚1988	conflict_2800
+hd_00109	儿	ziang³			high	ziang³	海南音字典/梁猷刚1988	conflict_2800
+hd_00139	凯	gui⁴	桂		medium	gui⁴ 桂	海南音字典/梁猷刚1988	conflict_2800
+hd_00166	到	ddao⁴	导		high	ddao⁴ 导4	海南音字典/梁猷刚1988	conflict_2800
+hd_00167	到	lou²	炉		high	lou²炉	海南音字典/梁猷刚1988	conflict_2800
+hd_00168	到	so⁴	错		high	so4错	海南音字典/梁猷刚1988	conflict_2800
+hd_00177	功	dong⁴			high	dong⁴	海南音字典/梁猷刚1988	conflict_2800
+hd_00188	勿	ddan¹	丹		high	ddan1 丹 ，又 大	海南音字典/梁猷刚1988	conflict_2800
+hd_00189	勿	ddeg⁷	滴		high	ddeg ⁷ 滴	海南音字典/梁猷刚1988	conflict_2800
+hd_00190	勿	ddeng¹	丁		high	ddeng¹ 丁	海南音字典/梁猷刚1988	conflict_2800
+hd_00210	华	hhua⁶	和		high	hhua6 和	海南音字典/梁猷刚1988	conflict_2800
+hd_00213	卖	mai¹	埋		high	mai¹ 埋	海南音字典/梁猷刚1988	conflict_2800
+hd_00215	卜	bag⁷	北		high	bag⁷北	海南音字典/梁猷刚1988	conflict_2800
+hd_00222	卷	lun²	轮		medium	lun² 轮	海南音字典/梁猷刚1988	conflict_2800
+hd_00223	卸	dia⁴	泻		medium	dia⁴ 泻，俗yi⁶ 御	海南音字典/梁猷刚1988	conflict_2800
+hd_00228	厘	hhou⁵	候		high	hhou5候5	海南音字典/梁猷刚1988	conflict_2800
+hd_00235	厦	hhuai²	怀		high	hhuai2怀	海南音字典/梁猷刚1988	conflict_2800
+hd_00242	口	seng²			high	seng²	海南音字典/梁猷刚1988	conflict_2800
+hd_00248	召	niao¹	焦		high	niao¹焦	海南音字典/梁猷刚1988	conflict_2800
+hd_00257	吁	hhi¹	虚		high	hhi¹ 虚	海南音字典/梁猷刚1988	conflict_2800
+hd_00258	合	ngad⁸			high	ngad ⁸ (俄遇8)	海南音字典/梁猷刚1988	conflict_2800
+hd_00263	名	pao¹			high	pao¹	海南音字典/梁猷刚1988	conflict_2800
+hd_00335	喝	uai¹	歪		high	uai¹歪	海南音字典/梁猷刚1988	conflict_2800
+hd_00342	嗓	dang³	送		high	dang³ 送	海南音字典/梁猷刚1988	conflict_2800
+hd_00355	嘴	li²			high	li2	海南音字典/梁猷刚1988	conflict_2800
+hd_00375	场	seng²	程		medium	seng²程	海南音字典/梁猷刚1988	conflict_2800
+hd_00376	场	yeg⁸	译		medium	yeg⁸译	海南音字典/梁猷刚1988	conflict_2800
+hd_00377	场	yiu²	柔		high	yiu² 柔	海南音字典/梁猷刚1988	conflict_2800
+hd_00383	坐	suai⁶	帅		medium	sua i⁶ 帅	海南音字典/梁猷刚1988	conflict_2800
+hd_00384	块	hou⁴	兔		medium	hou⁴ 兔	海南音字典/梁猷刚1988	conflict_2800
+hd_00425	壤	diang¹	商		high	diang¹商	海南音字典/梁猷刚1988	conflict_2800
+hd_00432	多	pin²			high	pin²	海南音字典/梁猷刚1988	conflict_2800
+hd_00433	多	ziang³			high	ziang³	海南音字典/梁猷刚1988	conflict_2800
+hd_00450	好	se¹			high	se¹	海南音字典/梁猷刚1988	conflict_2800
+hd_00452	妄	hid⁷			high	hid⁷	海南音字典/梁猷刚1988	conflict_2800
+hd_00490	孩	gai¹	该		medium	gai¹ 该	海南音字典/梁猷刚1988	conflict_2800
+hd_00524	寨	sai⁸	赛		high	sai ⁸ 赛	海南音字典/梁猷刚1988	conflict_2800
+hd_00533	尊	mun²	书		high	mun² 书	海南音字典/梁猷刚1988	conflict_2800
+hd_00538	就	hhong²	宏		high	hhong² 宏	海南音字典/梁猷刚1988	conflict_2800
+hd_00539	就	lui⁵			high	lui5	海南音字典/梁猷刚1988	conflict_2800
+hd_00542	尿	ddog⁷	督		high	ddog⁷督	海南音字典/梁猷刚1988	conflict_2800
+hd_00546	屋	ddou¹	度		high	ddou¹ 度	海南音字典/梁猷刚1988	conflict_2800
+hd_00549	展	bog⁷			high	bog⁷	海南音字典/梁猷刚1988	conflict_2800
+hd_00576	巩	hong²	恐		high	h o n g ² 恐	海南音字典/梁猷刚1988	conflict_2800
+hd_00591	席	deg⁸	色		high	deg ⁸色8	海南音字典/梁猷刚1988	conflict_2800
+hd_00600	年	ga³	敢		high	ga ³ 敢	海南音字典/梁猷刚1988	conflict_2800
+hd_00612	度	ddog⁸			high	ddog⁸	海南音字典/梁猷刚1988	conflict_2800
+hd_00637	彩	zi¹	支		high	zi¹ 支	海南音字典/梁猷刚1988	conflict_2800
+hd_00648	心	hi³	起		high	hi³起	海南音字典/梁猷刚1988	conflict_2800
+hd_00661	怎	da⁸	炸		medium	da⁸ 炸	海南音字典/梁猷刚1988	conflict_2800
+hd_00705	想	seng⁶			high	seng⁶	海南音字典/梁猷刚1988	conflict_2800
+hd_00719	我	eng⁴			high	eng⁴	海南音字典/梁猷刚1988	conflict_2800
+hd_00733	扇	di⁴	势		medium	di⁴势	海南音字典/梁猷刚1988	conflict_2800
+hd_00734	扇	lou²			high	lou²1o²	海南音字典/梁猷刚1988	conflict_2800
+hd_00742	扫	hag⁷			high	hag⁷	海南音字典/梁猷刚1988	conflict_2800
+hd_00751	抓	pou²	埠		high	pou² 埠2	海南音字典/梁猷刚1988	conflict_2800
+hd_00777	持	sim²	深		medium	sim2 深2	海南音字典/梁猷刚1988	conflict_2800
+hd_00839	摘	ddia⁸	定		medium	ddia⁸ 定⁶ ( ddiah⁷)	海南音字典/梁猷刚1988	conflict_2800
+hd_00847	擦	sai⁶	赛		medium	sa i⁶ 赛	海南音字典/梁猷刚1988	conflict_2800
+hd_00848	擦	so¹			high	so¹	海南音字典/梁猷刚1988	conflict_2800
+hd_00850	收	diu²	修		medium	diu² 修	海南音字典/梁猷刚1988	conflict_2800
+hd_00851	收	hiao²	翘		high	hi ao²翘	海南音字典/梁猷刚1988	conflict_2800
+hd_00872	斩	uan³			high	uan³	海南音字典/梁猷刚1988	conflict_2800
+hd_00877	旁	gid⁷	吉		high	gid⁷ 吉	海南音字典/梁猷刚1988	conflict_2800
+hd_00891	明	hhuad⁷			high	hhuad⁷	海南音字典/梁猷刚1988	conflict_2800
+hd_00899	显	deg⁷	色		high	deg⁷色	海南音字典/梁猷刚1988	conflict_2800
+hd_00902	晓	hhiao¹	效		medium	hhiao ¹效¹〔晓 晓	海南音字典/梁猷刚1988	conflict_2800
+hd_00903	晚	van³	万		medium	van³ 万 ,俗am⁴ 暗	海南音字典/梁猷刚1988	conflict_2800
+hd_00917	望	hin¹	轻		high	hin ¹ 轻	海南音字典/梁猷刚1988	conflict_2800
+hd_00919	朝	ziao¹	焦		high	ziao¹ 焦	海南音字典/梁猷刚1988	conflict_2800
+hd_00921	本	mong²	蒙		high	mong² 蒙	海南音字典/梁猷刚1988	conflict_2800
+hd_00929	来	yun²			high	yun²	海南音字典/梁猷刚1988	conflict_2800
+hd_00930	杭	hang⁴	抗		high	h a n g⁴抗	海南音字典/梁猷刚1988	conflict_2800
+hd_01036	檬	mong²	蒙		medium	mong² 蒙	海南音字典/梁猷刚1988	conflict_2800
+hd_01037	次	hhang²			high	hhang²	海南音字典/梁猷刚1988	conflict_2800
+hd_01040	欣	ai¹	哀		high	ai¹哀， e¹下¹	海南音字典/梁猷刚1988	conflict_2800
+hd_01046	此	hhuang²	荒		high	hhuang ²荒2	海南音字典/梁猷刚1988	conflict_2800
+hd_01047	此	si¹	妻		high	si¹ 妻	海南音字典/梁猷刚1988	conflict_2800
+hd_01060	比	bi³	边		medium	bi³ 边3	海南音字典/梁猷刚1988	conflict_2800
+hd_01062	民	gi¹	基		high	gi¹ 基	海南音字典/梁猷刚1988	conflict_2800
+hd_01070	汉	sa⁶	叉		high	sa⁶ 叉6	海南音字典/梁猷刚1988	conflict_2800
+hd_01072	汗	hin¹	轻		medium	hin¹ 轻	海南音字典/梁猷刚1988	conflict_2800
+hd_01073	汗	ou¹	欧		medium	ou¹ 欧	海南音字典/梁猷刚1988	conflict_2800
+hd_01080	沙	guan⁴	贯		high	guan4 贯	海南音字典/梁猷刚1988	conflict_2800
+hd_01082	没	hhuan²			high	hhuan²	海南音字典/梁猷刚1988	conflict_2800
+hd_01083	没	muad⁷	宋		medium	muad⁷ 宋，俗vc2 无	海南音字典/梁猷刚1988	conflict_2800
+hd_01084	没	suan⁴			high	suan4	海南音字典/梁猷刚1988	conflict_2800
+hd_01086	沸	dud⁷	卒		high	d u d⁷卒	海南音字典/梁猷刚1988	conflict_2800
+hd_01087	沸	pud⁷	拂		high	p u d⁷拂	海南音字典/梁猷刚1988	conflict_2800
+hd_01088	沸	yiao²	尧		high	y i a o ² 尧	海南音字典/梁猷刚1988	conflict_2800
+hd_01102	洗	yid⁸	日		high	yid⁸ 日	海南音字典/梁猷刚1988	conflict_2800
+hd_01107	活	goi⁴			high	goi⁴	海南音字典/梁猷刚1988	conflict_2800
+hd_01144	渐	ziam⁵	暂		high	ziam⁵暂	海南音字典/梁猷刚1988	conflict_2800
+hd_01170	滋	se¹	之		high	se¹之， se³慈	海南音字典/梁猷刚1988	conflict_2800
+hd_01171	滋	zi¹	支		high	zi¹ 支	海南音字典/梁猷刚1988	conflict_2800
+hd_01178	漏	su⁶	苏		medium	su ⁶ 苏	海南音字典/梁猷刚1988	conflict_2800
+hd_01205	烤	huai⁶			high	huai6	海南音字典/梁猷刚1988	conflict_2800
+hd_01225	爪	song²			high	song²	海南音字典/梁猷刚1988	conflict_2800
+hd_01239	物	yin⁸	刃		high	yin8刃	海南音字典/梁猷刚1988	conflict_2800
+hd_01260	献	se⁵			high	se5	海南音字典/梁猷刚1988	conflict_2800
+hd_01269	环	nge²	牙		medium	nge² 牙 ( 文 昌 读 ghe ²)	海南音字典/梁猷刚1988	conflict_2800
+hd_01270	环	ui³	威		medium	ui³ 威3	海南音字典/梁猷刚1988	conflict_2800
+hd_01286	理	sad⁷	察		high	sad7察	海南音字典/梁猷刚1988	conflict_2800
+hd_01376	盒	ab⁸	匣		high	ab8 匣	海南音字典/梁猷刚1988	conflict_2800
+hd_01385	相	seng²			high	seng²	海南音字典/梁猷刚1988	conflict_2800
+hd_01387	盼	hhi⁶	戏		high	hhi6戏5	海南音字典/梁猷刚1988	conflict_2800
+hd_01388	盼	pan⁸	繁		medium	pan⁸繁	海南音字典/梁猷刚1988	conflict_2800
+hd_01389	盾	hud⁷	脱		high	hud⁷ 脱	海南音字典/梁猷刚1988	conflict_2800
+hd_01391	眉	mi²	湄		high	m i ² 湄	海南音字典/梁猷刚1988	conflict_2800
+hd_01397	着	bog⁷			high	bog⁷	海南音字典/梁猷刚1988	conflict_2800
+hd_01404	瞒	muan²	满		high	mu an²满2	海南音字典/梁猷刚1988	conflict_2800
+hd_01432	碗	uag³			high	uag³〔se换n³g²	海南音字典/梁猷刚1988	conflict_2800
+hd_01433	碗	uan³	宛		high	u a n ³ 宛	海南音字典/梁猷刚1988	conflict_2800
+hd_01438	碱	ngo²	俄		medium	ngo²俄	海南音字典/梁猷刚1988	conflict_2800
+hd_01439	磁	mang²	忙		high	mang² 忙	海南音字典/梁猷刚1988	conflict_2800
+hd_01455	祥	hhin¹	欣		high	hhin¹欣	海南音字典/梁猷刚1988	conflict_2800
+hd_01482	程	heng¹	停		high	heng¹停1	海南音字典/梁猷刚1988	conflict_2800
+hd_01506	站	ddiam⁴	店		high	dd ia m4 店	海南音字典/梁猷刚1988	conflict_2800
+hd_01536	类	ddeg⁸	敌		medium	dd eg⁸敌	海南音字典/梁猷刚1988	conflict_2800
+hd_01543	粮	ddun¹			high	ddun¹	海南音字典/梁猷刚1988	conflict_2800
+hd_01553	糯	no⁸	挪		medium	no⁸ 挪	海南音字典/梁猷刚1988	conflict_2800
+hd_01561	纤	hin⁴	劝		high	hin⁴ 劝	海南音字典/梁猷刚1988	conflict_2800
+hd_01599	缺	dai³	使		medium	dai³ 使	海南音字典/梁猷刚1988	conflict_2800
+hd_01615	群	dang¹	脏		high	dang¹ 脏	海南音字典/梁猷刚1988	conflict_2800
+hd_01625	翻	be²			high	be²	海南音字典/梁猷刚1988	conflict_2800
+hd_01655	胆	hhuan³	环		medium	hhuan³ 环³	海南音字典/梁猷刚1988	conflict_2800
+hd_01701	臭	gao¹	膏		high	gao¹ 膏	海南音字典/梁猷刚1988	conflict_2800
+hd_01707	舌	sui⁴			high	sui⁴	海南音字典/梁猷刚1988	conflict_2800
+hd_01710	舱	sang¹	苍		high	sang¹苍	海南音字典/梁猷刚1988	conflict_2800
+hd_01808	蔡	sad⁷	察		high	sad⁷察	海南音字典/梁猷刚1988	conflict_2800
+hd_01823	藏	ba²			high	dan1 ba2	海南音字典/梁猷刚1988	conflict_2800
+hd_01824	藏	dan¹			high	dan1 ba2	海南音字典/梁猷刚1988	conflict_2800
+hd_01832	虑	li⁸	远		high	li⁸远6	海南音字典/梁猷刚1988	conflict_2800
+hd_01842	蛇	da⁸	札		high	da8 札	海南音字典/梁猷刚1988	conflict_2800
+hd_01844	蛋	ddan¹	单		medium	ddan¹ 单	海南音字典/梁猷刚1988	conflict_2800
+hd_01863	蜡	seg⁷	策		high	seg⁷策玉米等：	海南音字典/梁猷刚1988	conflict_2800
+hd_01864	蜡	uang²	王		medium	uang2 王 ， hhuang² 荒	海南音字典/梁猷刚1988	conflict_2800
+hd_01888	行	hiao⁸	跳		high	hia o⁸ 跳²	海南音字典/梁猷刚1988	conflict_2800
+hd_01889	行	sa¹	叉		high	sa¹ 叉	海南音字典/梁猷刚1988	conflict_2800
+hd_01894	补	bu³	部		high	b u ³ 部 ³	海南音字典/梁猷刚1988	conflict_2800
+hd_01903	袜	muad⁸	末		high	m u a d⁸末	海南音字典/梁猷刚1988	conflict_2800
+hd_01951	词	vun⁵			high	vun5	海南音字典/梁猷刚1988	conflict_2800
+hd_01968	课	go³	稿		medium	go³ 稿	海南音字典/梁猷刚1988	conflict_2800
+hd_01970	谆	dun⁸	准		medium	dun⁸ 准	海南音字典/梁猷刚1988	conflict_2800
+hd_01986	象	hhang²			high	hhang²	海南音字典/梁猷刚1988	conflict_2800
+hd_01987	象	pao²			high	pao²	海南音字典/梁猷刚1988	conflict_2800
+hd_02001	贴	ddiam⁴	店		medium	ddiam4 店 ，iam² 盐	海南音字典/梁猷刚1988	conflict_2800
+hd_02003	贺	hho⁸	河		medium	hho⁸ 河	海南音字典/梁猷刚1988	conflict_2800
+hd_02005	资	yiu²	由		high	yi u²由	海南音字典/梁猷刚1988	conflict_2800
+hd_02038	跟	hhang²			high	hhang²	海南音字典/梁猷刚1988	conflict_2800
+hd_02065	车	sou⁴			high	sou4	海南音字典/梁猷刚1988	conflict_2800
+hd_02067	轮	suan²	全		high	suan²全	海南音字典/梁猷刚1988	conflict_2800
+hd_02088	这	eng⁴			high	eng4	海南音字典/梁猷刚1988	conflict_2800
+hd_02090	连	zeg⁷	泽		high	zeg⁷ 泽	海南音字典/梁猷刚1988	conflict_2800
+hd_02143	酱	ziang⁴	奖		high	ziang⁴奖4	海南音字典/梁猷刚1988	conflict_2800
+hd_02156	里	ddiao⁶			high	ddiao⁶	海南音字典/梁猷刚1988	conflict_2800
+hd_02159	量	zi³			high	zi³	海南音字典/梁猷刚1988	conflict_2800
+hd_02226	镇	zin⁴	震		high	z in4震	海南音字典/梁猷刚1988	conflict_2800
+hd_02238	长	lud⁸			high	lud⁸	海南音字典/梁猷刚1988	conflict_2800
+hd_02239	门	mun²	扪		high	mun² 扪	海南音字典/梁猷刚1988	conflict_2800
+hd_02308	靠	hao⁸	考		medium	hao⁸ 考	海南音字典/梁猷刚1988	conflict_2800
+hd_02309	面	dou⁴	奏		high	dou4 奏	海南音字典/梁猷刚1988	conflict_2800
+hd_02311	鞋	hhai²	海		high	hhai2海2	海南音字典/梁猷刚1988	conflict_2800
+hd_02313	鞋	zi¹			high	zi¹	海南音字典/梁猷刚1988	conflict_2800
+hd_02327	音	am³	暗		medium	am³ 暗3	海南音字典/梁猷刚1988	conflict_2800
+hd_02330	顽	hhang²	航		medium	hhang2 航	海南音字典/梁猷刚1988	conflict_2800
+hd_02340	颗	yiong²	容		high	yiong² 容	海南音字典/梁猷刚1988	conflict_2800
+hd_02368	马	e³	码		high	e³码颈上，读有m鬃a，²妈2尾生	海南音字典/梁猷刚1988	conflict_2800
+hd_02369	马	ho²			high	ho²	海南音字典/梁猷刚1988	conflict_2800
+hd_02420	鸟	niao³	袅		high	n i a o ³ 袅	海南音字典/梁猷刚1988	conflict_2800
+hd_02436	鹅	ngo²	俄		medium	ngo2 俄，适go² (文 昌读gho² )	海南音字典/梁猷刚1988	conflict_2800
+hd_02450	黄	hhiu¹			high	hhiu¹	海南音字典/梁猷刚1988	conflict_2800
+hd_02451	黄	hhong²	洪		medium	hhong²洪	海南音字典/梁猷刚1988	conflict_2800

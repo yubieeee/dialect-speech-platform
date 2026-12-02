@@ -243,6 +243,7 @@ $("btnIngest").addEventListener("click", async () => {
       locale: $("ingestLocale").value.trim(),
       text_from_filename: $("ingestFromName").checked,
       skip_copy: $("ingestSkipCopy").checked,
+      vocals: $("ingestVocals").checked,
     };
     const data = await api("/api/ingest", { method: "POST", body: JSON.stringify(payload) });
     await pollJob(data.job_id, $("ingestLog"));
@@ -271,6 +272,7 @@ async function simpleJob(btn, endpoint, logEl, extra = {}) {
 
 $("btnQc").addEventListener("click", () => simpleJob($("btnQc"), "/api/qc", $("opsLog")));
 $("btnTranscode").addEventListener("click", () => simpleJob($("btnTranscode"), "/api/transcode", $("opsLog")));
+$("btnVocals").addEventListener("click", () => simpleJob($("btnVocals"), "/api/isolate-vocals", $("opsLog")));
 $("btnSlim").addEventListener("click", () => simpleJob($("btnSlim"), "/api/slim", $("opsLog")));
 
 $("btnManifest").addEventListener("click", async () => {

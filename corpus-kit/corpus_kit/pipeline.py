@@ -190,6 +190,7 @@ def ingest_local(
     text_from_filename: bool = False,
     skip_copy: bool = False,
     recursive: bool = True,
+    vocals: bool = False,
 ) -> dict:
     init_dialect(dialect)
     source = LocalImportSource(
@@ -202,6 +203,15 @@ def ingest_local(
     imported = import_items(dialect, items, locale=locale, skip_copy=skip_copy)
     ids = {r.id for r in imported}
     transcode_dialect(dialect, only_ids=ids)
+    if vocals and ids:
+        from .vocals import isolate_vocals
+
+        names = {
+            Path(r.wav).name
+            for r in load_manifest(manifest_path(dialect))
+            if r.id in ids and r.wav
+        }
+        isolate_vocals(dialect, refresh=True, only_names=names)
     report = qc_dialect(dialect)
     report["imported"] = len(imported)
     report["imported_ids"] = sorted(ids)

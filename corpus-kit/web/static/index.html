@@ -9,7 +9,7 @@
 <body>
   <header>
     <h1>corpus-kit 入库台</h1>
-    <p class="sub">方言语料入库前处理 · mine / OCR / crawl / ingest / qc · 产物写入 <code>dialect-assets/&lt;dialect&gt;/</code></p>
+    <p class="sub">方言语料入库前处理 · mine / OCR / crawl / ingest / qc · 产物写入 <code>dialect-assets/&lt;dialect&gt;/</code> · 只读浏览见 <a href="http://127.0.0.1:7871/">图书馆 :7871</a></p>
     <div>
       <span id="verBadge" class="badge">…</span>
       <span id="pathBadge" class="badge">…</span>
@@ -251,6 +251,7 @@
         <div class="checks">
           <label><input type="checkbox" id="ingestFromName" checked /> text_from_filename</label>
           <label><input type="checkbox" id="ingestSkipCopy" /> skip_copy</label>
+          <label><input type="checkbox" id="ingestVocals" /> 分离人声（去掉配乐）</label>
         </div>
         <button class="primary" id="btnIngest" type="button">开始 ingest</button>
       </div>
@@ -268,9 +269,10 @@
         <div class="row">
           <button class="ghost" id="btnQc" type="button">QC</button>
           <button class="ghost" id="btnTranscode" type="button">transcode</button>
+          <button class="ghost" id="btnVocals" type="button">只留人声</button>
           <button class="ghost" id="btnSlim" type="button">slim → TTS 字段</button>
         </div>
-        <p class="hint">slim 会把 manifest 收成训练用字段（去掉信源等）。</p>
+        <p class="hint">「只留人声」用 Demucs 去掉配乐，混音留在 <code>wav16k_mix/</code>。<code>transcode</code> 会用 raw 盖回 wav16k，之后需再跑一次并刷新备份。</p>
         <div class="section-title">manifest 预览</div>
         <button class="ghost" id="btnManifest" type="button">加载清单</button>
         <pre id="opsLog" style="margin-top:10px">等待…</pre>

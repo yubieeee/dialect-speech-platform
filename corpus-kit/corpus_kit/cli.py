@@ -68,7 +68,11 @@ def _add_ocr_flags(p: argparse.ArgumentParser) -> None:
 def _build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
         prog="corpus-kit",
-        description="可复用方言语料入库：URL爬取 / 本机媒资+字幕 → 音文对 → manifest",
+        description=(
+            "方言语料工具库：媒资入库（crawl/mine/ingest/qc）"
+            " + 书摘字音（extract-dict/extract-oral/extract-woon/qc-lexicon/qc-assets/zh-convert）"
+            " + SFT 准备（prepare-sft，不开训）"
+        ),
     )
     p.add_argument("--version", action="version", version=f"corpus-kit {__version__}")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -201,6 +205,22 @@ def _build_parser() -> argparse.ArgumentParser:
     tr = sub.add_parser("transcode", help="raw → wav16k 并回写 manifest")
     tr.add_argument("--dialect", required=True)
 
+    voc = sub.add_parser(
+        "isolate-vocals",
+        help="wav16k 去配乐，只留人声（混音备份到 wav16k_mix/）",
+    )
+    voc.add_argument("--dialect", required=True)
+    voc.add_argument("--device", default="cpu", choices=["cpu", "cuda"])
+    voc.add_argument("--refresh", action="store_true", help="用当前 wav16k 覆盖混音备份后再分离")
+
+    ev = sub.add_parser(
+        "eval-sim",
+        help="CAM++ 相似度批量打分（像不像文昌口播，不判字对不对）",
+    )
+    ev.add_argument("--dialect", default="wenchang")
+    ev.add_argument("--synth", type=Path, default=None)
+    ev.add_argument("--prompt", type=Path, default=None)
+
     qc = sub.add_parser("qc", help="质检 wav 并写 reports/qc_*.json")
     qc.add_argument("--dialect", required=True)
 
@@ -215,6 +235,68 @@ def _build_parser() -> argparse.ArgumentParser:
     ing.add_argument("--text-from-filename", action="store_true")
     ing.add_argument("--skip-copy", action="store_true")
     ing.add_argument("--no-recursive", action="store_true")
+    ing.add_argument("--vocals", action="store_true", help="转码后再做人声分离")
+
+    # —— 书摘 / 字音（写回 dialect-assets，脚本在工具库）——
+    ed = sub.add_parser(
+        "extract-dict",
+        help="从 book/ 海南音字典 docx 抽取 lexicon/chars_draft.tsv",
+    )
+    ed.add_argument("--dialect", default="wenchang")
+    ed.add_argument("--docx", type=Path, default=None)
+    ed.add_argument("--out", type=Path, default=None)
+
+    eo = sub.add_parser(
+        "extract-oral",
+        help="从 book/ 口语对照888句 docx 抽取 oral/chars_2800/sentences 草稿",
+    )
+    eo.add_argument("--dialect", default="wenchang")
+    eo.add_argument("--docx", type=Path, default=None)
+    eo.add_argument("--out-oral", type=Path, default=None)
+    eo.add_argument("--out-chars", type=Path, default=None)
+    eo.add_argument("--out-sent", type=Path, default=None)
+
+    ew = sub.add_parser(
+        "extract-woon",
+        help="OCR《海南方言》同音字表扫描页 → reports/woon_ocr/",
+    )
+    ew.add_argument("--dialect", default="wenchang")
+    ew.add_argument("--pdf", type=Path, default=None)
+    ew.add_argument("--pdf-start", type=int, default=119)
+    ew.add_argument("--pdf-end", type=int, default=167)
+    ew.add_argument("--dpi", type=int, default=130)
+
+    ql = sub.add_parser(
+        "qc-lexicon",
+        help="抽检清洗 chars_draft / chars_2800 / oral_888（会改 TSV）",
+    )
+    ql.add_argument("--dialect", default="wenchang")
+
+    qa = sub.add_parser(
+        "qc-assets",
+        help="只读审查 lexicon/sentences/manifest/OCR 位置（可复跑）",
+    )
+    qa.add_argument("--dialect", default="wenchang")
+    qa.add_argument("--stdout-only", action="store_true")
+
+    ps = sub.add_parser(
+        "prepare-sft",
+        help="单说话人 CosyVoice3 LLM SFT：写 data.list / yaml / run_train.sh（不开训）",
+    )
+    ps.add_argument("--dialect", default="wenchang")
+    ps.add_argument("--speaker", default="musheng_male")
+    ps.add_argument("--name", default="wc_musheng_llm")
+    ps.add_argument("--dev-n", type=int, default=3)
+    ps.add_argument("--instruct", default=None)
+    ps.add_argument("--max-epoch", type=int, default=16)
+    ps.add_argument("--skip-parquet", action="store_true")
+
+    zc = sub.add_parser("zh-convert", help="繁体→简体（OpenCC t2s）；可 scan / 写回")
+    zc.add_argument("text", nargs="?", help="直接转换的字符串")
+    zc.add_argument("--file", type=Path)
+    zc.add_argument("--dir", type=Path)
+    zc.add_argument("--in-place", action="store_true")
+    zc.add_argument("--scan", type=Path)
 
     return p
 
@@ -392,6 +474,23 @@ def main(argv: list[str] | None = None) -> int:
             print(f"OK transcoded {len(rows)} → {dialect_root(args.dialect) / 'wav16k'}")
             return 0
 
+        if args.cmd == "isolate-vocals":
+            from .vocals import isolate_vocals
+
+            report = isolate_vocals(args.dialect, device=args.device, refresh=args.refresh)
+            print(json.dumps(report, ensure_ascii=False, indent=2))
+            return 0
+
+        if args.cmd == "eval-sim":
+            from .eval_sim import main as eval_sim_main
+
+            argv = ["--dialect", args.dialect]
+            if args.synth:
+                argv += ["--synth", str(args.synth)]
+            if args.prompt:
+                argv += ["--prompt", str(args.prompt)]
+            return eval_sim_main(argv)
+
         if args.cmd == "qc":
             report = qc_dialect(args.dialect)
             print(
@@ -418,6 +517,7 @@ def main(argv: list[str] | None = None) -> int:
                 text_from_filename=args.text_from_filename,
                 skip_copy=args.skip_copy,
                 recursive=not args.no_recursive,
+                vocals=args.vocals,
             )
             print(
                 json.dumps(
@@ -430,6 +530,79 @@ def main(argv: list[str] | None = None) -> int:
                 )
             )
             return 0 if report["fail"] == 0 else 2
+
+        if args.cmd == "extract-dict":
+            from .lexicon.extract_hainan_dict import main as extract_dict_main
+
+            argv = ["--dialect", args.dialect]
+            if args.docx:
+                argv += ["--docx", str(args.docx)]
+            if args.out:
+                argv += ["--out", str(args.out)]
+            return extract_dict_main(argv)
+
+        if args.cmd == "extract-oral":
+            from .lexicon.extract_oral_888 import main as extract_oral_main
+
+            argv = ["--dialect", args.dialect]
+            if args.docx:
+                argv += ["--docx", str(args.docx)]
+            if args.out_oral:
+                argv += ["--out-oral", str(args.out_oral)]
+            if args.out_chars:
+                argv += ["--out-chars", str(args.out_chars)]
+            if args.out_sent:
+                argv += ["--out-sent", str(args.out_sent)]
+            return extract_oral_main(argv)
+
+        if args.cmd == "extract-woon":
+            from .lexicon.extract_woon import main as extract_woon_main
+
+            argv = ["--dialect", args.dialect]
+            if args.pdf:
+                argv += ["--pdf", str(args.pdf)]
+            argv += ["--pdf-start", str(args.pdf_start), "--pdf-end", str(args.pdf_end), "--dpi", str(args.dpi)]
+            return extract_woon_main(argv)
+
+        if args.cmd == "qc-lexicon":
+            from .lexicon.qc_draft import main as qc_lexicon_main
+
+            return qc_lexicon_main(["--dialect", args.dialect])
+
+        if args.cmd == "qc-assets":
+            from .lexicon.qc_assets import main as qc_assets_main
+
+            argv = ["--dialect", args.dialect]
+            if args.stdout_only:
+                argv.append("--stdout-only")
+            return qc_assets_main(argv)
+
+        if args.cmd == "prepare-sft":
+            from .train.prepare_sft import main as prepare_sft_main
+
+            argv = ["--dialect", args.dialect, "--speaker", args.speaker, "--name", args.name]
+            argv += ["--dev-n", str(args.dev_n), "--max-epoch", str(args.max_epoch)]
+            if args.instruct:
+                argv += ["--instruct", args.instruct]
+            if args.skip_parquet:
+                argv.append("--skip-parquet")
+            return prepare_sft_main(argv)
+
+        if args.cmd == "zh-convert":
+            from .lexicon.zh_convert import main as zh_convert_main
+
+            argv: list[str] = []
+            if args.text:
+                argv.append(args.text)
+            if args.file:
+                argv += ["--file", str(args.file)]
+            if args.dir:
+                argv += ["--dir", str(args.dir)]
+            if args.in_place:
+                argv.append("--in-place")
+            if args.scan:
+                argv += ["--scan", str(args.scan)]
+            return zh_convert_main(argv)
 
         raise AssertionError(args.cmd)
     except PermissionError as exc:
